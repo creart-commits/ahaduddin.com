@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '52'
+VER = '53'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -182,9 +182,9 @@ def shell(r, title, desc, nav_key, body):
 
     word = 'a' if nav_key == 'home' else E(title.split(' · ')[0].strip().lower())
     sub = '<p class="ldr-t"><span>Hello, I&rsquo;m ahad<b>.</b></span></p>' if nav_key == 'home' else ''
-    ldr_inner = f'''      <div class="ldr-pair">
-        <span class="ldr-item ldr-fade" aria-hidden="true">{word}<b class="ldr-dot-ch">.</b></span>
-        <span class="ldr-item ldr-iso" aria-hidden="true">{word}<b class="ldr-dot-ch">.</b></span>
+    ldr_inner = f'''      <div class="ldr-pair" data-ldr-word="{word}">
+        <canvas class="ldr-cv ldr-cv-fade" aria-hidden="true"></canvas>
+        <canvas class="ldr-cv ldr-cv-iso" aria-hidden="true"></canvas>
       </div>
       {sub}'''
 
