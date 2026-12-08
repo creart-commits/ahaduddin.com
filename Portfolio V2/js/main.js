@@ -284,44 +284,57 @@
 
     if (vwHero) {
       var vwChars = $$('.v2-vw-ch', vwHero);
-      var vwState = vwChars.map(function (el) { return { el: el, w: 260, s: 1, y: 0 }; });
-      var mx = -9999, my = -9999, active = false;
-      hero.addEventListener('pointermove', function (e) {
-        mx = e.clientX;
-        my = e.clientY;
-        active = true;
-      });
-      hero.addEventListener('pointerleave', function () { active = false; });
-      var t0 = performance.now();
-      (function tickVw(now) {
-        var elapsed = (now - t0) * 0.0018;
+      var baseW = 400;
+      var maxW = 900;
+      var vwState = vwChars.map(function (el) { return { el: el, w: baseW }; });
+      var mx = -9999, my = -9999, active = false, rafId = 0;
+
+      function tickVw() {
+        var settled = true;
         for (var i = 0; i < vwState.length; i++) {
           var item = vwState[i];
-          var wave = Math.pow(0.5 + 0.5 * Math.sin(elapsed - i * 0.22), 1.6);
-          var targetW = 240 + wave * 640;
-          var targetS = 1;
-          var targetY = 0;
+          var targetW = baseW;
           if (active && fine) {
             var rect = item.el.getBoundingClientRect();
             var cx = rect.left + rect.width * 0.5;
             var cy = rect.top + rect.height * 0.5;
             var dist = Math.hypot(mx - cx, my - cy);
-            var influence = Math.max(0, 1 - dist / 320);
+            var influence = Math.max(0, 1 - dist / 280);
             var easeInf = influence * influence * (3 - 2 * influence);
-            targetW = 220 + easeInf * 680;
-            targetS = 1 + easeInf * 0.04;
-            targetY = -easeInf * 3;
+            targetW = baseW + easeInf * (maxW - baseW);
           }
-          item.w += (targetW - item.w) * 0.14;
-          item.s += (targetS - item.s) * 0.14;
-          item.y += (targetY - item.y) * 0.14;
+          var diff = targetW - item.w;
+          if (Math.abs(diff) > 0.5) {
+            item.w += diff * 0.16;
+            settled = false;
+          } else {
+            item.w = targetW;
+          }
           var wRound = Math.round(item.w);
           item.el.style.fontVariationSettings = '"wght" ' + wRound;
           item.el.style.fontWeight = wRound;
-          item.el.style.transform = 'translate3d(0,' + item.y.toFixed(2) + 'px,0) scaleY(' + item.s.toFixed(3) + ')';
         }
-        requestAnimationFrame(tickVw);
-      })(t0);
+        if (active || !settled) {
+          rafId = requestAnimationFrame(tickVw);
+        } else {
+          rafId = 0;
+        }
+      }
+
+      function startVw() {
+        if (!rafId) rafId = requestAnimationFrame(tickVw);
+      }
+
+      vwHero.addEventListener('pointermove', function (e) {
+        mx = e.clientX;
+        my = e.clientY;
+        active = true;
+        startVw();
+      });
+      vwHero.addEventListener('pointerleave', function () {
+        active = false;
+        startVw();
+      });
     }
 
     [
