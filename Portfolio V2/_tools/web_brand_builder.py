@@ -143,7 +143,7 @@ def build_web_brand_case(r, p, other_cards, E_fn, arrow_svg):
         for idx, fn in enumerate(bb_pages)
     )
     brandbook_block = (
-        f'<section class="v2-brandbook" style="max-width:1280px" data-bb-group>'
+        f'<section class="v2-brandbook" data-bb-group>'
         f'<span class="v2-stage-k mono">Brand Guidelines · {len(bb_pages)} Pages</span>'
         f'<h2 style="font-size:clamp(1.4rem,2.4vw,2rem);font-weight:600;letter-spacing:-.025em;margin-top:4px">Brand book</h2>'
         f'<div class="v2-bb-tabs">{bb_tabs}</div>'
@@ -160,8 +160,8 @@ def build_web_brand_case(r, p, other_cards, E_fn, arrow_svg):
         <div class="v2-case-meta" data-load>
           <span class="v2-chip">Role: Brand identity and web design</span>
           <span class="v2-chip">Year: 2026</span>
-          {chips_html}
         </div>
+        <p class="v2-snap-note" style="margin-top:14px">Disclaimer: This project is not up-to-date.</p>
       </div>
     </section>
 

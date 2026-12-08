@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '43'
+VER = '44'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -199,16 +199,20 @@ def shell(r, title, desc, nav_key, body):
   <div class="v2-grain" aria-hidden="true"></div>
   <header class="v2-head" data-head>
     <div class="v2-pill-nav">
-      <a class="v2-pill-logo" href="{r}" aria-label="Ahad Uddin Home">
-        <span class="v2-hand-a" aria-hidden="true">a</span>
-      </a>
-      <nav class="v2-pill-links" aria-label="Primary">
+      <div class="v2-pill-group v2-pill-left">
+        <a class="v2-pill-logo" href="{r}" aria-label="Ahad Uddin Home">
+          <svg class="v2-hand-a-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15.5 9.2c-1.1-1.3-2.7-1.9-4.3-1.6-2.5.4-4.2 2.8-3.9 5.3.3 2.3 2 3.8 4.1 3.7 1.8-.1 3.3-1.2 4.1-3.1l.4-4.6-.5 6.8c0 .9.5 1.5 1.3 1.5.7 0 1.4-.5 2-1.3"/>
+          </svg>
+        </a>
+        {nav_link('contact/', 'Contact', 'contact')}
+      </div>
+      <nav class="v2-pill-group v2-pill-right" aria-label="Primary">
         {nav_link('work/', 'Work', 'work')}
         {nav_link('about/', 'About', 'about')}
         {nav_link('contact/', 'Contact', 'contact')}
         <button class="v2-pill-theme" type="button" data-theme-toggle aria-pressed="false"><span data-theme-label>Dark</span></button>
       </nav>
-      <a class="v2-pill-email" href="mailto:ahaduddin2015@gmail.com">ahaduddin2015@gmail.com</a>
       <button class="v2-burger v2-pill-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
         <span class="v2-burger-box" aria-hidden="true">
           <span class="v2-mline _t"></span>
@@ -335,19 +339,17 @@ def build_work():
     r = '../'
 
     tab01_items = [
+        ('Goodyear', 'Premium A+', 'Five-module automotive Premium A+ build.', 'goodyear'),
         ('EltaMD', 'Walmart A+', 'First India-led Walmart A+.', 'eltamd'),
         ('ROH by NAK Hair', 'Sub-Brand Premium A+', 'Distinct sub-brand A+ inside the parent system.', 'roh-nak-hair'),
         ('Superfeet', 'Storefront Rebrand', 'Run Pacer Elite V2 storefront.', 'superfeet'),
-        ('Goodyear', 'Premium A+', 'Five-module automotive Premium A+ build.', 'goodyear'),
-        ('Alpino', 'Storefront & Premium A+', 'Amazon India storefront and 8-module Premium A+.', 'alpino'),
-        ('NAK Hair', 'Premium A+', 'Concept to delivery beauty benchmark.', 'nak-hair'),
         ('GAT Sport', 'Amazon Image Stack', 'Nine-panel conversion-driven pre-workout stack.', 'gat-sport'),
         ('MegaFood', 'Brand Story (Concept B)', 'First India-led Brand Story.', 'megafood'),
-        ('Fill-Rite', 'Amazon Storefront', 'First India-led Storefront blueprint.', 'fill-rite'),
+        ('NAK Hair', 'Premium A+', 'Concept to delivery beauty benchmark.', 'nak-hair'),
+        ('Alpino', 'Storefront & Premium A+', 'Amazon India storefront and 8-module Premium A+.', 'alpino'),
         ('Keeps', 'Premium A+', 'Physician-backed hair regrowth A+ system.', 'keeps'),
         ('Foxtale', 'Amazon Storefront', 'Amazon India storefront home design.', 'foxtale'),
-        ('FINIS', 'Image Stacks', 'Coming soon.', ''),
-        ('PetSafe', 'Image Stacks & Wireframes', 'Coming soon.', ''),
+        ('Fill-Rite', 'Amazon Storefront', 'First India-led Storefront blueprint.', 'fill-rite'),
     ]
     tab01_cards_list = []
     for t, tag, d, slug in tab01_items:
