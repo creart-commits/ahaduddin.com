@@ -11,22 +11,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&display=swap">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../css/style.css?v=40">
+  <link rel="stylesheet" href="../../css/style.css?v=41">
 </head>
 <body>
   <div class="v2-grain" aria-hidden="true"></div>
   <header class="v2-head" data-head>
     <div class="wrap v2-head-in">
-      <a class="v2-brand" href="../../"><span class="v2-brand-mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L8 3l5 10M5.2 9.5h5.6"/></svg></span>Ahad Uddin</a>
-      <nav class="v2-nav" aria-label="Primary">
-        <a href="../../">Home</a>
-        <a href="../../work/" aria-current="page">Work</a>
-        <a href="../../about/">About</a>
+      <div class="v2-head-left">
         <a href="../../contact/">Contact</a>
-      </nav>
+      </div>
+      <a class="v2-brand" href="../../"><span class="v2-brand-mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L8 3l5 10M5.2 9.5h5.6"/></svg></span>Ahad Uddin</a>
       <div class="v2-head-actions">
+        <a href="../../work/" aria-current="page">Work</a>
         <button class="v2-theme-btn" type="button" data-theme-toggle aria-pressed="false"><span data-theme-label>Dark</span></button>
-        <a class="mod-btn mod-btn--sm v2-head-cta" href="../../contact/">Get in Touch <span class="mod-btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></span></a>
         <button class="v2-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
           <span class="v2-burger-box" aria-hidden="true">
             <span class="v2-mline _t"></span>
@@ -39,10 +36,13 @@
   </header>
 
   <div class="v2-drawer" data-drawer hidden>
-    <a href="../../">Home</a>
-    <a href="../../work/">Work (20)</a>
-    <a href="../../about/">About</a>
+    <a href="../../about/">Me</a>
+    <a href="../../work/">Work</a>
     <a href="../../contact/">Contact</a>
+    <button class="v2-drawer-game" type="button" data-game-soon>
+      <span>Play a game</span>
+      <span class="v2-game-badge" data-game-msg hidden>Coming soon</span>
+    </button>
   </div>
 
   <main>
@@ -140,6 +140,6 @@
   <script src="../../js/vendor/gsap.min.js"></script>
   <script src="../../js/vendor/ScrollTrigger.min.js"></script>
   <script src="../../js/vendor/lenis.min.js"></script>
-  <script src="../../js/main.js?v=40"></script>
+  <script src="../../js/main.js?v=41"></script>
 </body>
 </html>

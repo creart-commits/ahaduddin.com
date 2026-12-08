@@ -271,13 +271,13 @@ def build_web_brand_case(r, p, other_cards, E_fn, arrow_svg):
         f'<div class="v2-web-hero" data-load>'
         f'<div class="v2-browser-frame">'
         f'<div class="v2-frame-bar"><span class="v2-frame-dots"><i></i><i></i><i></i></span><span>{E(slug)} · desktop (1440px)</span></div>'
-        f'<div class="v2-frame-scroll">'
+        f'<div class="v2-frame-scroll" data-lenis-prevent>'
         f'<img class="{prot_cls}" src="{r}assets/web-brand/{slug}/website/home-desktop-full.jpg" alt="{E(slug)} desktop homepage" '
         f'decoding="async" data-zoomable data-zoom-cap="{E(slug)} · Desktop Home"{prot_attrs}>'
         f'</div></div>'
         f'<div class="v2-phone-frame">'
         f'<div class="v2-frame-bar"><span>mobile (390px)</span></div>'
-        f'<div class="v2-frame-scroll">'
+        f'<div class="v2-frame-scroll" data-lenis-prevent>'
         f'<img class="{prot_cls}" src="{r}assets/web-brand/{slug}/website/home-mobile-full.jpg" alt="{E(slug)} mobile homepage" '
         f'decoding="async" data-zoomable data-zoom-cap="{E(slug)} · Mobile Home"{prot_attrs}>'
         f'</div></div>'
@@ -357,6 +357,149 @@ def build_web_brand_case(r, p, other_cards, E_fn, arrow_svg):
         f'<div class="v2-bb-grid">{bb_cards}</div>'
         f'</section>'
     )
+
+    if slug == 'khodoi':
+        def _m_row(k, title, paras):
+            return (
+                f'<div class="v2-motto-row">'
+                f'<div><span class="v2-stage-k mono">{E(k)}</span><h2>{E(title)}</h2></div>'
+                f'<div class="v2-motto-copy">{_paras(paras)}</div>'
+                f'</div>'
+            )
+
+        def _m_spread(items, cols=2):
+            cls = 'v2-motto-spread v2-motto-spread--3' if cols == 3 else 'v2-motto-spread'
+            figs = ''.join(
+                f'<figure><img src="{r}assets/web-brand/{slug}/{sp}" alt="{E(cap)}" loading="lazy" decoding="async" '
+                f'data-zoomable data-zoom-cap="{E(slug)} · {E(cap)}"><figcaption>{E(cap)}</figcaption></figure>'
+                for sp, cap in items
+            )
+            return f'<div class="{cls}">{figs}</div>'
+
+        st_prob, st_cons, st_arch, st_build, st_des = cfg['stages']
+        return f'''    <div class="v2-case-accent" style="--brand-accent:{accent}">
+    <section class="v2-phero">
+      <div class="wrap">
+        <nav class="v2-breadcrumb" aria-label="Breadcrumb"><a href="{r}work/#tab-03">Branding &amp; Web Design</a> <span>/</span> <span>{E(p["group"])}</span></nav>
+        <h1 class="v2-h1" data-load style="text-transform:none">{E(slug)}</h1>
+        <p class="v2-sec-s" data-load>{E(p["tagline"])}</p>
+        <div class="v2-motto-meta" data-load>
+          <div><span class="v2-motto-meta-k">Client</span><span class="v2-motto-meta-v"><span class="v2-confirm-tag">to confirm</span></span></div>
+          <div><span class="v2-motto-meta-k">Services</span><span class="v2-motto-meta-v">Brand identity and web design</span></div>
+          <div><span class="v2-motto-meta-k">Year</span><span class="v2-motto-meta-v">2026 <span class="v2-confirm-tag">dates: to confirm</span></span></div>
+          <div><span class="v2-motto-meta-k">Scope</span><span class="v2-motto-meta-v">44-page Brand Book &middot; 11-Product Shop</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-bottom:clamp(40px,6vw,72px)">
+      <div class="wrap">
+        {hero_frames}
+        {_m_row('01 · Problem', st_prob[1], st_prob[2])}
+        {_m_spread(st_prob[3], 2)}
+        {_m_row('02 · Constraint', st_cons[1], st_cons[2])}
+        {_m_spread(st_cons[3], 2)}
+        <div class="v2-motto-quote">
+          <blockquote>&ldquo;Modest wear, made well.&rdquo;</blockquote>
+          <span>Strategic Positioning &middot; Premium Feel, Accessible Price</span>
+        </div>
+        {_m_row('03 · Architecture', st_arch[1], st_arch[2])}
+        {_m_spread(st_arch[3], 2)}
+        {_m_row('04 · Build', st_build[1], st_build[2])}
+        {_m_spread(st_build[3], 2)}
+        {_m_row('05 · Design', st_des[1], st_des[2])}
+        {_m_spread(st_des[3], 3)}
+        <div class="v2-motto-row">
+          <div><span class="v2-stage-k mono">Identity Craft</span><h2>Why the logo looks like this</h2></div>
+          <div class="v2-motto-copy">{_paras(cfg["why_logo"])}</div>
+        </div>
+        <div class="v2-logo-stage" style="max-width:1180px;margin:0 auto 24px;background:{cfg["logo_bg"]}">{logos_html}</div>
+        {_m_spread(cfg["evo"], 3)}
+        {brandbook_block}
+        {_m_row('06 · Outcome', 'Deliverables', cfg["outcome"])}
+        {_m_spread(cfg["outcome_snaps"], 2)}
+        <p class="v2-snap-note" style="max-width:1180px;margin:0 auto">{E(cfg["site_note"])}</p>
+      </div>
+    </section>
+
+    <section class="v2-featured" style="border-top:1px solid var(--border)">
+      <div class="wrap">
+        <div class="v2-sec-head"><h2 class="v2-sec-t">More Branding &amp; Web Design</h2></div>
+        <div class="v2-proj-grid">{other_cards}</div>
+      </div>
+    </section>
+    </div>'''
+
+    if slug == 'moocnu':
+        moocnu_type_html = (
+            f'<div class="v2-moocnu-type">'
+            f'<div class="v2-moocnu-type-grid">'
+            f'<img src="{r}assets/web-brand/moocnu/brand-guide/p-19.jpg" alt="moocnu primary typeface Manrope" loading="lazy" decoding="async" data-zoomable data-zoom-cap="moocnu · Primary Typeface (Manrope)">'
+            f'<img src="{r}assets/web-brand/moocnu/brand-guide/p-20.jpg" alt="moocnu accent typeface Cormorant Garamond Italic" loading="lazy" decoding="async" data-zoomable data-zoom-cap="moocnu · Accent Typeface (Cormorant Garamond Italic)">'
+            f'</div>'
+            f'<div class="v2-moocnu-type-copy">'
+            f'<span class="v2-stage-k mono">Typography System</span>'
+            f'<h2 style="font-size:clamp(1.35rem,2.2vw,1.85rem);font-weight:600;color:var(--text)">Manrope + Cormorant Garamond Italic</h2>'
+            f'<p>Manrope serves as the primary workhorse for UI, navigation, product cards, and specifications — keeping low-price-point jewellery feeling crisp and architectural rather than noisy.</p>'
+            f'<p>Cormorant Garamond Italic is reserved as a quiet editorial accent (one line in five, never for body copy, prices, or labels), paired with an 11.1:1 Ivory-on-Oxblood contrast ratio.</p>'
+            f'</div>'
+            f'</div>'
+        )
+        moocnu_scroll_box = (
+            f'<div class="v2-moocnu-scroll-wrap">'
+            f'<div class="v2-slice-head"><h2 style="font-size:15px;font-weight:600">Live Site Preview</h2><span>Scroll inside the frame to explore &middot; Scroll outside to continue</span></div>'
+            f'<div class="v2-moocnu-scroll" data-lenis-prevent>'
+            f'<img class="v2-protected-snap" src="{r}assets/web-brand/moocnu/website/home-desktop-full.jpg" alt="moocnu full homepage preview" decoding="async" oncontextmenu="return false;" draggable="false">'
+            f'</div>'
+            f'<p class="v2-snap-note">{E(cfg["site_note"])}</p>'
+            f'</div>'
+        )
+        return f'''    <div class="v2-case-accent" style="--brand-accent:{accent}">
+    <section class="v2-phero">
+      <div class="wrap">
+        <nav class="v2-breadcrumb" aria-label="Breadcrumb"><a href="{r}work/#tab-03">Branding &amp; Web Design</a> <span>/</span> <span>{E(p["group"])}</span></nav>
+        <h1 class="v2-h1" data-load style="text-transform:none">{E(slug)}</h1>
+        <p class="v2-sec-s" data-load>{E(p["tagline"])}</p>
+        <div class="v2-case-meta" data-load>
+          <span class="v2-chip">Role: Brand identity and web design</span>
+          <span class="v2-chip">Year: 2026</span>
+          {chips_html}
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-bottom:clamp(40px,6vw,72px)">
+      <div class="wrap">
+        <div class="v2-moocnu-hero-logo" style="background:{cfg["logo_bg"]}" data-load>{logos_html}</div>
+        {moocnu_type_html}
+        {moocnu_scroll_box}
+        <div class="v2-case-story">
+          <aside class="v2-case-sticky">
+            <h2 style="font-size:22px;font-weight:500;letter-spacing:-.02em">{E(slug)}</h2>
+            <p style="font-size:14px;color:var(--muted)">{E(p["tagline"])}</p>
+            <div style="border-top:1px solid var(--border);padding-top:12px;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px">
+              <div><strong style="color:var(--text)">Category:</strong> Branding &amp; Web Design</div>
+              <div><strong style="color:var(--text)">Role:</strong> Brand identity and web design</div>
+              <div><strong style="color:var(--text)">Year:</strong> 2026</div>
+              <div><strong style="color:var(--text)">Client:</strong> <span class="v2-confirm-tag">to confirm</span></div>
+            </div>
+            <a class="mod-btn mod-btn--sm" href="{r}work/#tab-03" style="margin-top:6px;align-self:flex-start">All Branding &amp; Web Design work {arrow_svg}</a>
+          </aside>
+          <div class="v2-case-stages">{stages_html}</div>
+        </div>
+        {logo_block}
+        {brandbook_block}
+        {outcome_html}
+      </div>
+    </section>
+
+    <section class="v2-featured" style="border-top:1px solid var(--border)">
+      <div class="wrap">
+        <div class="v2-sec-head"><h2 class="v2-sec-t">More Branding &amp; Web Design</h2></div>
+        <div class="v2-proj-grid">{other_cards}</div>
+      </div>
+    </section>
+    </div>'''
 
     return f'''    <div class="v2-case-accent" style="--brand-accent:{accent}">
     <section class="v2-phero">

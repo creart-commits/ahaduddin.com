@@ -150,6 +150,14 @@
     });
   });
 
+  /* ---------- Play a game (Coming Soon) ---------- */
+  var gameBtn = $('[data-game-soon]'), gameMsg = $('[data-game-msg]');
+  if (gameBtn && gameMsg) {
+    gameBtn.addEventListener('click', function () {
+      gameMsg.hidden = false;
+    });
+  }
+
   /* ---------- Brand Book Chapter Filter ---------- */
   $$('[data-bb-group]').forEach(function (grp) {
     var tabs = $$('[data-bb-tab]', grp);

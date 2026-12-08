@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '40'
+VER = '41'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -199,16 +199,13 @@ def shell(r, title, desc, nav_key, body):
   <div class="v2-grain" aria-hidden="true"></div>
   <header class="v2-head" data-head>
     <div class="wrap v2-head-in">
-      <a class="v2-brand" href="{r}">{BRAND_SVG}Ahad Uddin</a>
-      <nav class="v2-nav" aria-label="Primary">
-        {nav_link('', 'Home', 'home')}
-        {nav_link('work/', 'Work', 'work')}
-        {nav_link('about/', 'About', 'about')}
+      <div class="v2-head-left">
         {nav_link('contact/', 'Contact', 'contact')}
-      </nav>
+      </div>
+      <a class="v2-brand" href="{r}">{BRAND_SVG}Ahad Uddin</a>
       <div class="v2-head-actions">
+        {nav_link('work/', 'Work', 'work')}
         <button class="v2-theme-btn" type="button" data-theme-toggle aria-pressed="false"><span data-theme-label>Dark</span></button>
-        <a class="mod-btn mod-btn--sm v2-head-cta" href="{r}contact/">Get in Touch {ARROW_SVG}</a>
         <button class="v2-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
           <span class="v2-burger-box" aria-hidden="true">
             <span class="v2-mline _t"></span>
@@ -221,10 +218,13 @@ def shell(r, title, desc, nav_key, body):
   </header>
 
   <div class="v2-drawer" data-drawer hidden>
-    <a href="{r}">Home</a>
-    <a href="{r}work/">Work (20)</a>
-    <a href="{r}about/">About</a>
+    <a href="{r}about/">Me</a>
+    <a href="{r}work/">Work</a>
     <a href="{r}contact/">Contact</a>
+    <button class="v2-drawer-game" type="button" data-game-soon>
+      <span>Play a game</span>
+      <span class="v2-game-badge" data-game-msg hidden>Coming soon</span>
+    </button>
   </div>
 
   <main>
