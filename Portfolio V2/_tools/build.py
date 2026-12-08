@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '42'
+VER = '43'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -335,19 +335,19 @@ def build_work():
     r = '../'
 
     tab01_items = [
-        ('NAK Hair', 'Premium A+', 'Concept to delivery beauty benchmark.', 'nak-hair'),
+        ('EltaMD', 'Walmart A+', 'First India-led Walmart A+.', 'eltamd'),
         ('ROH by NAK Hair', 'Sub-Brand Premium A+', 'Distinct sub-brand A+ inside the parent system.', 'roh-nak-hair'),
         ('Superfeet', 'Storefront Rebrand', 'Run Pacer Elite V2 storefront.', 'superfeet'),
-        ('Fill-Rite', 'Amazon Storefront', 'First India-led Storefront blueprint.', 'fill-rite'),
-        ('MegaFood', 'Brand Story (Concept B)', 'First India-led Brand Story.', 'megafood'),
-        ('EltaMD', 'Walmart A+', 'First India-led Walmart A+.', 'eltamd'),
-        ('FINIS', 'Image Stacks', 'Coming soon.', ''),
-        ('PetSafe', 'Image Stacks & Wireframes', 'Coming soon.', ''),
-        ('GAT Sport', 'Amazon Image Stack', 'Nine-panel conversion-driven pre-workout stack.', 'gat-sport'),
-        ('Keeps', 'Premium A+', 'Physician-backed hair regrowth A+ system.', 'keeps'),
         ('Goodyear', 'Premium A+', 'Five-module automotive Premium A+ build.', 'goodyear'),
         ('Alpino', 'Storefront & Premium A+', 'Amazon India storefront and 8-module Premium A+.', 'alpino'),
+        ('NAK Hair', 'Premium A+', 'Concept to delivery beauty benchmark.', 'nak-hair'),
+        ('GAT Sport', 'Amazon Image Stack', 'Nine-panel conversion-driven pre-workout stack.', 'gat-sport'),
+        ('MegaFood', 'Brand Story (Concept B)', 'First India-led Brand Story.', 'megafood'),
+        ('Fill-Rite', 'Amazon Storefront', 'First India-led Storefront blueprint.', 'fill-rite'),
+        ('Keeps', 'Premium A+', 'Physician-backed hair regrowth A+ system.', 'keeps'),
         ('Foxtale', 'Amazon Storefront', 'Amazon India storefront home design.', 'foxtale'),
+        ('FINIS', 'Image Stacks', 'Coming soon.', ''),
+        ('PetSafe', 'Image Stacks & Wireframes', 'Coming soon.', ''),
     ]
     tab01_cards_list = []
     for t, tag, d, slug in tab01_items:
