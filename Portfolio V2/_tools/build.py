@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '45'
+VER = '46'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -207,6 +207,7 @@ def shell(r, title, desc, nav_key, body):
         </a>
         {nav_link('contact/', 'Contact', 'contact')}
       </div>
+      <a class="v2-pill-name" href="{r}">Ahad Uddin</a>
       <nav class="v2-pill-group v2-pill-right" aria-label="Primary">
         {nav_link('work/', 'Work', 'work')}
         {nav_link('about/', 'About', 'about')}
