@@ -69,7 +69,8 @@ img,svg{display:block;max-width:100%}
 .v2-pill-group{display:inline-flex;align-items:center;gap:6px;padding:4px;border-radius:100px;background:#1d1d1d}
 .v2-pill-left{justify-self:start;padding-left:6px;padding-right:6px}
 .v2-pill-right{justify-self:end;padding-left:6px;padding-right:6px}
-.v2-pill-name{justify-self:center;font-family:'Caveat',cursive;font-size:clamp(24px,2.2vw,28px);font-weight:600;line-height:1;letter-spacing:.01em;color:#ffffff;white-space:nowrap;padding:0 8px;transition:opacity .2s}
+.v2-pill-name{justify-self:center;font-family:'Rubik Iso',sans-serif;font-size:clamp(18px,1.8vw,22px);font-weight:400;line-height:1;letter-spacing:.02em;color:#ffffff;white-space:nowrap;padding:0 8px;transition:opacity .2s}
+.v2-pill-name b{font-weight:400;color:var(--primary)}
 .v2-pill-name:hover{opacity:.8}
 .v2-pill-logo{width:38px;height:38px;border-radius:50%;background:#ffffff;color:#0f0f0f;display:grid;place-items:center;flex-shrink:0;transition:transform .25s var(--ease)}
 .v2-pill-logo:hover{transform:scale(1.06)}
@@ -84,6 +85,7 @@ img,svg{display:block;max-width:100%}
 [data-theme="light"] .v2-pill-nav{background:#ffffff;border-color:var(--border);box-shadow:0 12px 32px -12px rgba(15,15,15,.14)}
 [data-theme="light"] .v2-pill-group{background:#f0f0ec}
 [data-theme="light"] .v2-pill-name{color:#0f0f0f}
+[data-theme="light"] .v2-pill-name b{color:var(--accent-text)}
 [data-theme="light"] .v2-pill-logo{background:#0f0f0f;color:#ffffff}
 [data-theme="light"] .v2-pill-group a:not(.v2-pill-logo){color:rgba(15,15,15,.72)}
 [data-theme="light"] .v2-pill-group a:not(.v2-pill-logo):hover{color:#0f0f0f}
