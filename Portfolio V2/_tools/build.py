@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '24'
+VER = '25'
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
     AMAZON_CASES = json.load(_f)
@@ -25,6 +25,35 @@ def clean_copy(text):
     t = re.sub(r'\s*Source:\s*Asana[^.]*\.?', '', t)
     t = re.sub(r'\s{2,}', ' ', t).strip()
     return t
+
+
+def short_sentence(text, max_len=115):
+    t = clean_copy(text)
+    if not t:
+        return ''
+    first = t.split('. ')[0].strip()
+    if len(first) <= max_len:
+        return first.rstrip('.') + '.'
+    return first[:max_len].rsplit(' ', 1)[0].rstrip('.,;:') + '.'
+
+
+AMAZON_CARD_THUMBS = {
+    'nak-hair': ('amazon/nak-hair/NAK-Hair_Desktop_APlus-Only_2x.jpg', True),
+    'roh-nak-hair': ('amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg', True),
+    'superfeet': ('amazon/superfeet/Superfeet_Home_Module-03-Feature_2x.jpg', False),
+    'fill-rite': ('amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg', True),
+    'megafood': ('amazon/megafood/MegaFood_V2_Page2_Modules-Overview_2x.jpg', False),
+    'eltamd': ('amazon/eltamd/EltaMD_Walmart-APlus_Full-Section_2x.jpg', True),
+}
+
+AMAZON_FULL_VIEW = {
+    'nak-hair': 'amazon/nak-hair/NAK-Hair_Desktop_Full_2x.jpg',
+    'roh-nak-hair': 'amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg',
+    'superfeet': 'amazon/superfeet/Superfeet_Home_Module-03-Feature_2x.jpg',
+    'fill-rite': 'amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg',
+    'megafood': 'amazon/megafood/MegaFood_V2_Desktop-Mockup_2x.jpg',
+    'eltamd': 'amazon/eltamd/EltaMD_Walmart-APlus_Full-Section_2x.jpg',
+}
 
 BRAND_SVG = (
     '<span class="v2-brand-mark" aria-hidden="true">'
@@ -254,7 +283,7 @@ def shell(r, title, desc, nav_key, body):
 '''
 
 
-def uniform_card(r, title, tag, desc='', img_src='', href='', slot_id='', contain=False):
+def uniform_card(r, title, tag, desc='', img_src='', href='', slot_id='', crop_top=False):
     if img_src:
         zoom_attrs = '' if href else f' data-zoomable data-zoom-cap="{E(title)} · {E(tag)}"'
         over_txt = 'View Case Study &#8599;' if href else 'View &#8599;'
@@ -266,7 +295,7 @@ def uniform_card(r, title, tag, desc='', img_src='', href='', slot_id='', contai
         media = f'<div class="v2-slot" style="aspect-ratio:16/11;min-height:0;border:0;border-radius:0" data-slot="{E(slot_id)}"><span class="v2-slot-label">{E(slot_id)}</span></div>'
 
     desc_html = f'<p class="v2-proj-d">{E(desc)}</p>' if desc else ''
-    cls = 'v2-proj v2-proj--contain' if contain else 'v2-proj'
+    cls = 'v2-proj v2-proj--top' if crop_top else 'v2-proj'
     tag_open = f'<a class="{cls}" href="{href}">' if href else f'<div class="{cls}">'
     tag_close = '</a>' if href else '</div>'
     return (
@@ -283,22 +312,17 @@ def build_work():
     r = '../'
 
     tab01_items = [
-        ('NAK Hair', 'Premium A+', 'Concept to delivery beauty benchmark.', 'nak-hair', 'nak-hair.jpg'),
-        ('ROH by NAK Hair', 'Sub-Brand Premium A+', 'Distinct sub-brand A+ inside the parent system.', 'roh-nak-hair', 'roh-nak-hair.jpg'),
-        ('Superfeet', 'Storefront Rebrand', 'Homepage art direction and visual options.', 'superfeet', 'superfeet.jpg'),
-        ('Fill-Rite', 'Amazon Storefront', 'First India-led Storefront blueprint.', 'fill-rite', 'fill-rite.jpg'),
-        ('MegaFood', 'Brand Story (Concept B)', 'First India-led Brand Story.', 'megafood', 'megafood.jpg'),
-        ('EltaMD', 'Walmart A+ & Static Ads', 'First India-led Walmart A+.', 'eltamd', 'eltamd.jpg'),
-        ('FINIS', 'Image Stacks · ~120 SKUs', 'Multi-language updates in 3 days.', '', 'finis.jpg'),
-        ('PetSafe', 'Image Stacks & Wireframes', 'Concept-to-Figma system build.', '', 'petsafe.jpg'),
+        ('NAK Hair', 'Premium A+', 'Concept to delivery beauty benchmark.', 'nak-hair'),
+        ('ROH by NAK Hair', 'Sub-Brand Premium A+', 'Distinct sub-brand A+ inside the parent system.', 'roh-nak-hair'),
+        ('Superfeet', 'Storefront Rebrand', 'Homepage art direction and visual options.', 'superfeet'),
+        ('Fill-Rite', 'Amazon Storefront', 'First India-led Storefront blueprint.', 'fill-rite'),
+        ('MegaFood', 'Brand Story (Concept B)', 'First India-led Brand Story.', 'megafood'),
+        ('EltaMD', 'Walmart A+ & Static Ads', 'First India-led Walmart A+.', 'eltamd'),
     ]
     tab01_cards_list = []
-    for t, tag, d, slug, fn in tab01_items:
-        cs = AMAZON_BY_SLUG.get(slug)
-        if cs and cs.get('web_cover'):
-            tab01_cards_list.append(uniform_card(r, t, tag, d, img_src=f'assets/{cs["web_cover"]}', href=f'{r}work/{slug}/', contain=True))
-        else:
-            tab01_cards_list.append(uniform_card(r, t, tag, d, slot_id=f'uploads/{fn}'))
+    for t, tag, d, slug in tab01_items:
+        thumb, crop_top = AMAZON_CARD_THUMBS[slug]
+        tab01_cards_list.append(uniform_card(r, t, tag, d, img_src=f'assets/{thumb}', href=f'{r}work/{slug}/', crop_top=crop_top))
     tab01_cards = ''.join(tab01_cards_list)
     ecom_existing = ''.join(proj_card(p, r) for p in data.P if p['cat'] == 'ecom')
     tab01_all_cards = tab01_cards + ecom_existing
@@ -687,62 +711,16 @@ def build_cases():
         write_page(f'work/{p["slug"]}/index.html', shell(r, f'{p["title"]} · Ahad Uddin · Portfolio V2', p['tagline'], 'work', body))
 
     # Structured Amazon & Walmart Case Studies (from PortfolioData)
-    full_keywords = ('full page', 'a+ only', 'full section', 'desktop mockup', 'modules overview')
+    full_keywords = ('full page', 'a+ only', 'full section', 'desktop mockup', 'modules overview', 'mobile full')
     for idx, cs in enumerate(AMAZON_CASES):
         slug = cs['project']
-        intro = clean_copy(cs.get('intro', ''))
-        role = clean_copy(cs.get('role', ''))
-        why = clean_copy(cs.get('why', ''))
-        goal = clean_copy(cs.get('goal', ''))
-        how = clean_copy(cs.get('how_it_looks', ''))
-        strategy = clean_copy(cs.get('strategy', ''))
-        outcome = clean_copy(cs.get('outcome', ''))
+        subtext = short_sentence(cs.get('intro', ''), max_len=115)
+        full_view_img = AMAZON_FULL_VIEW.get(slug) or cs.get('web_hero') or cs.get('web_cover')
 
-        stage_defs = [
-            ('01 · Context & Why', 'Why This Was Built', why),
-            ('02 · Objective', 'Project Goal', goal),
-            ('03 · Visual Direction', 'Art Direction & Look', how),
-            ('04 · System & Strategy', 'Architecture & Execution', strategy),
-            ('05 · Outcome', 'Delivery & Impact', outcome),
+        module_views = [
+            mod for mod in cs.get('modules', [])
+            if mod.get('web_file') and not any(k in mod.get('name', '').lower() for k in full_keywords)
         ]
-        stages_html = ''.join(
-            f'<article class="v2-stage">'
-            f'<span class="v2-stage-k mono">{E(k)}</span>'
-            f'<h3>{E(st_t)}</h3>'
-            f'<p>{E(st_d)}</p>'
-            f'</article>'
-            for k, st_t, st_d in stage_defs if st_d
-        )
-
-        full_views = []
-        module_views = []
-        for mod in cs.get('modules', []):
-            if not mod.get('web_file'):
-                continue
-            mname = mod.get('name', '')
-            if any(k in mname.lower() for k in full_keywords):
-                full_views.append(mod)
-            else:
-                module_views.append(mod)
-
-        full_html = ''
-        if full_views:
-            grid_cls = 'v2-scroll-grid v2-scroll-grid--single' if len(full_views) == 1 else 'v2-scroll-grid'
-            cards = ''.join(
-                f'<div class="v2-scroll-card">'
-                f'<div class="v2-scroll-bar"><strong>{E(m["name"])}</strong><span>Scroll to inspect &darr; &middot; Click to zoom</span></div>'
-                f'<div class="v2-scroll-frame">'
-                f'<img src="{r}assets/{m["web_file"]}" alt="{E(cs["title"])} — {E(m["name"])}" loading="lazy" decoding="async" data-zoomable data-zoom-cap="{E(cs["title"])} · {E(m["name"])}">'
-                f'</div></div>'
-                for m in full_views
-            )
-            full_html = (
-                f'<div class="v2-case-sec-head">'
-                f'<h2>Full Page Layouts</h2>'
-                f'<span>Scroll inside the frame or click any view to expand</span>'
-                f'</div>'
-                f'<div class="{grid_cls}">{cards}</div>'
-            )
 
         mod_html = ''
         if module_views:
@@ -754,15 +732,15 @@ def build_cases():
                 f'<div class="v2-mod-copy">'
                 f'<span class="v2-mod-k">Module {i + 1:02d}</span>'
                 f'<h3>{E(m["name"])}</h3>'
-                f'<p>{E(clean_copy(m.get("purpose", "")))}</p>'
+                f'<p>{E(short_sentence(m.get("purpose", ""), max_len=95))}</p>'
                 f'</div>'
                 f'</article>'
                 for i, m in enumerate(module_views)
             )
             mod_html = (
                 f'<div class="v2-case-sec-head">'
-                f'<h2>Module-by-Module Breakdown</h2>'
-                f'<span>{len(module_views)} modules &middot; Click any visual to inspect full resolution</span>'
+                f'<h2>Modules</h2>'
+                f'<span>{len(module_views)} modules &middot; Click any visual to expand</span>'
                 f'</div>'
                 f'<div class="v2-mod-grid">{mcards}</div>'
             )
@@ -774,10 +752,10 @@ def build_cases():
                 r,
                 o['title'],
                 o['type'],
-                clean_copy(o.get('intro', ''))[:96].rstrip('.') + '.',
-                img_src=f'assets/{o["web_cover"]}',
+                short_sentence(o.get('intro', ''), max_len=85),
+                img_src=f'assets/{AMAZON_CARD_THUMBS[o["project"]][0]}',
                 href=f'{r}work/{o["project"]}/',
-                contain=True,
+                crop_top=AMAZON_CARD_THUMBS[o['project']][1],
             )
             for o in (o1, o2)
         )
@@ -785,34 +763,15 @@ def build_cases():
         body = f'''    <section class="v2-phero">
       <div class="wrap">
         <h1 class="v2-h1" data-load>{E(cs["title"])}</h1>
-        <p class="v2-sec-s" data-load>{E(intro)}</p>
-        <div class="v2-case-meta" data-load>
-          <span class="v2-chip">Platform: {E(cs.get("platform", "Amazon"))}</span>
-          <span class="v2-chip">Deliverable: {E(cs.get("type", ""))}</span>
-          <span class="v2-chip">Visuals: {len(cs.get("modules", []))} assets</span>
-        </div>
+        <p class="v2-sec-s" data-load>{E(subtext)}</p>
       </div>
     </section>
 
-    <section style="padding-bottom:clamp(40px,6vw,72px)">
-      <div class="wrap">
-        <div class="v2-case-hero-img v2-case-hero-img--full" data-load>
-          <img src="{r}assets/{cs["web_cover"]}" alt="{E(cs["title"])}" decoding="async" data-zoomable data-zoom-cap="{E(cs["title"])} · {E(cs.get("type", ""))}">
+    <section style="padding-bottom:clamp(48px,6vw,84px)">
+      <div class="v2-full-wrap">
+        <div class="v2-full-shot" data-load>
+          <img src="{r}assets/{full_view_img}" alt="{E(cs["title"])} full page view" decoding="async" data-zoomable data-zoom-cap="{E(cs["title"])} · Full View">
         </div>
-        <div class="v2-case-story">
-          <aside class="v2-case-sticky">
-            <h2 style="font-size:22px;font-weight:500;letter-spacing:-.02em">{E(cs["title"])}</h2>
-            <p style="font-size:14px;color:var(--muted)">{E(cs.get("type", ""))}</p>
-            <div style="border-top:1px solid var(--border);padding-top:12px;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px">
-              <div><strong style="color:var(--text)">Platform:</strong> {E(cs.get("platform", "Amazon"))}</div>
-              <div><strong style="color:var(--text)">Role:</strong> {E(role)}</div>
-              <div><strong style="color:var(--text)">Scope:</strong> {len(module_views)} modules{f" + {len(full_views)} full views" if full_views else ""}</div>
-            </div>
-            <a class="mod-btn mod-btn--sm" href="{r}work/" style="margin-top:6px;align-self:flex-start">All Projects {ARROW_SVG}</a>
-          </aside>
-          <div class="v2-case-stages">{stages_html}</div>
-        </div>
-        {full_html}
         {mod_html}
       </div>
     </section>
@@ -825,7 +784,7 @@ def build_cases():
         <div class="v2-proj-grid">{other_cards}</div>
       </div>
     </section>'''
-        write_page(f'work/{slug}/index.html', shell(r, f'{cs["title"]} · Ahad Uddin · Portfolio V2', intro, 'work', body))
+        write_page(f'work/{slug}/index.html', shell(r, f'{cs["title"]} · Ahad Uddin · Portfolio V2', subtext, 'work', body))
 
 
 def build_about():
