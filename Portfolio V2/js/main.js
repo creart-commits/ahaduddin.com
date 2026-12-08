@@ -283,58 +283,107 @@
        .from('.v2-portrait-wrap', { scale: 0.82, opacity: 0, duration: 0.95 }, '-=0.55');
 
     if (vwHero) {
-      var vwChars = $$('.v2-vw-ch', vwHero);
-      var baseW = 400;
-      var maxW = 900;
-      var vwState = vwChars.map(function (el) { return { el: el, w: baseW }; });
-      var mx = -9999, my = -9999, active = false, rafId = 0;
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var clamp = function (v, a, b) { return v < a ? a : v > b ? b : v; };
+      var smooth = function (t) { return t * t * (3 - 2 * t); };
+      var REST_W = 900, MIN_W = 240, WAVE_MS = 1700;
+      var letters = [], mx = 0, my = 0, inside = false, running = false;
+      var waveX = null, waveT0 = 0, lastTouch = 0, heroVisible = true, idleTimer = 0;
 
-      function tickVw() {
-        var settled = true;
-        for (var i = 0; i < vwState.length; i++) {
-          var item = vwState[i];
-          var targetW = baseW;
-          if (active && fine) {
-            var rect = item.el.getBoundingClientRect();
-            var cx = rect.left + rect.width * 0.5;
-            var cy = rect.top + rect.height * 0.5;
-            var dist = Math.hypot(mx - cx, my - cy);
-            var influence = Math.max(0, 1 - dist / 280);
-            var easeInf = influence * influence * (3 - 2 * influence);
-            targetW = baseW + easeInf * (maxW - baseW);
-          }
-          var diff = targetW - item.w;
-          if (Math.abs(diff) > 0.5) {
-            item.w += diff * 0.16;
-            settled = false;
-          } else {
-            item.w = targetW;
-          }
-          var wRound = Math.round(item.w);
-          item.el.style.fontVariationSettings = '"wght" ' + wRound;
-          item.el.style.fontWeight = wRound;
-        }
-        if (active || !settled) {
-          rafId = requestAnimationFrame(tickVw);
-        } else {
-          rafId = 0;
-        }
+      function fitVw() {
+        var lines = $$('.v2-vw-line', vwHero);
+        var w = vwHero.clientWidth - 36;
+        if (!lines.length || w <= 0) return;
+        vwHero.classList.add('measuring');
+        vwHero.style.fontSize = '100px';
+        var max = 0;
+        lines.forEach(function (l) { max = Math.max(max, l.getBoundingClientRect().width); });
+        vwHero.classList.remove('measuring');
+        if (max) vwHero.style.fontSize = Math.min(116, 100 * w / max).toFixed(2) + 'px';
+        cacheVw();
       }
 
-      function startVw() {
-        if (!rafId) rafId = requestAnimationFrame(tickVw);
+      function cacheVw() {
+        var wr = vwHero.getBoundingClientRect();
+        letters = $$('.v2-vw-ch', vwHero).map(function (c) {
+          var r = c.getBoundingClientRect();
+          return { el: c, cx: r.left - wr.left + r.width / 2, cy: r.top - wr.top + r.height / 2, v: 0, last: -1 };
+        });
       }
 
-      vwHero.addEventListener('pointermove', function (e) {
-        mx = e.clientX;
-        my = e.clientY;
-        active = true;
-        startVw();
-      });
-      vwHero.addEventListener('pointerleave', function () {
-        active = false;
-        startVw();
-      });
+      function applyVw(l) {
+        var w = REST_W - (REST_W - MIN_W) * l.v;
+        l.el.style.fontVariationSettings = l.v < 0.002 ? '' : '"wght" ' + w.toFixed(1);
+        l.last = l.v;
+      }
+
+      function frameVw() {
+        var busy = inside || waveX !== null;
+        if (waveX !== null) {
+          var we = (performance.now() - waveT0) / WAVE_MS;
+          if (we >= 1) waveX = null;
+          else {
+            var ww = vwHero.clientWidth, fs0 = parseFloat(vwHero.style.fontSize) || 100, pad = fs0 * 1.6;
+            waveX = -pad + (ww + pad * 2) * (we < 0.5 ? 2 * we * we : 1 - Math.pow(-2 * we + 2, 2) / 2);
+          }
+        }
+        if (letters.length) {
+          var wr = vwHero.getBoundingClientRect(), px = mx - wr.left, py = my - wr.top;
+          var fs = parseFloat(vwHero.style.fontSize) || 100, R = fs * 2.6;
+          letters.forEach(function (l) {
+            var t = 0;
+            if (inside) {
+              var dx = px - l.cx, dy = (py - l.cy) * 1.25;
+              t = smooth(clamp(1 - Math.sqrt(dx * dx + dy * dy) / R, 0, 1));
+            }
+            if (waveX !== null) {
+              var wt = smooth(clamp(1 - Math.abs(waveX - l.cx) / (R * 0.55), 0, 1)) * 0.9;
+              if (wt > t) t = wt;
+            }
+            l.v += (t - l.v) * (inside || waveX !== null ? 0.16 : 0.06);
+            if (Math.abs(t - l.v) < 0.001) l.v = t;
+            if (l.v > 0.0005 && l.v !== t) busy = true;
+            if (Math.abs(l.v - l.last) > 0.003 || (l.v === 0 && l.last !== 0)) applyVw(l);
+          });
+        }
+        if (busy) requestAnimationFrame(frameVw); else running = false;
+      }
+
+      function kickVw() { if (!running && !reduceMotion) { running = true; requestAnimationFrame(frameVw); } }
+
+      fitVw();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitVw);
+      window.addEventListener('resize', fitVw);
+
+      if (!reduceMotion) {
+        hero.addEventListener('pointermove', function (e) {
+          if (e.pointerType !== 'mouse' || !fine) return;
+          mx = e.clientX; my = e.clientY; inside = true; kickVw();
+        });
+        hero.addEventListener('pointerleave', function () { inside = false; kickVw(); });
+        var tp = function (e) { var t = e.touches && e.touches[0]; if (!t) return; mx = t.clientX; my = t.clientY; inside = true; lastTouch = performance.now(); kickVw(); };
+        var tEnd = function () { inside = false; lastTouch = performance.now(); kickVw(); };
+        hero.addEventListener('touchstart', tp, { passive: true });
+        hero.addEventListener('touchmove', tp, { passive: true });
+        hero.addEventListener('touchend', tEnd, { passive: true });
+        hero.addEventListener('touchcancel', tEnd, { passive: true });
+
+        function waveVw() {
+          if (!letters.length || inside || document.hidden) return;
+          waveT0 = performance.now(); waveX = -1e4; kickVw();
+        }
+        function scheduleIdle() {
+          clearTimeout(idleTimer);
+          idleTimer = setTimeout(function () {
+            if (heroVisible && !inside && performance.now() - lastTouch > 4000) waveVw();
+            scheduleIdle();
+          }, 7000 + Math.random() * 3000);
+        }
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function (en) { heroVisible = en[0].isIntersecting; }, { threshold: 0.35 }).observe(hero);
+        }
+        setTimeout(function () { cacheVw(); waveVw(); scheduleIdle(); }, 900);
+      }
     }
 
     [

@@ -115,9 +115,10 @@ img,svg{display:block;max-width:100%}
 .v2-echo-out._3{z-index:-3;transform:translate3d(0,30px,0) scale(.88);opacity:.65;-webkit-text-stroke-color:color-mix(in srgb,var(--text) 20%,transparent)}
 .v2-echo-out._4{z-index:-4;transform:translate3d(0,40px,0) scale(.84);opacity:.48;-webkit-text-stroke-color:color-mix(in srgb,var(--text) 14%,transparent)}
 /* Creart Studio–style Variable Weight Kinetic Hero */
-.v2-vw-title{font-family:'Big Shoulders Display',var(--body);font-weight:400;font-variation-settings:"wght" 400;font-size:clamp(2.5rem,6.2vw,6rem);line-height:.92;letter-spacing:-.01em;text-transform:uppercase;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:4px;cursor:default;padding:10px 16px;user-select:none;max-width:100%}
-.v2-vw-line{display:inline-flex;align-items:baseline;justify-content:center}
-.v2-vw-ch{display:inline-block;will-change:font-variation-settings;font-variation-settings:"wght" 400}
+.v2-vw-title{font-family:'Big Shoulders Display',var(--body);font-weight:900;font-variation-settings:"wght" 900;font-size:clamp(2.5rem,6.2vw,6rem);line-height:.92;letter-spacing:-.01em;text-transform:uppercase;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:4px;cursor:default;padding:10px 16px;user-select:none;width:100%;max-width:980px}
+.v2-vw-title.measuring .v2-vw-line{white-space:nowrap}
+.v2-vw-line{display:inline-flex;align-items:baseline;justify-content:center;white-space:nowrap}
+.v2-vw-ch{display:inline-block;will-change:font-variation-settings}
 .v2-vw-space{display:inline-block;width:.22em}
 .v2-hero-sub{margin-top:28px;max-width:48ch;font-size:15.5px;line-height:1.55;color:var(--muted)}
 .v2-hero-actions{margin-top:24px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
