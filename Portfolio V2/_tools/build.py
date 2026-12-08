@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '48'
+VER = '49'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -221,7 +221,7 @@ def shell(r, title, desc, nav_key, body):
   <title>{E(title)}</title>
   <meta name="description" content="{E(desc)}">
   <meta name="color-scheme" content="dark light">
-  <script>(function(h){{h.classList.replace('no-js','js');try{{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:localStorage.getItem('v2-theme');if(t==='light'||t==='dark')h.dataset.theme=t;if(!matchMedia('(prefers-reduced-motion: reduce)').matches){{h.classList.add('ldr-on');setTimeout(function(){{h.classList.remove('ldr-on')}},4500)}}}}catch(e){{}}}})(document.documentElement);</script>
+  <script>(function(h){{h.classList.replace('no-js','js');try{{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:localStorage.getItem('v2-theme');if(t==='light'||t==='dark')h.dataset.theme=t;var o=sessionStorage.getItem('v2-nav-origin');if(o){{sessionStorage.removeItem('v2-nav-origin');try{{var p=JSON.parse(o);if(p&&typeof p.x==='number'){{h.style.setProperty('--wipe-x',p.x+'px');h.style.setProperty('--wipe-y',p.y+'px');h.style.setProperty('--wipe-r',(p.r||2000)+'px');h.classList.add('ldr-circle')}}}}catch(_){{}}}}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){{h.classList.add('ldr-on');setTimeout(function(){{h.classList.remove('ldr-on','ldr-circle')}},4500)}}}}catch(e){{}}}})(document.documentElement);</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&display=swap">

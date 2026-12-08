@@ -123,8 +123,14 @@ img,svg{display:block;max-width:100%}
 @keyframes ldrRise{to{transform:none}}
 @keyframes ldrUp{to{transform:translateY(-100%);visibility:hidden}}
 @keyframes ldrInUp{to{transform:translateY(-40vh);opacity:0}}
+@keyframes ldrCircleOut{to{clip-path:circle(0px at var(--wipe-x,50%) var(--wipe-y,50%));visibility:hidden}}
+@keyframes ldrFadeOut{to{opacity:0;transform:scale(.96)}}
+.ldr-circle.ldr-on .ldr{clip-path:circle(var(--wipe-r,150vmax) at var(--wipe-x,50%) var(--wipe-y,50%));animation:ldrCircleOut .68s cubic-bezier(.76,0,.24,1) 1.95s forwards}
+.ldr-circle.ldr-on .ldr-in{animation:ldrFadeOut .42s var(--ease) 1.88s forwards}
+.v2-wipe{position:fixed;inset:0;z-index:200;background:#0f0f0f;pointer-events:none;clip-path:circle(0px at var(--wipe-x,50%) var(--wipe-y,50%));transition:clip-path .44s cubic-bezier(.76,0,.24,1)}
+.v2-wipe.is-on{pointer-events:all;clip-path:circle(var(--wipe-r,150vmax) at var(--wipe-x,50%) var(--wipe-y,50%))}
 @media (max-width:809.98px){.ldr-mark{width:118px}.ldr-t{font-size:16px}.ldr-in{gap:16px}}
-@media (prefers-reduced-motion:reduce){.ldr-on .ldr{display:none}}
+@media (prefers-reduced-motion:reduce){.ldr-on .ldr,.v2-wipe{display:none}}
 @media (max-width:780px){
   .v2-pill-right{display:none}
   .v2-pill-burger{display:grid}
