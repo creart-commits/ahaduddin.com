@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '27'
+VER = '28'
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
     AMAZON_CASES = json.load(_f)
@@ -44,6 +44,9 @@ AMAZON_CARD_THUMBS = {
     'fill-rite': ('amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg', True),
     'megafood': ('amazon/megafood/MegaFood_V2_Page2_Modules-Overview_2x.jpg', False),
     'eltamd': ('amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg', True),
+    'gat-sport': ('amazon/gat-sport/GAT_ImageStack_Overview_White.jpg', False),
+    'keeps': ('amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg', True),
+    'goodyear': ('amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg', True),
 }
 
 AMAZON_FULL_VIEW = {
@@ -53,6 +56,9 @@ AMAZON_FULL_VIEW = {
     'fill-rite': 'amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg',
     'megafood': 'amazon/megafood/MegaFood_V2_Desktop-Mockup_2x.jpg',
     'eltamd': 'amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg',
+    'gat-sport': 'amazon/gat-sport/GAT_ImageStack_Overview_White.jpg',
+    'keeps': 'amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg',
+    'goodyear': 'amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg',
 }
 
 BRAND_SVG = (
@@ -318,6 +324,9 @@ def build_work():
         ('Fill-Rite', 'Amazon Storefront', 'First India-led Storefront blueprint.', 'fill-rite'),
         ('MegaFood', 'Brand Story (Concept B)', 'First India-led Brand Story.', 'megafood'),
         ('EltaMD', 'Walmart A+ & Static Ads', 'First India-led Walmart A+.', 'eltamd'),
+        ('GAT Sport', 'Amazon Image Stack', 'Nine-panel conversion-driven pre-workout stack.', 'gat-sport'),
+        ('Keeps', 'Premium A+', 'Physician-backed hair regrowth A+ system.', 'keeps'),
+        ('Goodyear', 'Premium A+', 'Five-module automotive Premium A+ build.', 'goodyear'),
     ]
     tab01_cards_list = []
     for t, tag, d, slug in tab01_items:
@@ -711,7 +720,7 @@ def build_cases():
         write_page(f'work/{p["slug"]}/index.html', shell(r, f'{p["title"]} · Ahad Uddin · Portfolio V2', p['tagline'], 'work', body))
 
     # Structured Amazon & Walmart Case Studies (from PortfolioData)
-    full_keywords = ('full page', 'a+ only', 'full section', 'desktop mockup', 'modules overview', 'mobile full')
+    full_keywords = ('full page', 'a+ only', 'full section', 'desktop mockup', 'modules overview', 'mobile full', 'overview on white', 'all treatments overview')
     for idx, cs in enumerate(AMAZON_CASES):
         slug = cs['project']
         subtext = short_sentence(cs.get('intro', ''), max_len=115)

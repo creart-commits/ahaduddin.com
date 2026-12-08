@@ -514,5 +514,227 @@
     "outcome": "Template applied to new SKUs for a July 2026 launch. [CONFIRM] The static ads part of this project has not been located.",
     "sources": "Asana: EltaMD | IS + A+, New Products | A+ | Production (1216405780424602); Metagenics WM A+ (references EltaMD file). Module purpose lines are inferred from module names.",
     "web_hero": "amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg"
+  },
+  {
+    "project": "gat-sport",
+    "title": "GAT Sport Nitraflex Advanced",
+    "type": "Amazon Image Stack",
+    "platform": "Amazon",
+    "folder": "09-GAT-Sport",
+    "hero": "GAT_ImageStack_Overview_White.png",
+    "modules": [
+      {
+        "name": "Overview on white",
+        "file": "GAT_ImageStack_Overview_White.png",
+        "purpose": "All nine panels in one view on a white backdrop.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_Overview_White.jpg"
+      },
+      {
+        "name": "Wireframe overview",
+        "file": "GAT_Wireframe_Overview_2x.png",
+        "purpose": "Lo-fi wireframe of the stack with the data note behind each panel.",
+        "web_file": "amazon/gat-sport/GAT_Wireframe_Overview_2x.jpg"
+      },
+      {
+        "name": "01 Hero",
+        "file": "GAT_ImageStack_01-Hero_2x.png",
+        "purpose": "Clean white-background product hero.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_01-Hero_2x.jpg"
+      },
+      {
+        "name": "02 Clean energy + pumps",
+        "file": "GAT_ImageStack_02-Clean-Energy-Pumps_2x.png",
+        "purpose": "Value proposition: 325mg clean energy, clinically dosed pumps, three benefits.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_02-Clean-Energy-Pumps_2x.jpg"
+      },
+      {
+        "name": "03 Tested for quality",
+        "file": "GAT_ImageStack_03-Tested-For-Quality_2x.png",
+        "purpose": "Trust: third-party tested, clinically dosed, cGMP manufactured.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_03-Tested-For-Quality_2x.jpg"
+      },
+      {
+        "name": "04 Explosive energy, laser focus",
+        "file": "GAT_ImageStack_04-Explosive-Energy-Laser-Focus_2x.png",
+        "purpose": "Outcome: gym performance scene.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_04-Explosive-Energy-Laser-Focus_2x.jpg"
+      },
+      {
+        "name": "05 Clinically dosed",
+        "file": "GAT_ImageStack_05-Clinically-Dosed_2x.png",
+        "purpose": "Mechanism: caffeine > energy, beta-alanine > endurance, Nitrosigine > pumps, electrolytes > hydration.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_05-Clinically-Dosed_2x.jpg"
+      },
+      {
+        "name": "06 Why Nitraflex stands apart",
+        "file": "GAT_ImageStack_06-Why-Nitraflex-Stands-Apart_2x.png",
+        "purpose": "Differentiation table against others.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_06-Why-Nitraflex-Stands-Apart_2x.jpg"
+      },
+      {
+        "name": "07 How to use",
+        "file": "GAT_ImageStack_07-How-To-Use_2x.png",
+        "purpose": "Objection handling: start with half a scoop, adjust water, shake 10-15 seconds.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_07-How-To-Use_2x.jpg"
+      },
+      {
+        "name": "08 Supplement facts",
+        "file": "GAT_ImageStack_08-Supplement-Facts_2x.png",
+        "purpose": "Rebuilt supplement facts panel.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_08-Supplement-Facts_2x.jpg"
+      },
+      {
+        "name": "09 For serious training",
+        "file": "GAT_ImageStack_09-For-Serious-Training_2x.png",
+        "purpose": "Brand identity: 25+ years, legacy badging.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_09-For-Serious-Training_2x.jpg"
+      }
+    ],
+    "intro": "Nine-panel Amazon image stack for GAT Sport Nitraflex Advanced pre-workout (Version 1), built from the conversion audit.",
+    "role": "Design. [CONFIRM exact personal scope]",
+    "strategy": "Panels follow the audit wireframe: hero, value proposition, trust, mechanism, objection handling (how to use), differentiation, outcome, supplement facts, brand identity. Each panel is tied to a data point (caffeine = 72% revenue driver, beta-alanine = 79% category sales driver, taste and solubility = top complaints, banned-substance tested = high-impact attribute).",
+    "outcome": "[CONFIRM]",
+    "sources": "Figma files only. Module purposes inferred from layer names and copy.",
+    "web_hero": "amazon/gat-sport/GAT_ImageStack_Overview_White.jpg"
+  },
+  {
+    "project": "keeps",
+    "title": "Keeps",
+    "type": "Premium A+",
+    "platform": "Amazon",
+    "folder": "10-Keeps",
+    "hero": "Keeps_Premium-APlus_Desktop-Mockup_2x.png",
+    "modules": [
+      {
+        "name": "Desktop mockup",
+        "file": "Keeps_Premium-APlus_Desktop-Mockup_2x.png",
+        "purpose": "Treatments stacked in the Amazon page view.",
+        "web_file": "amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg"
+      },
+      {
+        "name": "All treatments overview",
+        "file": "Keeps_All-Treatments_Overview_1x.png",
+        "purpose": "Desktop and mobile of all five treatments side by side.",
+        "web_file": "amazon/keeps/Keeps_All-Treatments_Overview_1x.jpg"
+      },
+      {
+        "name": "Treatment 1 Desktop",
+        "file": "Keeps_Treatment-1_Desktop_2x.png",
+        "purpose": "Treatment 1 desktop layout.",
+        "web_file": "amazon/keeps/Keeps_Treatment-1_Desktop_2x.jpg"
+      },
+      {
+        "name": "Treatment 1 Mobile",
+        "file": "Keeps_Treatment-1_Mobile_2x.png",
+        "purpose": "Treatment 1 mobile layout.",
+        "web_file": "amazon/keeps/Keeps_Treatment-1_Mobile_2x.jpg"
+      },
+      {
+        "name": "Treatment 2 Desktop",
+        "file": "Keeps_Treatment-2_Desktop_2x.png",
+        "purpose": "Treatment 2 desktop layout.",
+        "web_file": "amazon/keeps/Keeps_Treatment-2_Desktop_2x.jpg"
+      },
+      {
+        "name": "Treatment 2 Mobile",
+        "file": "Keeps_Treatment-2_Mobile_2x.png",
+        "purpose": "Treatment 2 mobile layout.",
+        "web_file": "amazon/keeps/Keeps_Treatment-2_Mobile_2x.jpg"
+      },
+      {
+        "name": "Treatment 3 Desktop",
+        "file": "Keeps_Treatment-3_Desktop_2x.png",
+        "purpose": "Treatment 3 desktop layout.",
+        "web_file": "amazon/keeps/Keeps_Treatment-3_Desktop_2x.jpg"
+      },
+      {
+        "name": "Treatment 3 Mobile",
+        "file": "Keeps_Treatment-3_Mobile_2x.png",
+        "purpose": "Treatment 3 mobile layout.",
+        "web_file": "amazon/keeps/Keeps_Treatment-3_Mobile_2x.jpg"
+      },
+      {
+        "name": "Treatment 4 Desktop",
+        "file": "Keeps_Treatment-4_Desktop_2x.png",
+        "purpose": "Treatment 4 desktop layout.",
+        "web_file": "amazon/keeps/Keeps_Treatment-4_Desktop_2x.jpg"
+      },
+      {
+        "name": "Treatment 4 Mobile",
+        "file": "Keeps_Treatment-4_Mobile_2x.png",
+        "purpose": "Treatment 4 mobile layout.",
+        "web_file": "amazon/keeps/Keeps_Treatment-4_Mobile_2x.jpg"
+      },
+      {
+        "name": "Treatment 5 Desktop",
+        "file": "Keeps_Treatment-5_Desktop_2x.png",
+        "purpose": "Treatment 5 desktop layout.",
+        "web_file": "amazon/keeps/Keeps_Treatment-5_Desktop_2x.jpg"
+      },
+      {
+        "name": "Treatment 5 Mobile",
+        "file": "Keeps_Treatment-5_Mobile_2x.png",
+        "purpose": "Treatment 5 mobile layout.",
+        "web_file": "amazon/keeps/Keeps_Treatment-5_Mobile_2x.jpg"
+      }
+    ],
+    "intro": "Premium A+ concept for Keeps (hair regrowth, Minoxidil), shown as a desktop mockup plus five treatments in desktop and mobile.",
+    "role": "Design. [CONFIRM exact personal scope]",
+    "strategy": "Physician-backed, honest-timeline messaging. Treatments: brand message, real results (before/after), product explainer, expectation timeline.",
+    "outcome": "[CONFIRM]",
+    "sources": "Figma files only. Module purposes inferred from layer names and copy.",
+    "web_hero": "amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg"
+  },
+  {
+    "project": "goodyear",
+    "title": "Goodyear",
+    "type": "Premium A+",
+    "platform": "Amazon",
+    "folder": "11-Goodyear",
+    "hero": "Goodyear_Premium-APlus_Desktop-Mockup_2x.png",
+    "modules": [
+      {
+        "name": "Desktop mockup",
+        "file": "Goodyear_Premium-APlus_Desktop-Mockup_2x.png",
+        "purpose": "All five modules stacked in the Amazon page view.",
+        "web_file": "amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg"
+      },
+      {
+        "name": "M1",
+        "file": "Goodyear_Module_M1_2x.png",
+        "purpose": "Premium full-image module 1. [CONFIRM purpose]",
+        "web_file": "amazon/goodyear/Goodyear_Module_M1_2x.jpg"
+      },
+      {
+        "name": "M2",
+        "file": "Goodyear_Module_M2_2x.png",
+        "purpose": "Premium full-image module 2. [CONFIRM purpose]",
+        "web_file": "amazon/goodyear/Goodyear_Module_M2_2x.jpg"
+      },
+      {
+        "name": "M3",
+        "file": "Goodyear_Module_M3_2x.png",
+        "purpose": "Premium full-image module 3. [CONFIRM purpose]",
+        "web_file": "amazon/goodyear/Goodyear_Module_M3_2x.jpg"
+      },
+      {
+        "name": "M4",
+        "file": "Goodyear_Module_M4_2x.png",
+        "purpose": "Premium full-image module 4. [CONFIRM purpose]",
+        "web_file": "amazon/goodyear/Goodyear_Module_M4_2x.jpg"
+      },
+      {
+        "name": "M5",
+        "file": "Goodyear_Module_M5_2x.png",
+        "purpose": "Premium full-image module 5. [CONFIRM purpose]",
+        "web_file": "amazon/goodyear/Goodyear_Module_M5_2x.jpg"
+      }
+    ],
+    "intro": "Premium A+ for Goodyear built from full-image premium modules.",
+    "role": "Design. [CONFIRM exact personal scope]",
+    "strategy": "Five full-width image modules in a desktop mockup.",
+    "outcome": "[CONFIRM]",
+    "sources": "Figma files only. Module purposes inferred from layer names and copy.",
+    "web_hero": "amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg"
   }
 ]
