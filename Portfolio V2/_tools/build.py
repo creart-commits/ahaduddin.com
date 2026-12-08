@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '28'
+VER = '29'
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
     AMAZON_CASES = json.load(_f)
@@ -19,10 +19,9 @@ AMAZON_BY_SLUG = {c['project']: c for c in AMAZON_CASES}
 
 
 def clean_copy(text):
-    if not text:
+    if not text or '[CONFIRM' in text:
         return ''
-    t = re.sub(r'\[CONFIRM[^\]]*\]', '', text)
-    t = re.sub(r'\s*Source:\s*Asana[^.]*\.?', '', t)
+    t = re.sub(r'\s*Source:\s*Asana[^.]*\.?', '', text)
     t = re.sub(r'\s{2,}', ' ', t).strip()
     return t
 
@@ -38,13 +37,13 @@ def short_sentence(text, max_len=115):
 
 
 AMAZON_CARD_THUMBS = {
-    'nak-hair': ('amazon/nak-hair/NAK-Hair_Desktop_APlus-Only_2x.jpg', True),
+    'nak-hair': ('amazon/nak-hair/NAK-Hair_Desktop_Full_2x.jpg', True),
     'roh-nak-hair': ('amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg', True),
-    'superfeet': ('amazon/superfeet/Superfeet_Home_Module-03-Feature_2x.jpg', False),
+    'superfeet': ('amazon/superfeet/Superfeet_Home_Full-Stitched_2x.jpg', True),
     'fill-rite': ('amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg', True),
-    'megafood': ('amazon/megafood/MegaFood_V2_Page2_Modules-Overview_2x.jpg', False),
+    'megafood': ('amazon/megafood/MegaFood_V2_Page2_Modules-Overview_2x.jpg', True),
     'eltamd': ('amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg', True),
-    'gat-sport': ('amazon/gat-sport/GAT_ImageStack_Overview_White.jpg', False),
+    'gat-sport': ('amazon/gat-sport/GAT_ImageStack_Overview_White.jpg', True),
     'keeps': ('amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg', True),
     'goodyear': ('amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg', True),
 }
@@ -54,7 +53,7 @@ AMAZON_FULL_VIEW = {
     'roh-nak-hair': 'amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg',
     'superfeet': 'amazon/superfeet/Superfeet_Home_Full-Stitched_2x.jpg',
     'fill-rite': 'amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg',
-    'megafood': 'amazon/megafood/MegaFood_V2_Desktop-Mockup_2x.jpg',
+    'megafood': 'amazon/megafood/MegaFood_V2_Page2_Modules-Overview_2x.jpg',
     'eltamd': 'amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg',
     'gat-sport': 'amazon/gat-sport/GAT_ImageStack_Overview_White.jpg',
     'keeps': 'amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg',
@@ -720,7 +719,7 @@ def build_cases():
         write_page(f'work/{p["slug"]}/index.html', shell(r, f'{p["title"]} · Ahad Uddin · Portfolio V2', p['tagline'], 'work', body))
 
     # Structured Amazon & Walmart Case Studies (from PortfolioData)
-    full_keywords = ('full page', 'a+ only', 'full section', 'desktop mockup', 'modules overview', 'mobile full', 'overview on white', 'all treatments overview')
+    full_keywords = ('full page', 'a+ only', 'full section', 'desktop mockup', 'modules overview', 'mobile full', 'overview on white', 'all treatments overview', 'wireframe overview')
     for idx, cs in enumerate(AMAZON_CASES):
         slug = cs['project']
         subtext = short_sentence(cs.get('intro', ''), max_len=115)
