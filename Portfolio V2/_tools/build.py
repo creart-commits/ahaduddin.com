@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '26'
+VER = '27'
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
     AMAZON_CASES = json.load(_f)
@@ -43,16 +43,16 @@ AMAZON_CARD_THUMBS = {
     'superfeet': ('amazon/superfeet/Superfeet_Home_Module-03-Feature_2x.jpg', False),
     'fill-rite': ('amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg', True),
     'megafood': ('amazon/megafood/MegaFood_V2_Page2_Modules-Overview_2x.jpg', False),
-    'eltamd': ('amazon/eltamd/EltaMD_Walmart-APlus_Full-Section_2x.jpg', True),
+    'eltamd': ('amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg', True),
 }
 
 AMAZON_FULL_VIEW = {
     'nak-hair': 'amazon/nak-hair/NAK-Hair_Desktop_Full_2x.jpg',
     'roh-nak-hair': 'amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg',
-    'superfeet': 'amazon/superfeet/Superfeet_Home_Module-03-Feature_2x.jpg',
+    'superfeet': 'amazon/superfeet/Superfeet_Home_Full-Stitched_2x.jpg',
     'fill-rite': 'amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg',
     'megafood': 'amazon/megafood/MegaFood_V2_Desktop-Mockup_2x.jpg',
-    'eltamd': 'amazon/eltamd/EltaMD_Walmart-APlus_Full-Section_2x.jpg',
+    'eltamd': 'amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg',
 }
 
 BRAND_SVG = (

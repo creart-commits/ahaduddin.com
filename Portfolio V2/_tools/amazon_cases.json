@@ -76,8 +76,7 @@
     "strategy": "Anchor line: Professional Australian Haircare Powered by Vegan Science. Order: authority (M1) > performance pillars (M2) > science depth (M3) > ingredient transparency (M4) > salon proof (M5) > range comparison (M6) > identity close (M7). M1, M2, M5, M6, M7 evergreen; M3 and M4 product-specific. Psychology layers per module: Perception > Identification > Competence; Intellect + Confidence; Belonging; Identity closure. Concept review ran 4 rounds; brand lead picked layout Option 2 for M6/M7 after mobile builds of all options.",
     "outcome": "Concept approved. 10 SKUs fully produced, QA'd and exported (6 Barber + 4 Signature Blonde), 220 files (11 desktop + 11 mobile each) ready for Amazon AU. Remaining 38 SKUs in production; Signature Senses range got a bespoke 7-module A+ (6 SKUs) with brand edits. No sales numbers recorded.",
     "sources": "Asana: NAK Hair | NAK | A+ | Art Direction (1212685909239409); Concept Design incl. comments (1212651179905852); Production Remaining 38 SKUs (1220934922910402); Upload to Amazon (1212685908922815); Signature Senses Concept Edits (1220539484841042).",
-    "web_hero": "amazon/nak-hair/NAK-Hair_Desktop_Full_2x.jpg",
-    "web_cover": "amazon/nak-hair/NAK-Hair_Desktop_Module-01_2x.jpg"
+    "web_hero": "amazon/nak-hair/NAK-Hair_Desktop_Full_2x.jpg"
   },
   {
     "project": "roh-nak-hair",
@@ -150,8 +149,7 @@
     "strategy": "Evergreen, brand-specific content. Focus areas: readability on a low-contrast palette, a balance of copy and design with icons wherever possible, ROH identity reinforced throughout. Amazon scrapes A+ for SEO, so the concept should use live-text modules (ideally 1 product-specific and 1 evergreen).",
     "outcome": "Concept approved for the ROH sub-brand; ROH range onboarded to Amazon and eBay AU (12 ASINs). The comparison table in the design file is still placeholder content. No sales numbers recorded.",
     "sources": "Asana: ROH | A+ | Art Direction (1210425305624443); NAK Hair | ROH | A+ | Art Direction (1210015230682637); ROH SF Concept edits (1210015231098867). Module-by-module purpose lines marked [CONFIRM] are inferred from layout, not from a brief.",
-    "web_hero": "amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg",
-    "web_cover": "amazon/roh-nak-hair/ROH_Desktop_Module-01_2x.jpg"
+    "web_hero": "amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg"
   },
   {
     "project": "superfeet",
@@ -159,8 +157,14 @@
     "type": "Storefront rebrand (Amazon)",
     "platform": "Amazon US",
     "folder": "03-Superfeet",
-    "hero": "Superfeet_Home_Module-01-Hero_2x.png",
+    "hero": "Superfeet_Home_Full-Stitched_2x.png",
     "modules": [
+      {
+        "name": "Full page (stitched)",
+        "file": "Superfeet_Home_Full-Stitched_2x.png",
+        "purpose": "Whole home page assembled from all 18 modules in Figma order (full frame is too tall for a single Figma export). Excludes Amazon UI chrome.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Full-Stitched_2x.jpg"
+      },
       {
         "name": "Hero",
         "file": "Superfeet_Home_Module-01-Hero_2x.png",
@@ -250,6 +254,24 @@
         "file": "Superfeet_Home_Module-18_2x.png",
         "purpose": "Closing section. [CONFIRM]",
         "web_file": "amazon/superfeet/Superfeet_Home_Module-18_2x.jpg"
+      },
+      {
+        "name": "Navigation",
+        "file": "Superfeet_Home_Module-02-Navigation_2x.png",
+        "purpose": "Store nav bar: breadcrumb, follow button, Home/Run/Hike/Work etc. tabs, search.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-02-Navigation_2x.jpg"
+      },
+      {
+        "name": "Product Grid (14)",
+        "file": "Superfeet_Home_Module-14-Product-Grid_2x.png",
+        "purpose": "Product grid for the Run section.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-14-Product-Grid_2x.jpg"
+      },
+      {
+        "name": "Product Grid (17)",
+        "file": "Superfeet_Home_Module-17-Product-Grid_2x.png",
+        "purpose": "Product grid for the Work section.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-17-Product-Grid_2x.jpg"
       }
     ],
     "intro": "Rebrand of the Superfeet Amazon storefront (home page plus Run, Hike, Work and other sub-pages). The approved US storefront was later cloned for the UK/EU (8 markets, translated).",
@@ -260,8 +282,7 @@
     "strategy": "Home approved first, then sub-pages by template. Amazon module limits shaped the work: a three-image module could not hold three same-size squares, so Run, Hike and Work moved to four blocks. EU: one Figma file, translated tabs for UK, DE, IT, ES, FR, NL, PL, SE. A 'Storefront 2.0' refresh was requested by the brand.",
     "outcome": "US storefront uploaded to Amazon on June 5 and live; post-upload fixes done. EU/UK storefront built and exported for 8 markets, 12 desktop + 12 mobile pages each. No sales numbers recorded.",
     "sources": "Asana: Superfeet | SF | Edit Clarification Meeting (1213535357803657); Edits for upload (1216806357216997); Superfeet EU | SF (1216733061039719) and subtasks; Storefront | Image Stacks (1216464677569296). Missing exports: 02 Navigation (1808:23341), 14 and 17 Product Grids (1808:23400, 1808:23403). No full-page image (page exceeds Figma export size cap).",
-    "web_hero": "amazon/superfeet/Superfeet_Home_Module-01-Hero_2x.jpg",
-    "web_cover": "amazon/superfeet/Superfeet_Home_Module-01-Hero_2x.jpg"
+    "web_hero": "amazon/superfeet/Superfeet_Home_Full-Stitched_2x.jpg"
   },
   {
     "project": "fill-rite",
@@ -352,8 +373,7 @@
     "strategy": "Keep the brand's main banner at the top, fill the wireframe content, then create a header banner for each sub-page so each product type has its own entry point.",
     "outcome": "Storefront delivered. Later the brand relationship ended (inventory removal and liquidation orders, 2026), so this is a portfolio piece. Product grid in the file uses placeholders.",
     "sources": "Asana: Fill-Rite, Storefront | Art direction (1209184908691365).",
-    "web_hero": "amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg",
-    "web_cover": "amazon/fill-rite/Fill-Rite_Home_Module-01_2x.jpg"
+    "web_hero": "amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg"
   },
   {
     "project": "megafood",
@@ -432,8 +452,7 @@
     "strategy": "Format adaptation, not a redesign. Copy and hierarchy carried straight over. V1 mirrors the colour background. V2 adds one intentional change: a lifestyle image as the main background, since Brand Story supports image backgrounds. [CONFIRM which version is 'Concept B' (assumed V2 here)].",
     "outcome": "Approved Brand Story delivered, then resized to Walmart 16:9 Brand Highlights as a pilot.",
     "sources": "Asana: MegaFood | Brand Story | Concept/Production (1212984097738071); Walmart Resize Art Direction (1217871193387623).",
-    "web_hero": "amazon/megafood/MegaFood_V2_Desktop-Mockup_2x.jpg",
-    "web_cover": "amazon/megafood/MegaFood_V2_Module-1_2x.jpg"
+    "web_hero": "amazon/megafood/MegaFood_V2_Desktop-Mockup_2x.jpg"
   },
   {
     "project": "eltamd",
@@ -441,61 +460,49 @@
     "type": "Walmart A+",
     "platform": "Walmart",
     "folder": "06-EltaMD",
-    "hero": "EltaMD_Walmart-APlus_Full-Section_2x.png",
+    "hero": "EltaMD_Walmart-APlus_Desktop-Mockup_2x.png",
     "modules": [
       {
-        "name": "Full section",
-        "file": "EltaMD_Walmart-APlus_Full-Section_2x.png",
-        "purpose": "All modules in one view.",
-        "web_file": "amazon/eltamd/EltaMD_Walmart-APlus_Full-Section_2x.jpg"
+        "name": "Desktop mockup",
+        "file": "EltaMD_Walmart-APlus_Desktop-Mockup_2x.png",
+        "purpose": "All six modules stacked in the Walmart page view.",
+        "web_file": "amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg"
       },
       {
         "name": "M1 Brand messaging",
-        "file": "EltaMD_Module_Brand-Messaging_M1_2x.png",
-        "purpose": "Opens with who EltaMD is and why dermatologists trust it.",
-        "web_file": "amazon/eltamd/EltaMD_Module_Brand-Messaging_M1_2x.jpg"
+        "file": "EltaMD_Module_M1-Brand-Messaging_2x.png",
+        "purpose": "Opens with the dermatologist in clinic and the #1 Dermatologist Recommended claim.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M1-Brand-Messaging_2x.jpg"
       },
       {
         "name": "M2 Key ingredients",
-        "file": "EltaMD_Module_Key-Ingredients_M2_2x.png",
-        "purpose": "Key ingredients and what each does.",
-        "web_file": "amazon/eltamd/EltaMD_Module_Key-Ingredients_M2_2x.jpg"
-      },
-      {
-        "name": "M2 Key ingredients V2",
-        "file": "EltaMD_Module_Key-Ingredients_M2-V2_2x.png",
-        "purpose": "Alternate layout of M2.",
-        "web_file": "amazon/eltamd/EltaMD_Module_Key-Ingredients_M2-V2_2x.jpg"
+        "file": "EltaMD_Module_M2-Key-Ingredients_2x.png",
+        "purpose": "Four key ingredients (Zinc Oxide and Octinoxate, Vitamin E, 5% Niacinamide, Iron Oxide) and what each does.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M2-Key-Ingredients_2x.jpg"
       },
       {
         "name": "M3 How to use",
-        "file": "EltaMD_Module_How-to-Use_M3_2x.png",
-        "purpose": "Application steps.",
-        "web_file": "amazon/eltamd/EltaMD_Module_How-to-Use_M3_2x.jpg"
+        "file": "EltaMD_Module_M3-How-to-Use_2x.png",
+        "purpose": "Two-step application: pump into hand, apply to face and neck 15 minutes before sun.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M3-How-to-Use_2x.jpg"
       },
       {
-        "name": "M4 Product benefits",
-        "file": "EltaMD_Module_Product-Benefits_M4_2x.png",
-        "purpose": "Benefit callouts.",
-        "web_file": "amazon/eltamd/EltaMD_Module_Product-Benefits_M4_2x.jpg"
+        "name": "M4 Product specs",
+        "file": "EltaMD_Module_M4-Product-Specs_2x.png",
+        "purpose": "Four trust icons: fragrance-free, paraben-free, noncomedogenic, dermatologically tested.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M4-Product-Specs_2x.jpg"
       },
       {
-        "name": "M5 How to use",
-        "file": "EltaMD_Module_How-to-Use_M5_2x.png",
-        "purpose": "Alternate how-to layout.",
-        "web_file": "amazon/eltamd/EltaMD_Module_How-to-Use_M5_2x.jpg"
-      },
-      {
-        "name": "M5 Product specs",
-        "file": "EltaMD_Module_Product-Specs_M5_2x.png",
-        "purpose": "Size, SPF and spec details.",
-        "web_file": "amazon/eltamd/EltaMD_Module_Product-Specs_M5_2x.jpg"
+        "name": "M5 Product benefits",
+        "file": "EltaMD_Module_M5-Product-Benefits_2x.png",
+        "purpose": "Suited for sensitive and acne-prone skin; lightweight, invisible on skin.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M5-Product-Benefits_2x.jpg"
       },
       {
         "name": "M6 Proven results",
-        "file": "EltaMD_Module_Proven-Results_M6_2x.png",
-        "purpose": "Clinical or proof points.",
-        "web_file": "amazon/eltamd/EltaMD_Module_Proven-Results_M6_2x.jpg"
+        "file": "EltaMD_Module_M6-Proven-Results_2x.png",
+        "purpose": "Clinical proof point: +40% skin texture improvement in a 12-week study.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M6-Proven-Results_2x.jpg"
       }
     ],
     "intro": "Walmart A+ ('About the Brand') for EltaMD, the dermatologist-trusted skincare brand. Template system reused for new SKUs.",
@@ -506,7 +513,6 @@
     "strategy": "Build once, apply to SKUs. Module order: brand message > key ingredients > how to use > benefits > specs > proven results. Reused for 3 new SKUs (Body Cream, Hand Cream, Moisture Seal). The Walmart template also served as a reference for other brands.",
     "outcome": "Template applied to new SKUs for a July 2026 launch. [CONFIRM] The static ads part of this project has not been located.",
     "sources": "Asana: EltaMD | IS + A+, New Products | A+ | Production (1216405780424602); Metagenics WM A+ (references EltaMD file). Module purpose lines are inferred from module names.",
-    "web_hero": "amazon/eltamd/EltaMD_Walmart-APlus_Full-Section_2x.jpg",
-    "web_cover": "amazon/eltamd/EltaMD_Module_Brand-Messaging_M1_2x.jpg"
+    "web_hero": "amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg"
   }
 ]
