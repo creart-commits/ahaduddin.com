@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '56'
+VER = '57'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -225,7 +225,7 @@ def shell(r, title, desc, nav_key, body):
   <script>(function(h){{h.classList.replace('no-js','js');try{{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:localStorage.getItem('v2-theme');if(t==='light'||t==='dark')h.dataset.theme=t;var o=sessionStorage.getItem('v2-nav-origin');if(o){{sessionStorage.removeItem('v2-nav-origin');try{{var p=JSON.parse(o);if(p&&typeof p.x==='number'){{h.style.setProperty('--wipe-x',p.x+'px');h.style.setProperty('--wipe-y',p.y+'px');h.style.setProperty('--wipe-r',(p.r||2000)+'px');h.classList.add('ldr-circle')}}}}catch(_){{}}}}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){{h.classList.add('ldr-on');setTimeout(function(){{h.classList.remove('ldr-on','ldr-circle')}},2800)}}}}catch(e){{}}}})(document.documentElement);</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Host+Grotesk:wght@300..800&family=Montserrat:wght@500;600&family=Smooch&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@500;600&family=Smooch&display=swap">
   <link rel="icon" href="{r}assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="{r}css/style.css?v={VER}">
 </head>
@@ -241,7 +241,7 @@ def shell(r, title, desc, nav_key, body):
       <div class="v2-pill-group v2-pill-left">
         {nav_link('contact/', 'Contact', 'contact')}
       </div>
-      <a class="v2-pill-name" href="{r}" aria-label="Home">a</a>
+      <a class="v2-pill-name" href="{r}">ahad</a>
       <nav class="v2-pill-group v2-pill-right" aria-label="Primary">
         {nav_link('work/', 'Work', 'work')}
         {nav_link('about/', 'About', 'about')}
@@ -767,15 +767,8 @@ def build_cases():
 
         body = f'''    <section class="v2-phero">
       <div class="wrap">
-        {crumb_html}
         <h1 class="v2-h1" data-load{h1_style}>{E(p["title"])}</h1>
-        <p class="v2-sec-s" data-load>{E(p["tagline"])}</p>
-        <div class="v2-case-meta" data-load>
-          <span class="v2-chip">Role: {E(p["role"])}</span>
-          <span class="v2-chip">Status: {E(p.get("status") or p.get("time") or "Shipped")}</span>
-          <span class="v2-chip">Stack: {E(gear)}</span>
-          {in_prog_chip}
-        </div>
+        {in_prog_chip}
         {stats_html}
       </div>
     </section>
@@ -835,7 +828,6 @@ def build_cases():
                 f'<img src="{r}assets/{m["web_file"]}" alt="{E(cs["title"])} — {E(m["name"])}" loading="lazy" decoding="async" data-zoomable data-zoom-cap="{E(cs["title"])} · {E(m["name"])}">'
                 f'</div>'
                 f'<div class="v2-mod-copy">'
-                f'<span class="v2-mod-k">Module {i + 1:02d}</span>'
                 f'<h3>{E(m["name"])}</h3>'
                 f'<p>{E(short_sentence(m.get("purpose", ""), max_len=95))}</p>'
                 f'</div>'
@@ -846,7 +838,6 @@ def build_cases():
             mod_html = (
                 f'<div class="v2-case-sec-head">'
                 f'<h2>Modules</h2>'
-                f'<span>{len(module_views)} modules &middot; Click any visual to expand</span>'
                 f'</div>'
                 f'<div class="{mod_grid_cls}">{mcards}</div>'
             )
@@ -869,7 +860,6 @@ def build_cases():
         body = f'''    <section class="v2-phero">
       <div class="wrap">
         <h1 class="v2-h1" data-load>{E(cs["title"])}</h1>
-        <p class="v2-sec-s" data-load>{E(subtext)}</p>
       </div>
     </section>
 
