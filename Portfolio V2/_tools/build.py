@@ -11,7 +11,8 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '30'
+VER = '31'
+HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
     AMAZON_CASES = json.load(_f)
@@ -124,6 +125,16 @@ def echo_line(text):
     )
 
 
+def vw_line(text):
+    chars = []
+    for ch in text:
+        if ch == ' ':
+            chars.append('<span class="v2-vw-space" aria-hidden="true">&nbsp;</span>')
+        else:
+            chars.append(f'<span class="v2-vw-ch" aria-hidden="true">{E(ch)}</span>')
+    return f'<span class="v2-vw-line">{"".join(chars)}</span>'
+
+
 def proj_card(p, r, include_cat=False):
     cat_attr = f' data-cat="{E(p["cat"])}"' if include_cat else ''
     return (
@@ -175,7 +186,7 @@ def shell(r, title, desc, nav_key, body):
   <script>(function(){{try{{var t=localStorage.getItem('v2-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}}catch(e){{}}}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Host+Grotesk:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&display=swap">
   <link rel="icon" href="{r}assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="{r}css/style.css?v={VER}">
 </head>
@@ -439,12 +450,23 @@ def build_home():
     r = ''
     featured = [by_slug(s) for s in ('content-localizer', 'r1', 'aplus-compliance-checker', 'khodoi', 'antawh', 'moocnu')]
     cards = ''.join(proj_card(p, r) for p in featured)
+    if HERO_MODE == 'creart':
+        hero_h1 = (
+            f'<h1 class="v2-vw-title" data-vw-hero aria-label="Concept to scale">'
+            f'{vw_line("CONCEPT")}'
+            f'{vw_line("TO SCALE")}'
+            f'</h1>'
+        )
+    else:
+        hero_h1 = (
+            f'<h1 class="v2-hero-title" aria-label="Concept to scale">'
+            f'{echo_line("CONCEPT")}'
+            f'{echo_line("TO SCALE")}'
+            f'</h1>'
+        )
     body = f'''    <section class="v2-hero">
       <div class="wrap v2-hero-in">
-        <h1 class="v2-hero-title" aria-label="Concept to scale">
-          {echo_line('CONCEPT')}
-          {echo_line('TO SCALE')}
-        </h1>
+        {hero_h1}
         <p class="v2-hero-sub">Ahad Uddin &mdash; Senior Designer &amp; Art Director. Brand systems, Amazon creative, and concept-led visual direction.</p>
         <div class="v2-hero-actions">
           <a class="mod-btn" href="{r}work/#tab-01">Explore Work {ARROW_SVG}</a>

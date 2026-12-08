@@ -261,20 +261,67 @@
   /* ---------- 1. Home Hero Entrance & 4-Layer Follow Scroll ---------- */
   var hero = $('.v2-hero');
   if (hero) {
+    var hasEcho = !!$('.v2-echo-main', hero);
+    var vwHero = $('[data-vw-hero]', hero);
     var hTl = gsap.timeline({ delay: 0.08, defaults: { ease: 'power3.out' } });
-    hTl.from($$('.v2-echo-main', hero), { y: 48, opacity: 0, duration: 0.9, stagger: 0.1 })
-       .fromTo($$('.v2-echo-out', hero), { y: 0, opacity: 0 }, {
-         y: function (i, el) {
-           return el.classList.contains('_1') ? 10 : el.classList.contains('_2') ? 20 : el.classList.contains('_3') ? 30 : 40;
-         },
-         opacity: function (i, el) {
-           return el.classList.contains('_3') ? 0.65 : el.classList.contains('_4') ? 0.48 : 1;
-         },
-         duration: 0.85, stagger: 0.03
-       }, '-=0.6')
-       .from('.v2-hero-sub, .v2-hero-actions', { y: 22, opacity: 0, duration: 0.75, stagger: 0.08 }, '-=0.5')
+    if (hasEcho) {
+      hTl.from($$('.v2-echo-main', hero), { y: 48, opacity: 0, duration: 0.9, stagger: 0.1 })
+         .fromTo($$('.v2-echo-out', hero), { y: 0, opacity: 0 }, {
+           y: function (i, el) {
+             return el.classList.contains('_1') ? 10 : el.classList.contains('_2') ? 20 : el.classList.contains('_3') ? 30 : 40;
+           },
+           opacity: function (i, el) {
+             return el.classList.contains('_3') ? 0.65 : el.classList.contains('_4') ? 0.48 : 1;
+           },
+           duration: 0.85, stagger: 0.03
+         }, '-=0.6');
+    } else if (vwHero) {
+      hTl.from($$('.v2-vw-line', vwHero), { y: 44, opacity: 0, duration: 0.85, stagger: 0.1 });
+    }
+    hTl.from('.v2-hero-sub, .v2-hero-actions', { y: 22, opacity: 0, duration: 0.75, stagger: 0.08 }, '-=0.5')
        .fromTo('.v2-ad-note', { y: 14, opacity: 0, rotation: 9 }, { y: 0, opacity: 1, rotation: 4.5, duration: 0.75, ease: 'back.out(1.6)', clearProps: 'transform' }, '-=0.45')
        .from('.v2-portrait-wrap', { scale: 0.82, opacity: 0, duration: 0.95 }, '-=0.55');
+
+    if (vwHero) {
+      var vwChars = $$('.v2-vw-ch', vwHero);
+      var vwState = vwChars.map(function (el) { return { el: el, w: 340, s: 1, y: 0 }; });
+      var mx = -9999, my = -9999, active = false;
+      hero.addEventListener('pointermove', function (e) {
+        mx = e.clientX;
+        my = e.clientY;
+        active = true;
+      });
+      hero.addEventListener('pointerleave', function () { active = false; });
+      var t0 = performance.now();
+      (function tickVw(now) {
+        var elapsed = (now - t0) * 0.0022;
+        for (var i = 0; i < vwState.length; i++) {
+          var item = vwState[i];
+          var targetW = 340 + 230 * (0.5 + 0.5 * Math.sin(elapsed - i * 0.42));
+          var targetS = 1;
+          var targetY = 0;
+          if (active && fine) {
+            var rect = item.el.getBoundingClientRect();
+            var cx = rect.left + rect.width * 0.5;
+            var cy = rect.top + rect.height * 0.5;
+            var dist = Math.hypot(mx - cx, my - cy);
+            var influence = Math.max(0, 1 - dist / 240);
+            var easeInf = influence * influence * (3 - 2 * influence);
+            targetW = 300 + easeInf * 500;
+            targetS = 1 + easeInf * 0.06;
+            targetY = -easeInf * 4;
+          }
+          item.w += (targetW - item.w) * 0.16;
+          item.s += (targetS - item.s) * 0.16;
+          item.y += (targetY - item.y) * 0.16;
+          var wRound = Math.round(item.w);
+          item.el.style.fontVariationSettings = '"wght" ' + wRound;
+          item.el.style.fontWeight = wRound;
+          item.el.style.transform = 'translate3d(0,' + item.y.toFixed(2) + 'px,0) scaleY(' + item.s.toFixed(3) + ')';
+        }
+        requestAnimationFrame(tickVw);
+      })(t0);
+    }
 
     [
       { cls: '._1', fromY: 10, toY: -14, fromS: 0.96, toS: 0.94 },
