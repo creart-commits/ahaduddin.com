@@ -2,6 +2,16 @@
 (function () {
   'use strict';
   var doc = document.documentElement;
+  var plEl = document.getElementById('pl');
+  function plDone() {
+    if (!doc.classList.contains('ldr-on')) return;
+    doc.classList.remove('ldr-on');
+    window.dispatchEvent(new Event('pl:done'));
+  }
+  if (plEl && doc.classList.contains('ldr-on')) {
+    plEl.addEventListener('animationend', function (e) { if (e.target === plEl) plDone(); });
+    setTimeout(plDone, 3400);
+  }
   var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
