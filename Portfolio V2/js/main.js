@@ -10,7 +10,7 @@
   }
   if (plEl && doc.classList.contains('ldr-on')) {
     plEl.addEventListener('animationend', function (e) { if (e.target === plEl) plDone(); });
-    setTimeout(plDone, 3400);
+    setTimeout(plDone, 2200);
   }
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var wipeEl = null;

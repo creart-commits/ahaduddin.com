@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '55'
+VER = '56'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -180,11 +180,39 @@ def shell(r, title, desc, nav_key, body):
         cur = ' aria-current="page"' if nav_key == key else ''
         return f'<a href="{r}{href}"{cur}>{label}</a>'
 
-    word = 'a' if nav_key == 'home' else E(title.split(' · ')[0].strip().lower())
-    sub = '<p class="ldr-t"><span>Hello, I&rsquo;m ahad<b>.</b></span></p>' if nav_key == 'home' else ''
-    cls = 'ldr-item ldr-iso' if nav_key == 'home' else 'ldr-item ldr-iso ldr-iso--sm'
-    ldr_inner = f'''      <span class="{cls}" aria-hidden="true">{word}<b class="ldr-dot-ch">.</b></span>
-      {sub}'''
+    if nav_key == 'home':
+        ldr_inner = '''      <svg class="ldr-mark" viewBox="0 0 220 170" width="150" height="116">
+        <defs>
+          <text id="ldrMark" x="102" y="130" text-anchor="middle" font-family="'Smooch', cursive" font-size="146">a</text>
+          <path id="ldrPen" pathLength="1000" d="M 134 52 C 106 32, 62 46, 48 84 C 36 116, 54 140, 86 134 C 114 128, 134 98, 142 56 C 132 96, 128 128, 146 132"/>
+          <mask id="ldrM0" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pen"/></mask>
+          <mask id="ldrM1" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p1"/></mask>
+          <mask id="ldrM2" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p2"/></mask>
+          <mask id="ldrM3" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p3"/></mask>
+        </defs>
+        <use href="#ldrMark" fill="#F5F4F2" mask="url(#ldrM0)"/>
+        <use href="#ldrMark" fill="#f4ff54" mask="url(#ldrM1)"/>
+        <use href="#ldrMark" fill="#3D63FF" mask="url(#ldrM2)"/>
+        <use href="#ldrMark" fill="#f4ff54" mask="url(#ldrM3)"/>
+        <circle class="ldr-dot" cx="154" cy="124" r="8.5"/>
+      </svg>
+      <p class="ldr-t"><span>Hello, I&rsquo;m ahad<b>.</b></span></p>'''
+    else:
+        page_word = E(title.split(' · ')[0].strip().lower())
+        ldr_inner = f'''      <svg class="ldr-word-svg" viewBox="0 0 640 120" width="420" height="79">
+        <defs>
+          <text id="ldrWord" x="320" y="76" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="42" font-weight="600" letter-spacing="-0.02em">{page_word}<tspan fill="var(--primary)">.</tspan></text>
+          <path id="ldrSweep" pathLength="1000" d="M -80 60 C 60 32, 120 88, 245 58 C 360 30, 410 88, 535 58 C 600 38, 650 78, 720 56"/>
+          <mask id="ldrWM0" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="120"><use href="#ldrSweep" class="ldr-word-pen"/></mask>
+          <mask id="ldrWM1" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="120"><use href="#ldrSweep" class="ldr-word-pass p1"/></mask>
+          <mask id="ldrWM2" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="120"><use href="#ldrSweep" class="ldr-word-pass p2"/></mask>
+          <mask id="ldrWM3" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="120"><use href="#ldrSweep" class="ldr-word-pass p3"/></mask>
+        </defs>
+        <use href="#ldrWord" fill="#F5F4F2" mask="url(#ldrWM0)"/>
+        <use href="#ldrWord" fill="#f4ff54" mask="url(#ldrWM1)"/>
+        <use href="#ldrWord" fill="#3D63FF" mask="url(#ldrWM2)"/>
+        <use href="#ldrWord" fill="#f4ff54" mask="url(#ldrWM3)"/>
+      </svg>'''
 
     return f'''<!doctype html>
 <html lang="en" class="no-js" data-theme="dark">
@@ -194,10 +222,10 @@ def shell(r, title, desc, nav_key, body):
   <title>{E(title)}</title>
   <meta name="description" content="{E(desc)}">
   <meta name="color-scheme" content="dark light">
-  <script>(function(h){{h.classList.replace('no-js','js');try{{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:localStorage.getItem('v2-theme');if(t==='light'||t==='dark')h.dataset.theme=t;var o=sessionStorage.getItem('v2-nav-origin');if(o){{sessionStorage.removeItem('v2-nav-origin');try{{var p=JSON.parse(o);if(p&&typeof p.x==='number'){{h.style.setProperty('--wipe-x',p.x+'px');h.style.setProperty('--wipe-y',p.y+'px');h.style.setProperty('--wipe-r',(p.r||2000)+'px');h.classList.add('ldr-circle')}}}}catch(_){{}}}}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){{h.classList.add('ldr-on');setTimeout(function(){{h.classList.remove('ldr-on','ldr-circle')}},4500)}}}}catch(e){{}}}})(document.documentElement);</script>
+  <script>(function(h){{h.classList.replace('no-js','js');try{{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:localStorage.getItem('v2-theme');if(t==='light'||t==='dark')h.dataset.theme=t;var o=sessionStorage.getItem('v2-nav-origin');if(o){{sessionStorage.removeItem('v2-nav-origin');try{{var p=JSON.parse(o);if(p&&typeof p.x==='number'){{h.style.setProperty('--wipe-x',p.x+'px');h.style.setProperty('--wipe-y',p.y+'px');h.style.setProperty('--wipe-r',(p.r||2000)+'px');h.classList.add('ldr-circle')}}}}catch(_){{}}}}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){{h.classList.add('ldr-on');setTimeout(function(){{h.classList.remove('ldr-on','ldr-circle')}},2800)}}}}catch(e){{}}}})(document.documentElement);</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&family=Rubik+Iso&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Host+Grotesk:wght@300..800&family=Montserrat:wght@500;600&family=Smooch&display=swap">
   <link rel="icon" href="{r}assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="{r}css/style.css?v={VER}">
 </head>
@@ -213,7 +241,7 @@ def shell(r, title, desc, nav_key, body):
       <div class="v2-pill-group v2-pill-left">
         {nav_link('contact/', 'Contact', 'contact')}
       </div>
-      <a class="v2-pill-name" href="{r}">ahad<b>.</b></a>
+      <a class="v2-pill-name" href="{r}" aria-label="Home">a</a>
       <nav class="v2-pill-group v2-pill-right" aria-label="Primary">
         {nav_link('work/', 'Work', 'work')}
         {nav_link('about/', 'About', 'about')}
