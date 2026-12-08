@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '51'
+VER = '52'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -180,39 +180,13 @@ def shell(r, title, desc, nav_key, body):
         cur = ' aria-current="page"' if nav_key == key else ''
         return f'<a href="{r}{href}"{cur}>{label}</a>'
 
-    if nav_key == 'home':
-        ldr_inner = '''      <svg class="ldr-mark" viewBox="0 0 220 170" width="156" height="120">
-        <defs>
-          <text id="ldrMark" x="96" y="132" text-anchor="middle" font-family="'Rubik 80s Fade', sans-serif" font-size="148">a</text>
-          <path id="ldrPen" pathLength="1000" d="M 38 44 C 76 26, 134 26, 146 66 C 156 96, 140 132, 96 136 C 50 140, 32 108, 48 80 C 66 52, 136 62, 152 132"/>
-          <mask id="ldrM0" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pen"/></mask>
-          <mask id="ldrM1" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p1"/></mask>
-          <mask id="ldrM2" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p2"/></mask>
-          <mask id="ldrM3" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p3"/></mask>
-        </defs>
-        <use href="#ldrMark" fill="#F5F4F2" mask="url(#ldrM0)"/>
-        <use href="#ldrMark" fill="#f4ff54" mask="url(#ldrM1)"/>
-        <use href="#ldrMark" fill="#3D63FF" mask="url(#ldrM2)"/>
-        <use href="#ldrMark" fill="#f4ff54" mask="url(#ldrM3)"/>
-        <circle class="ldr-dot" cx="164" cy="122" r="10"/>
-      </svg>
-      <p class="ldr-t"><span>Hello, I&rsquo;m ahad<b>.</b></span></p>'''
-    else:
-        page_word = E(title.split(' · ')[0].strip().lower())
-        ldr_inner = f'''      <svg class="ldr-word-svg" viewBox="0 0 640 140" width="520" height="114">
-        <defs>
-          <text id="ldrWord" x="320" y="96" text-anchor="middle" font-family="'Caveat', cursive" font-size="96" font-weight="600">{page_word}<tspan class="ldr-word-dot">.</tspan></text>
-          <path id="ldrSweep" pathLength="1000" d="M -80 72 C 60 34, 120 106, 245 68 C 360 32, 410 106, 535 68 C 600 40, 650 92, 720 66"/>
-          <mask id="ldrWM0" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="140"><use href="#ldrSweep" class="ldr-word-pen"/></mask>
-          <mask id="ldrWM1" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="140"><use href="#ldrSweep" class="ldr-word-pass p1"/></mask>
-          <mask id="ldrWM2" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="140"><use href="#ldrSweep" class="ldr-word-pass p2"/></mask>
-          <mask id="ldrWM3" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="140"><use href="#ldrSweep" class="ldr-word-pass p3"/></mask>
-        </defs>
-        <use href="#ldrWord" fill="#F5F4F2" mask="url(#ldrWM0)"/>
-        <use href="#ldrWord" fill="#f4ff54" mask="url(#ldrWM1)"/>
-        <use href="#ldrWord" fill="#3D63FF" mask="url(#ldrWM2)"/>
-        <use href="#ldrWord" fill="#f4ff54" mask="url(#ldrWM3)"/>
-      </svg>'''
+    word = 'a' if nav_key == 'home' else E(title.split(' · ')[0].strip().lower())
+    sub = '<p class="ldr-t"><span>Hello, I&rsquo;m ahad<b>.</b></span></p>' if nav_key == 'home' else ''
+    ldr_inner = f'''      <div class="ldr-pair">
+        <span class="ldr-item ldr-fade" aria-hidden="true">{word}<b class="ldr-dot-ch">.</b></span>
+        <span class="ldr-item ldr-iso" aria-hidden="true">{word}<b class="ldr-dot-ch">.</b></span>
+      </div>
+      {sub}'''
 
     return f'''<!doctype html>
 <html lang="en" class="no-js" data-theme="dark">
@@ -225,7 +199,7 @@ def shell(r, title, desc, nav_key, body):
   <script>(function(h){{h.classList.replace('no-js','js');try{{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:localStorage.getItem('v2-theme');if(t==='light'||t==='dark')h.dataset.theme=t;var o=sessionStorage.getItem('v2-nav-origin');if(o){{sessionStorage.removeItem('v2-nav-origin');try{{var p=JSON.parse(o);if(p&&typeof p.x==='number'){{h.style.setProperty('--wipe-x',p.x+'px');h.style.setProperty('--wipe-y',p.y+'px');h.style.setProperty('--wipe-r',(p.r||2000)+'px');h.classList.add('ldr-circle')}}}}catch(_){{}}}}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){{h.classList.add('ldr-on');setTimeout(function(){{h.classList.remove('ldr-on','ldr-circle')}},4500)}}}}catch(e){{}}}})(document.documentElement);</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&family=Rubik+80s+Fade&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&family=Rubik+80s+Fade&family=Rubik+Iso&display=swap">
   <link rel="icon" href="{r}assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="{r}css/style.css?v={VER}">
 </head>

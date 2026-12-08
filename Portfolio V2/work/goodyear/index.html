@@ -9,27 +9,18 @@
   <script>(function(h){h.classList.replace('no-js','js');try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:localStorage.getItem('v2-theme');if(t==='light'||t==='dark')h.dataset.theme=t;var o=sessionStorage.getItem('v2-nav-origin');if(o){sessionStorage.removeItem('v2-nav-origin');try{var p=JSON.parse(o);if(p&&typeof p.x==='number'){h.style.setProperty('--wipe-x',p.x+'px');h.style.setProperty('--wipe-y',p.y+'px');h.style.setProperty('--wipe-r',(p.r||2000)+'px');h.classList.add('ldr-circle')}}catch(_){}}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){h.classList.add('ldr-on');setTimeout(function(){h.classList.remove('ldr-on','ldr-circle')},4500)}}catch(e){}})(document.documentElement);</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&family=Rubik+80s+Fade&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&family=Rubik+80s+Fade&family=Rubik+Iso&display=swap">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../css/style.css?v=51">
+  <link rel="stylesheet" href="../../css/style.css?v=52">
 </head>
 <body>
   <div class="ldr" id="pl" aria-hidden="true">
     <div class="ldr-in">
-      <svg class="ldr-word-svg" viewBox="0 0 640 140" width="520" height="114">
-        <defs>
-          <text id="ldrWord" x="320" y="96" text-anchor="middle" font-family="'Caveat', cursive" font-size="96" font-weight="600">goodyear<tspan class="ldr-word-dot">.</tspan></text>
-          <path id="ldrSweep" pathLength="1000" d="M -80 72 C 60 34, 120 106, 245 68 C 360 32, 410 106, 535 68 C 600 40, 650 92, 720 66"/>
-          <mask id="ldrWM0" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="140"><use href="#ldrSweep" class="ldr-word-pen"/></mask>
-          <mask id="ldrWM1" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="140"><use href="#ldrSweep" class="ldr-word-pass p1"/></mask>
-          <mask id="ldrWM2" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="140"><use href="#ldrSweep" class="ldr-word-pass p2"/></mask>
-          <mask id="ldrWM3" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="140"><use href="#ldrSweep" class="ldr-word-pass p3"/></mask>
-        </defs>
-        <use href="#ldrWord" fill="#F5F4F2" mask="url(#ldrWM0)"/>
-        <use href="#ldrWord" fill="#f4ff54" mask="url(#ldrWM1)"/>
-        <use href="#ldrWord" fill="#3D63FF" mask="url(#ldrWM2)"/>
-        <use href="#ldrWord" fill="#f4ff54" mask="url(#ldrWM3)"/>
-      </svg>
+      <div class="ldr-pair">
+        <span class="ldr-item ldr-fade" aria-hidden="true">goodyear<b class="ldr-dot-ch">.</b></span>
+        <span class="ldr-item ldr-iso" aria-hidden="true">goodyear<b class="ldr-dot-ch">.</b></span>
+      </div>
+      
     </div>
   </div>
   <div class="v2-grain" aria-hidden="true"></div>
@@ -163,6 +154,6 @@
   <script src="../../js/vendor/gsap.min.js"></script>
   <script src="../../js/vendor/ScrollTrigger.min.js"></script>
   <script src="../../js/vendor/lenis.min.js"></script>
-  <script src="../../js/main.js?v=51"></script>
+  <script src="../../js/main.js?v=52"></script>
 </body>
 </html>

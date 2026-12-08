@@ -9,28 +9,17 @@
   <script>(function(h){h.classList.replace('no-js','js');try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:localStorage.getItem('v2-theme');if(t==='light'||t==='dark')h.dataset.theme=t;var o=sessionStorage.getItem('v2-nav-origin');if(o){sessionStorage.removeItem('v2-nav-origin');try{var p=JSON.parse(o);if(p&&typeof p.x==='number'){h.style.setProperty('--wipe-x',p.x+'px');h.style.setProperty('--wipe-y',p.y+'px');h.style.setProperty('--wipe-r',(p.r||2000)+'px');h.classList.add('ldr-circle')}}catch(_){}}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){h.classList.add('ldr-on');setTimeout(function(){h.classList.remove('ldr-on','ldr-circle')},4500)}}catch(e){}})(document.documentElement);</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&family=Rubik+80s+Fade&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&family=Rubik+80s+Fade&family=Rubik+Iso&display=swap">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=51">
+  <link rel="stylesheet" href="css/style.css?v=52">
 </head>
 <body>
   <div class="ldr" id="pl" aria-hidden="true">
     <div class="ldr-in">
-      <svg class="ldr-mark" viewBox="0 0 220 170" width="156" height="120">
-        <defs>
-          <text id="ldrMark" x="96" y="132" text-anchor="middle" font-family="'Rubik 80s Fade', sans-serif" font-size="148">a</text>
-          <path id="ldrPen" pathLength="1000" d="M 38 44 C 76 26, 134 26, 146 66 C 156 96, 140 132, 96 136 C 50 140, 32 108, 48 80 C 66 52, 136 62, 152 132"/>
-          <mask id="ldrM0" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pen"/></mask>
-          <mask id="ldrM1" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p1"/></mask>
-          <mask id="ldrM2" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p2"/></mask>
-          <mask id="ldrM3" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p3"/></mask>
-        </defs>
-        <use href="#ldrMark" fill="#F5F4F2" mask="url(#ldrM0)"/>
-        <use href="#ldrMark" fill="#f4ff54" mask="url(#ldrM1)"/>
-        <use href="#ldrMark" fill="#3D63FF" mask="url(#ldrM2)"/>
-        <use href="#ldrMark" fill="#f4ff54" mask="url(#ldrM3)"/>
-        <circle class="ldr-dot" cx="164" cy="122" r="10"/>
-      </svg>
+      <div class="ldr-pair">
+        <span class="ldr-item ldr-fade" aria-hidden="true">a<b class="ldr-dot-ch">.</b></span>
+        <span class="ldr-item ldr-iso" aria-hidden="true">a<b class="ldr-dot-ch">.</b></span>
+      </div>
       <p class="ldr-t"><span>Hello, I&rsquo;m ahad<b>.</b></span></p>
     </div>
   </div>
@@ -341,6 +330,6 @@
   <script src="js/vendor/gsap.min.js"></script>
   <script src="js/vendor/ScrollTrigger.min.js"></script>
   <script src="js/vendor/lenis.min.js"></script>
-  <script src="js/main.js?v=51"></script>
+  <script src="js/main.js?v=52"></script>
 </body>
 </html>
