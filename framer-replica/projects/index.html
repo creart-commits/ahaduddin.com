@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahad Uddin - Portfolio</title>
+    <meta name="description" content="Ahad Uddin - Portfolio" />
+    <link
+      rel="icon"
+      href="https://framerusercontent.com/images/U09eIqKzxfc7PZcPu50KL9qDY.svg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-root=".." data-nav="projects">
+    <div class="app-shell">
+      <div id="sidebar-mount"></div>
+
+      <main class="main-content">
+        <section class="page-section reveal is-visible">
+          <h1>My Recent Projects</h1>
+          <div class="projects-grid" id="projects-grid"></div>
+        </section>
+
+        <div id="footer-mount"></div>
+      </main>
+    </div>
+
+    <script src="../js/shell.js"></script>
+    <script src="../js/projects-data.js"></script>
+    <script>
+      (function () {
+        const grid = document.getElementById("projects-grid");
+        if (!grid || typeof PROJECTS_DATA === "undefined") return;
+
+        grid.innerHTML = PROJECTS_DATA.map(
+          (p) => `
+          <a href="${p.slug}/index.html" class="project-card">
+            <div class="project-card-media">
+              <img src="${p.image}" alt="${p.title}" loading="lazy" />
+            </div>
+            <div class="project-card-body">
+              <div class="project-card-meta">
+                <span class="text-eyebrow">${p.category}</span>
+                <h3>${p.title}</h3>
+              </div>
+              <svg class="project-card-arrow" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                <path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z" />
+              </svg>
+            </div>
+          </a>`
+        ).join("");
+      })();
+    </script>
+  </body>
+</html>

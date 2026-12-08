@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahad Uddin - Portfolio</title>
+    <meta name="description" content="Ahad Uddin - Portfolio" />
+    <link
+      rel="icon"
+      href="https://framerusercontent.com/images/U09eIqKzxfc7PZcPu50KL9qDY.svg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body data-root=".." data-nav="skills">
+    <div class="app-shell">
+      <div id="sidebar-mount"></div>
+
+      <main class="main-content">
+        <section class="page-section reveal is-visible">
+          <h1>My Tech Toolbox</h1>
+
+          <div class="skills-stack-list" id="skills-stack-list">
+            <!-- Populated cleanly via script -->
+          </div>
+        </section>
+
+        <div id="footer-mount"></div>
+      </main>
+    </div>
+
+    <script src="../js/shell.js"></script>
+    <script>
+      (function () {
+        const skills = [
+          {
+            name: "Photoshop",
+            subtitle: "Image Manipulation",
+            icon: "https://framerusercontent.com/images/ioPZoshIStwQlZLmvUF5mQ9yQ.svg",
+            desc: "Photoshop is my image editing Swiss army knife. I rely on it for retouching photos, creating graphics, and optimizing images for web use. It ensures that visual elements are pixel-perfect.",
+          },
+          {
+            name: "After Effects",
+            subtitle: "Vector Graphics",
+            icon: "https://framerusercontent.com/images/uii8cxSqVj2PlOiHaXWRfIeKV2o.png",
+            desc: "Created 90% of all portfolio videos using Adobe After effects, i have been using AE for a decacde now and i use it for almost all kinds of videos",
+          },
+          {
+            name: "Figma",
+            subtitle: "Collaborative Design",
+            icon: "https://framerusercontent.com/images/nQwkPe6iw9Q1WXAIuP6kSV6sXco.svg",
+            desc: "Figma is my collaborative design platform of choice. I utilize it to work seamlessly with team members and clients, facilitating real-time feedback and design iterations. Its cloud-based approach streamlines the design process.",
+          },
+          {
+            name: "Chat GPT",
+            subtitle: "Content Generation",
+            icon: "https://framerusercontent.com/images/39NXzLfQYxPy2OX9BctwEQTaOM.svg",
+            desc: "ChatGPT is my content generation and assistance tool. I leverage it for content ideas, copywriting, and problem-solving. It provides invaluable insights and suggestions that enhance the quality of my projects.",
+          },
+          {
+            name: "Framer",
+            subtitle: "Web Design",
+            icon: "https://framerusercontent.com/images/yO47hYAL89nHTrWpyVn5qzU4o.svg",
+            desc: "Framer serves as my go-to tool for creating interactive prototypes. I use it to bring designs to life, allowing stakeholders to experience the user flow and interactions before development begins. It's invaluable for refining the user experience.",
+          },
+          {
+            name: "Notion",
+            subtitle: "Project Management",
+            icon: "https://framerusercontent.com/images/5Xyg8u4Zq8RB0dhrvSIkqzH5Gs.svg",
+            desc: "Notion helps me keep my projects organized. I use it for project management, task tracking, and as a central hub for documentation, ensuring that everything from design notes to project timelines is in one place.",
+          },
+          {
+            name: "Illustrator",
+            subtitle: "Vector Graphics",
+            icon: "https://framerusercontent.com/images/WsN7s8ViYn2EiZ02frklUBk9E7M.svg",
+            desc: "Illustrator is my go-to for vector graphics and icon design. I use it to create custom icons, logos, and illustrations that seamlessly integrate into web designs.",
+          },
+        ];
+
+        const container = document.getElementById("skills-stack-list");
+        if (container) {
+          container.innerHTML = skills
+            .map(
+              (s) => `
+            <article class="skill-full-card">
+              <div class="skill-full-header">
+                <div class="skill-icon-box">
+                  <img src="${s.icon}" alt="${s.name}" loading="lazy" />
+                </div>
+                <div>
+                  <h3>${s.name}</h3>
+                  <p class="text-small">${s.subtitle}</p>
+                </div>
+              </div>
+              <div class="skill-full-body">
+                <div class="vertical-dotted-divider">
+                  <div class="vertical-dotted-line"></div>
+                </div>
+                <p class="text-body skill-full-desc">${s.desc}</p>
+              </div>
+            </article>`
+            )
+            .join("");
+        }
+      })();
+    </script>
+  </body>
+</html>
