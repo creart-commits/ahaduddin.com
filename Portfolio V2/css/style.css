@@ -298,7 +298,7 @@ img,svg{display:block;max-width:100%}
 .v2-case-hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .v2-proj--top .v2-proj-img img{object-fit:cover;object-position:top center}
 .v2-full-wrap{max-width:1400px;margin:0 auto;padding-inline:clamp(20px,4vw,56px)}
-.v2-full-shot{border-radius:16px;overflow:hidden;border:1px solid var(--border);background:var(--bg-2);margin-bottom:clamp(44px,6vw,72px)}
+.v2-full-shot{border-radius:16px;overflow:hidden;border:none;background:#ffffff;margin-bottom:clamp(44px,6vw,72px)}
 .v2-full-shot img{width:100%;height:auto;display:block;cursor:zoom-in}
 .v2-case-story{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,60px);max-width:1040px;margin-inline:auto;align-items:start}
 @media (max-width:820px){.v2-case-story{grid-template-columns:1fr}}

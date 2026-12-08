@@ -157,109 +157,79 @@
     "type": "Storefront rebrand (Amazon)",
     "platform": "Amazon US",
     "folder": "03-Superfeet",
-    "hero": "Superfeet_Home_Full-Stitched_2x.png",
+    "hero": "Superfeet_Home_Full_2x.png",
     "modules": [
       {
-        "name": "Full page (stitched)",
-        "file": "Superfeet_Home_Full-Stitched_2x.png",
-        "purpose": "Whole home page assembled from the 16 live modules (placeholder Top Selling Products section removed) in Figma order (full frame is too tall for a single Figma export). Excludes Amazon UI chrome.",
-        "web_file": "amazon/superfeet/Superfeet_Home_Full-Stitched_2x.jpg"
+        "name": "Full page",
+        "file": "Superfeet_Home_Full_2x.png",
+        "purpose": "Whole Run Pacer Elite storefront page (V2), exported at 2x from Figma. Excludes Amazon UI chrome.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Full_2x.jpg"
       },
       {
         "name": "Hero",
         "file": "Superfeet_Home_Module-01-Hero_2x.png",
-        "purpose": "Opening hero banner; sets the brand and rebrand tone.",
+        "purpose": "Opening hero banner with the Superfeet wordmark over running imagery.",
         "web_file": "amazon/superfeet/Superfeet_Home_Module-01-Hero_2x.jpg"
-      },
-      {
-        "name": "Feature",
-        "file": "Superfeet_Home_Module-03-Feature_2x.png",
-        "purpose": "Feature banner under the hero. [CONFIRM content]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-03-Feature_2x.jpg"
-      },
-      {
-        "name": "Section 06",
-        "file": "Superfeet_Home_Module-06_2x.png",
-        "purpose": "Category / use-case section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-06_2x.jpg"
-      },
-      {
-        "name": "Section 07",
-        "file": "Superfeet_Home_Module-07_2x.png",
-        "purpose": "Category / use-case section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-07_2x.jpg"
-      },
-      {
-        "name": "Section 08",
-        "file": "Superfeet_Home_Module-08_2x.png",
-        "purpose": "Category / use-case section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-08_2x.jpg"
-      },
-      {
-        "name": "Section 09",
-        "file": "Superfeet_Home_Module-09_2x.png",
-        "purpose": "Category / use-case section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-09_2x.jpg"
-      },
-      {
-        "name": "Section 10",
-        "file": "Superfeet_Home_Module-10_2x.png",
-        "purpose": "Category / use-case section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-10_2x.jpg"
-      },
-      {
-        "name": "Section 11",
-        "file": "Superfeet_Home_Module-11_2x.png",
-        "purpose": "Category / use-case section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-11_2x.jpg"
-      },
-      {
-        "name": "Section 12",
-        "file": "Superfeet_Home_Module-12_2x.png",
-        "purpose": "Category / use-case section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-12_2x.jpg"
-      },
-      {
-        "name": "Section 13",
-        "file": "Superfeet_Home_Module-13_2x.png",
-        "purpose": "Category / use-case section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-13_2x.jpg"
-      },
-      {
-        "name": "Section 15",
-        "file": "Superfeet_Home_Module-15_2x.png",
-        "purpose": "Category / use-case section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-15_2x.jpg"
-      },
-      {
-        "name": "Section 16",
-        "file": "Superfeet_Home_Module-16_2x.png",
-        "purpose": "Category / use-case section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-16_2x.jpg"
-      },
-      {
-        "name": "Section 18",
-        "file": "Superfeet_Home_Module-18_2x.png",
-        "purpose": "Closing section. [CONFIRM]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-18_2x.jpg"
       },
       {
         "name": "Navigation",
         "file": "Superfeet_Home_Module-02-Navigation_2x.png",
-        "purpose": "Store nav bar: breadcrumb, follow button, Home/Run/Hike/Work etc. tabs, search.",
+        "purpose": "Store nav bar: Follow, Home/Run/Hike/Work tabs, search.",
         "web_file": "amazon/superfeet/Superfeet_Home_Module-02-Navigation_2x.jpg"
       },
       {
-        "name": "Product Grid (14)",
-        "file": "Superfeet_Home_Module-14-Product-Grid_2x.png",
-        "purpose": "Product grid for the Run section.",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-14-Product-Grid_2x.jpg"
+        "name": "Run Pacer Elite banner",
+        "file": "Superfeet_Home_Module-03-Banner_2x.png",
+        "purpose": "Lime brand bar naming the product page: Run Pacer Elite.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-03-Banner_2x.jpg"
       },
       {
-        "name": "Product Grid (17)",
-        "file": "Superfeet_Home_Module-17-Product-Grid_2x.png",
-        "purpose": "Product grid for the Work section.",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-17-Product-Grid_2x.jpg"
+        "name": "Product and headline",
+        "file": "Superfeet_Home_Module-04-Intro_2x.png",
+        "purpose": "Product tile beside a headline tile: go farther, faster and feel better.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-04-Intro_2x.jpg"
+      },
+      {
+        "name": "Energy on Demand and Carbitex plate",
+        "file": "Superfeet_Home_Module-05-Energy-Carbitex_2x.png",
+        "purpose": "Two feature tiles: energy return and the carbon fiber plate.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-05-Energy-Carbitex_2x.jpg"
+      },
+      {
+        "name": "SuperRev foam, lift, landing, propulsion",
+        "file": "Superfeet_Home_Module-06-Foam-Lift-Landing_2x.png",
+        "purpose": "Mosaic of foam, stronger lift, softer landing and explosive propulsion tiles.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-06-Foam-Lift-Landing_2x.jpg"
+      },
+      {
+        "name": "Learn more carousel",
+        "file": "Superfeet_Home_Module-07-Learn-More_2x.png",
+        "purpose": "Carousel: not your average insole, with supporting feature tiles.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-07-Learn-More_2x.jpg"
+      },
+      {
+        "name": "Single product highlight",
+        "file": "Superfeet_Home_Module-08-Product-Highlight_2x.png",
+        "purpose": "Large product highlight with gallery, price and add-to-cart.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-08-Product-Highlight_2x.jpg"
+      },
+      {
+        "name": "Shop Our Range",
+        "file": "Superfeet_Home_Module-09-Shop-Range_2x.png",
+        "purpose": "Lime divider bar introducing the range.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-09-Shop-Range_2x.jpg"
+      },
+      {
+        "name": "Product grid: Run Support",
+        "file": "Superfeet_Home_Module-10-Product-Grid-A_2x.png",
+        "purpose": "Run Support high, medium, low arch and women's.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-10-Product-Grid-A_2x.jpg"
+      },
+      {
+        "name": "Product grid: Run Cushion/Comfort",
+        "file": "Superfeet_Home_Module-11-Product-Grid-B_2x.png",
+        "purpose": "Run Comfort and Run Cushion variants.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-11-Product-Grid-B_2x.jpg"
       }
     ],
     "intro": "Rebrand of the Superfeet Amazon storefront (home page plus Run, Hike, Work and other sub-pages). The approved US storefront was later cloned for the UK/EU (8 markets, translated).",
@@ -270,7 +240,7 @@
     "strategy": "Home approved first, then sub-pages by template. Amazon module limits shaped the work: a three-image module could not hold three same-size squares, so Run, Hike and Work moved to four blocks. EU: one Figma file, translated tabs for UK, DE, IT, ES, FR, NL, PL, SE. A 'Storefront 2.0' refresh was requested by the brand.",
     "outcome": "US storefront uploaded to Amazon on June 5 and live; post-upload fixes done. EU/UK storefront built and exported for 8 markets, 12 desktop + 12 mobile pages each. No sales numbers recorded.",
     "sources": "Asana: Superfeet | SF | Edit Clarification Meeting (1213535357803657); Edits for upload (1216806357216997); Superfeet EU | SF (1216733061039719) and subtasks; Storefront | Image Stacks (1216464677569296). Missing exports: 02 Navigation (1808:23341), 14 and 17 Product Grids (1808:23400, 1808:23403). No full-page image (page exceeds Figma export size cap).",
-    "web_hero": "amazon/superfeet/Superfeet_Home_Full-Stitched_2x.jpg"
+    "web_hero": "amazon/superfeet/Superfeet_Home_Full_2x.jpg"
   },
   {
     "project": "fill-rite",
@@ -688,5 +658,171 @@
     "outcome": "[CONFIRM]",
     "sources": "Figma files only. Module purposes inferred from layer names and copy.",
     "web_hero": "amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg"
+  },
+  {
+    "project": "alpino",
+    "title": "Alpino",
+    "type": "Storefront and Premium A+ (Amazon)",
+    "platform": "Amazon India",
+    "folder": "12-Alpino",
+    "hero": "Alpino_Store_Desktop_Full_2x.png",
+    "modules": [
+      {
+        "name": "Storefront full page",
+        "file": "Alpino_Store_Desktop_Full_2x.png",
+        "purpose": "Whole storefront home, sections stitched to one width.",
+        "web_file": "amazon/alpino/Alpino_Store_Desktop_Full_2x.jpg"
+      },
+      {
+        "name": "Premium A+ full",
+        "file": "Alpino_Premium-APlus_Desktop-Mockup_2x.png",
+        "purpose": "All 8 A+ modules stacked.",
+        "web_file": "amazon/alpino/Alpino_Premium-APlus_Desktop-Mockup_2x.jpg"
+      },
+      {
+        "name": "Banner, nav and Oats header",
+        "file": "Alpino_Store_Module-01_2x.png",
+        "purpose": "Brand banner, store nav and OATS section header.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-01_2x.jpg"
+      },
+      {
+        "name": "Super Oats hero",
+        "file": "Alpino_Store_Module-02_2x.png",
+        "purpose": "Super Oats hero banner.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-02_2x.jpg"
+      },
+      {
+        "name": "Oats tiles",
+        "file": "Alpino_Store_Module-03_2x.png",
+        "purpose": "Four flavour tiles: Chocolate, Honey, Overnight, Unsweetened.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-03_2x.jpg"
+      },
+      {
+        "name": "Peanut Butter header",
+        "file": "Alpino_Store_Module-04_2x.png",
+        "purpose": "PEANUT BUTTER section header.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-04_2x.jpg"
+      },
+      {
+        "name": "Peanut Butter hero",
+        "file": "Alpino_Store_Module-05_2x.png",
+        "purpose": "Peanut butter range hero banner.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-05_2x.jpg"
+      },
+      {
+        "name": "Peanut Butter tiles and Muesli header",
+        "file": "Alpino_Store_Module-06_2x.png",
+        "purpose": "Natural and Dark Chocolate peanut butter tiles, then MUESLI header.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-06_2x.jpg"
+      },
+      {
+        "name": "Super Muesli hero",
+        "file": "Alpino_Store_Module-07_2x.png",
+        "purpose": "Super Muesli hero banner.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-07_2x.jpg"
+      },
+      {
+        "name": "Muesli tiles and Peanut Protein header",
+        "file": "Alpino_Store_Module-08_2x.png",
+        "purpose": "Four Super Muesli flavour tiles, then PEANUT PROTEIN header.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-08_2x.jpg"
+      },
+      {
+        "name": "Peanut Protein banner",
+        "file": "Alpino_Store_Module-09_2x.png",
+        "purpose": "Supernatural Peanut Protein banner.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-09_2x.jpg"
+      },
+      {
+        "name": "A+ Module 1",
+        "file": "Alpino_APlus_Module_M1_2x.png",
+        "purpose": "Opening brand banner: Oats ne meri zindagi badal di.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M1_2x.jpg"
+      },
+      {
+        "name": "A+ Module 2",
+        "file": "Alpino_APlus_Module_M2_2x.png",
+        "purpose": "Masala Oats and Super Oats range.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M2_2x.jpg"
+      },
+      {
+        "name": "A+ Module 3",
+        "file": "Alpino_APlus_Module_M3_2x.png",
+        "purpose": "Comparison table: Alpino vs other brand.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M3_2x.jpg"
+      },
+      {
+        "name": "A+ Module 4",
+        "file": "Alpino_APlus_Module_M4_2x.png",
+        "purpose": "Transformed 35,00,000+ mornings, social proof.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M4_2x.jpg"
+      },
+      {
+        "name": "A+ Module 5",
+        "file": "Alpino_APlus_Module_M5_2x.png",
+        "purpose": "What's inside every bowl: ingredients.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M5_2x.jpg"
+      },
+      {
+        "name": "A+ Module 6",
+        "file": "Alpino_APlus_Module_M6_2x.png",
+        "purpose": "100% Australian oats, powdered jaggery, nuts and seeds.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M6_2x.jpg"
+      },
+      {
+        "name": "A+ Module 7",
+        "file": "Alpino_APlus_Module_M7_2x.png",
+        "purpose": "27G protein, usage steps and dark chocolate taste.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M7_2x.jpg"
+      },
+      {
+        "name": "A+ Module 8",
+        "file": "Alpino_APlus_Module_M8_2x.png",
+        "purpose": "High Protein Dark Chocolate Oats closing banner.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M8_2x.jpg"
+      }
+    ],
+    "web_hero": "amazon/alpino/Alpino_Store_Desktop_Full_2x.jpg"
+  },
+  {
+    "project": "foxtale",
+    "title": "Foxtale",
+    "type": "Storefront (Amazon)",
+    "platform": "Amazon India",
+    "folder": "13-Foxtale",
+    "hero": "Foxtale_Store_Desktop_Full_2x.png",
+    "modules": [
+      {
+        "name": "Storefront full page",
+        "file": "Foxtale_Store_Desktop_Full_2x.png",
+        "purpose": "Whole storefront home, sections stitched to one width.",
+        "web_file": "amazon/foxtale/Foxtale_Store_Desktop_Full_2x.jpg"
+      },
+      {
+        "name": "Logo and nav",
+        "file": "Foxtale_Store_Module-01_2x.png",
+        "purpose": "Foxtale logo with tagline and store navigation.",
+        "web_file": "amazon/foxtale/Foxtale_Store_Module-01_2x.jpg"
+      },
+      {
+        "name": "Hero grid",
+        "file": "Foxtale_Store_Module-02_2x.png",
+        "purpose": "Hero banner grid: campaign, serum and product tiles.",
+        "web_file": "amazon/foxtale/Foxtale_Store_Module-02_2x.jpg"
+      },
+      {
+        "name": "Best-sellers",
+        "file": "Foxtale_Store_Module-03_2x.png",
+        "purpose": "BEST-SELLERS header with four product tiles.",
+        "web_file": "amazon/foxtale/Foxtale_Store_Module-03_2x.jpg"
+      },
+      {
+        "name": "Shop by concern",
+        "file": "Foxtale_Store_Module-04_2x.png",
+        "purpose": "SHOP BY CONCERN header with four concern tiles.",
+        "web_file": "amazon/foxtale/Foxtale_Store_Module-04_2x.jpg"
+      }
+    ],
+    "web_hero": "amazon/foxtale/Foxtale_Store_Desktop_Full_2x.jpg"
   }
 ]

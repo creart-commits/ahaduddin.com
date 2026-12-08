@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '37'
+VER = '38'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -20,7 +20,7 @@ AMAZON_BY_SLUG = {c['project']: c for c in AMAZON_CASES}
 
 
 def clean_copy(text):
-    if not text or '[CONFIRM' in text:
+    if not text:
         return ''
     t = re.sub(r'\s*Source:\s*Asana[^.]*\.?', '', text)
     t = re.sub(r'\s{2,}', ' ', t).strip()
@@ -40,25 +40,29 @@ def short_sentence(text, max_len=115):
 AMAZON_CARD_THUMBS = {
     'nak-hair': ('amazon/nak-hair/NAK-Hair_Desktop_Full_2x.jpg', True),
     'roh-nak-hair': ('amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg', True),
-    'superfeet': ('amazon/superfeet/Superfeet_Home_Full-Stitched_2x.jpg', True),
+    'superfeet': ('amazon/superfeet/Superfeet_Home_Full_2x.jpg', True),
     'fill-rite': ('amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg', True),
     'megafood': ('amazon/megafood/MegaFood_V2_Page2_Modules-Overview_2x.jpg', True),
     'eltamd': ('amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg', True),
     'gat-sport': ('amazon/gat-sport/GAT_ImageStack_Overview_White.jpg', True),
     'keeps': ('amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg', True),
     'goodyear': ('amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg', True),
+    'alpino': ('amazon/alpino/Alpino_Store_Desktop_Full_2x.jpg', True),
+    'foxtale': ('amazon/foxtale/Foxtale_Store_Desktop_Full_2x.jpg', True),
 }
 
 AMAZON_FULL_VIEW = {
     'nak-hair': 'amazon/nak-hair/NAK-Hair_Desktop_Full_2x.jpg',
     'roh-nak-hair': 'amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg',
-    'superfeet': 'amazon/superfeet/Superfeet_Home_Full-Stitched_2x.jpg',
+    'superfeet': 'amazon/superfeet/Superfeet_Home_Full_2x.jpg',
     'fill-rite': 'amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg',
     'megafood': 'amazon/megafood/MegaFood_V2_Page2_Modules-Overview_2x.jpg',
     'eltamd': 'amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg',
     'gat-sport': 'amazon/gat-sport/GAT_ImageStack_Overview_White.jpg',
     'keeps': 'amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg',
     'goodyear': 'amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg',
+    'alpino': 'amazon/alpino/Alpino_Store_Desktop_Full_2x.jpg',
+    'foxtale': 'amazon/foxtale/Foxtale_Store_Desktop_Full_2x.jpg',
 }
 
 BRAND_SVG = (
@@ -337,13 +341,15 @@ def build_work():
         ('GAT Sport', 'Amazon Image Stack', 'Nine-panel conversion-driven pre-workout stack.', 'gat-sport'),
         ('Keeps', 'Premium A+', 'Physician-backed hair regrowth A+ system.', 'keeps'),
         ('Goodyear', 'Premium A+', 'Five-module automotive Premium A+ build.', 'goodyear'),
+        ('Alpino', 'Storefront & Premium A+', 'Amazon India storefront and 8-module Premium A+.', 'alpino'),
+        ('Foxtale', 'Amazon Storefront', 'Amazon India storefront home design.', 'foxtale'),
     ]
     tab01_cards_list = []
     for t, tag, d, slug in tab01_items:
         thumb, crop_top = AMAZON_CARD_THUMBS[slug]
         tab01_cards_list.append(uniform_card(r, t, tag, d, img_src=f'assets/{thumb}', href=f'{r}work/{slug}/', crop_top=crop_top))
     tab01_cards = ''.join(tab01_cards_list)
-    ecom_existing = ''.join(proj_card(p, r) for p in data.P if p['cat'] == 'ecom')
+    ecom_existing = ''.join(proj_card(p, r) for p in data.P if p['cat'] == 'ecom' and p['slug'] not in AMAZON_BY_SLUG)
     tab01_all_cards = tab01_cards + ecom_existing
 
     tab02_items = [
@@ -742,11 +748,14 @@ def build_cases():
         write_page(f'work/{p["slug"]}/index.html', shell(r, f'{p["title"]} · Ahad Uddin · Portfolio V2', p['tagline'], 'work', body))
 
     # Structured Amazon & Walmart Case Studies (from PortfolioData)
-    full_keywords = ('full page', 'a+ only', 'full section', 'desktop mockup', 'modules overview', 'mobile full', 'overview on white', 'all treatments overview', 'wireframe overview')
+    full_keywords = ('full page', 'a+ only', 'full section', 'desktop mockup', 'modules overview', 'mobile full', 'overview on white', 'all treatments overview', 'wireframe overview', 'premium a+ full')
     for idx, cs in enumerate(AMAZON_CASES):
         slug = cs['project']
         subtext = short_sentence(cs.get('intro', ''), max_len=115)
         full_view_img = AMAZON_FULL_VIEW.get(slug) or cs.get('web_hero') or cs.get('web_cover')
+        extra_full = []
+        if slug == 'alpino':
+            extra_full = [m['web_file'] for m in cs.get('modules', []) if 'premium a+ full' in m.get('name', '').lower() and m.get('web_file')]
 
         module_views = [
             mod for mod in cs.get('modules', [])
@@ -803,6 +812,7 @@ def build_cases():
         <div class="v2-full-shot" data-load>
           <img src="{r}assets/{full_view_img}" alt="{E(cs["title"])} full page view" decoding="async" data-zoomable data-zoom-cap="{E(cs["title"])} · Full View">
         </div>
+        {''.join(f'<div class="v2-full-shot" data-load><img src="{r}assets/{ef}" alt="{E(cs["title"])} Premium A+ full view" decoding="async" data-zoomable data-zoom-cap="{E(cs["title"])} · Premium A+"></div>' for ef in extra_full)}
         {mod_html}
       </div>
     </section>
