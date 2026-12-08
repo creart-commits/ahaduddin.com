@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '25'
+VER = '26'
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
     AMAZON_CASES = json.load(_f)
