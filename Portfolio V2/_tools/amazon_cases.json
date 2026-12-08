@@ -162,7 +162,7 @@
       {
         "name": "Full page (stitched)",
         "file": "Superfeet_Home_Full-Stitched_2x.png",
-        "purpose": "Whole home page assembled from all 18 modules in Figma order (full frame is too tall for a single Figma export). Excludes Amazon UI chrome.",
+        "purpose": "Whole home page assembled from the 16 live modules (placeholder Top Selling Products section removed) in Figma order (full frame is too tall for a single Figma export). Excludes Amazon UI chrome.",
         "web_file": "amazon/superfeet/Superfeet_Home_Full-Stitched_2x.jpg"
       },
       {
@@ -176,18 +176,6 @@
         "file": "Superfeet_Home_Module-03-Feature_2x.png",
         "purpose": "Feature banner under the hero. [CONFIRM content]",
         "web_file": "amazon/superfeet/Superfeet_Home_Module-03-Feature_2x.jpg"
-      },
-      {
-        "name": "Banner 04",
-        "file": "Superfeet_Home_Module-04_2x.png",
-        "purpose": "Supporting banner. [CONFIRM content]",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-04_2x.jpg"
-      },
-      {
-        "name": "Product modules",
-        "file": "Superfeet_Home_Module-05-Product-Modules_2x.png",
-        "purpose": "Product tile area (dummy content in file).",
-        "web_file": "amazon/superfeet/Superfeet_Home_Module-05-Product-Modules_2x.jpg"
       },
       {
         "name": "Section 06",
