@@ -608,79 +608,43 @@
       {
         "name": "Desktop mockup",
         "file": "Keeps_Premium-APlus_Desktop-Mockup_2x.png",
-        "purpose": "Treatments stacked in the Amazon page view.",
+        "purpose": "All five modules stacked in the Amazon page view.",
         "web_file": "amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg"
       },
       {
-        "name": "All treatments overview",
-        "file": "Keeps_All-Treatments_Overview_1x.png",
-        "purpose": "Desktop and mobile of all five treatments side by side.",
-        "web_file": "amazon/keeps/Keeps_All-Treatments_Overview_1x.jpg"
+        "name": "M1 Brand message",
+        "file": "Keeps_Module_M1_2x.png",
+        "purpose": "Do something about it. Physician-backed hair regrowth intro.",
+        "web_file": "amazon/keeps/Keeps_Module_M1_2x.jpg"
       },
       {
-        "name": "Treatment 1 Desktop",
-        "file": "Keeps_Treatment-1_Desktop_2x.png",
-        "purpose": "Treatment 1 desktop layout.",
-        "web_file": "amazon/keeps/Keeps_Treatment-1_Desktop_2x.jpg"
+        "name": "M2 Thinning hair",
+        "file": "Keeps_Module_M2_2x.png",
+        "purpose": "Four proof points on physician-backed, clinically studied, honest timelines and daily routine, with press logos.",
+        "web_file": "amazon/keeps/Keeps_Module_M2_2x.jpg"
       },
       {
-        "name": "Treatment 1 Mobile",
-        "file": "Keeps_Treatment-1_Mobile_2x.png",
-        "purpose": "Treatment 1 mobile layout.",
-        "web_file": "amazon/keeps/Keeps_Treatment-1_Mobile_2x.jpg"
+        "name": "M3 Real results",
+        "file": "Keeps_Module_M3_2x.png",
+        "purpose": "Before and after scalp photos after 4 to 6 months of use.",
+        "web_file": "amazon/keeps/Keeps_Module_M3_2x.jpg"
       },
       {
-        "name": "Treatment 2 Desktop",
-        "file": "Keeps_Treatment-2_Desktop_2x.png",
-        "purpose": "Treatment 2 desktop layout.",
-        "web_file": "amazon/keeps/Keeps_Treatment-2_Desktop_2x.jpg"
+        "name": "M4 Product explainer",
+        "file": "Keeps_Module_M4_2x.png",
+        "purpose": "What it is, how it works, who it is for, with Minoxidil Solution 5% copy.",
+        "web_file": "amazon/keeps/Keeps_Module_M4_2x.jpg"
       },
       {
-        "name": "Treatment 2 Mobile",
-        "file": "Keeps_Treatment-2_Mobile_2x.png",
-        "purpose": "Treatment 2 mobile layout.",
-        "web_file": "amazon/keeps/Keeps_Treatment-2_Mobile_2x.jpg"
-      },
-      {
-        "name": "Treatment 3 Desktop",
-        "file": "Keeps_Treatment-3_Desktop_2x.png",
-        "purpose": "Treatment 3 desktop layout.",
-        "web_file": "amazon/keeps/Keeps_Treatment-3_Desktop_2x.jpg"
-      },
-      {
-        "name": "Treatment 3 Mobile",
-        "file": "Keeps_Treatment-3_Mobile_2x.png",
-        "purpose": "Treatment 3 mobile layout.",
-        "web_file": "amazon/keeps/Keeps_Treatment-3_Mobile_2x.jpg"
-      },
-      {
-        "name": "Treatment 4 Desktop",
-        "file": "Keeps_Treatment-4_Desktop_2x.png",
-        "purpose": "Treatment 4 desktop layout.",
-        "web_file": "amazon/keeps/Keeps_Treatment-4_Desktop_2x.jpg"
-      },
-      {
-        "name": "Treatment 4 Mobile",
-        "file": "Keeps_Treatment-4_Mobile_2x.png",
-        "purpose": "Treatment 4 mobile layout.",
-        "web_file": "amazon/keeps/Keeps_Treatment-4_Mobile_2x.jpg"
-      },
-      {
-        "name": "Treatment 5 Desktop",
-        "file": "Keeps_Treatment-5_Desktop_2x.png",
-        "purpose": "Treatment 5 desktop layout.",
-        "web_file": "amazon/keeps/Keeps_Treatment-5_Desktop_2x.jpg"
-      },
-      {
-        "name": "Treatment 5 Mobile",
-        "file": "Keeps_Treatment-5_Mobile_2x.png",
-        "purpose": "Treatment 5 mobile layout.",
-        "web_file": "amazon/keeps/Keeps_Treatment-5_Mobile_2x.jpg"
+        "name": "M5 What to expect",
+        "file": "Keeps_Module_M5_2x.png",
+        "purpose": "Four-stage timeline: weeks 1-6, month 2-3, month 4-6, month 6+.",
+        "web_file": "amazon/keeps/Keeps_Module_M5_2x.jpg"
       }
     ],
-    "intro": "Premium A+ concept for Keeps (hair regrowth, Minoxidil), shown as a desktop mockup plus five treatments in desktop and mobile.",
+    "intro": "Premium A+ concept for Keeps (hair regrowth, Minoxidil) across five modular sections.",
     "role": "Design. [CONFIRM exact personal scope]",
-    "strategy": "Physician-backed, honest-timeline messaging. Treatments: brand message, real results (before/after), product explainer, expectation timeline.",
+    "strategy": "Physician-backed, honest-timeline messaging. Module order: brand message, thinning hair proof points, real results, product explainer, what to expect.",
     "outcome": "[CONFIRM]",
     "sources": "Figma files only. Module purposes inferred from layer names and copy.",
     "web_hero": "amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg"
