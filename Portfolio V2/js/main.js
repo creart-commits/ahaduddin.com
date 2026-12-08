@@ -150,11 +150,30 @@
     });
   });
 
+  /* ---------- Brand Book Chapter Filter ---------- */
+  $$('[data-bb-group]').forEach(function (grp) {
+    var tabs = $$('[data-bb-tab]', grp);
+    var pages = $$('[data-bb-page]', grp);
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var from = parseInt(tab.getAttribute('data-bb-from') || '0', 10);
+        var to = parseInt(tab.getAttribute('data-bb-to') || '999', 10);
+        tabs.forEach(function (t) { t.setAttribute('aria-pressed', t === tab ? 'true' : 'false'); });
+        pages.forEach(function (pg) {
+          var n = parseInt(pg.getAttribute('data-bb-page') || '0', 10);
+          pg.hidden = !(from === 0 || (n >= from && n <= to));
+        });
+      });
+    });
+  });
+
   /* ---------- FullScreenLightbox (Esc, Arrows, Zoom) ---------- */
   var lb = $('[data-lightbox]'), lbImg = $('[data-lb-img]'), lbCap = $('[data-lb-cap]'), lbStage = $('[data-lb-stage]');
   if (lb && lbImg) {
     var lbItems = [], lbIdx = 0;
-    var collectLb = function () { lbItems = $$('[data-zoomable]'); };
+    var collectLb = function () {
+      lbItems = $$('[data-zoomable]').filter(function (el) { return el.offsetParent !== null; });
+    };
     var showLb = function (idx) {
       if (!lbItems.length) return;
       lbIdx = (idx + lbItems.length) % lbItems.length;
@@ -164,6 +183,10 @@
       if (!src) return;
       lbImg.src = src;
       lbImg.alt = cap;
+      var isProt = el.classList.contains('v2-protected-snap');
+      lbImg.classList.toggle('v2-protected-snap', isProt);
+      lbImg.oncontextmenu = isProt ? function () { return false; } : null;
+      lbImg.draggable = !isProt;
       if (lbCap) lbCap.textContent = cap + ' (' + (lbIdx + 1) + ' / ' + lbItems.length + ')';
       lbStage.classList.remove('is-zoomed');
       lb.hidden = false;

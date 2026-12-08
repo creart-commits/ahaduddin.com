@@ -24,7 +24,7 @@ CATS = {
     'product': dict(title='Product Design', short='Product', path='product-design', elev=9400,
                     line='AI-assisted plugins, rule engines, and human-in-the-loop copilots built to solve enterprise bottlenecks.',
                     camp='High Crest'),
-    'web': dict(title='Websites', short='Websites', path='web-design', elev=5400,
+    'web': dict(title='Branding & Web Design', short='Branding & Web Design', path='web-design', elev=5400,
                 line='Independent brand worlds and fast-shipping client sites from first mark to live DOM.',
                 camp='Treeline'),
     'ecom': dict(title='Amazon/Ecom', short='Ecom', path='amazon-ecom', elev=800,
@@ -122,7 +122,7 @@ add(slug='r1', title='R1', cat='product', group='Tools', kind='Amazon Ads assist
 add(slug='khodoi', title='khodoi', cat='web', group='Own brands', kind='Brand identity and collateral',
     time=None, elev=5200, cover=M + 'khodoi-cover.jpg',
     tagline='A quiet label built from geometry, two scripts, and paper.',
-    role='Brand, design, build',
+    role='Brand identity and web design',
     stats=[('7', '', 'core colour tokens'), ('2', '', 'scripts, Latin & Arabic'), ('5', '', 'bespoke pattern grids')],
     gallery=[(M + 'khodoi-cover.jpg', 'Monogram mark, hang tags, and tactile print stock', 'wide'),
              (M + 'khodoi-system.jpg', 'Dual-script wordmark, palette, and email header', 'wide'),
@@ -133,7 +133,7 @@ add(slug='khodoi', title='khodoi', cat='web', group='Own brands', kind='Brand id
 add(slug='antawh', title='antawh', cat='web', group='Own brands', kind='Brand identity and storefront',
     time=None, elev=5000, cover=M + 'antawh-home.jpg',
     tagline='Heat from the Manipur hills, bottled without checkout friction.',
-    role='Brand, design, build',
+    role='Brand identity and web design',
     stats=[('1', '', 'tap to order on WhatsApp'), ('0', '', 'gateway fees'), ('3', '', 'lean page templates')],
     gallery=[(M + 'antawh-home.jpg', 'Hero jar presentation and heat scale', 'wide'),
              (M + 'antawh-product.jpg', 'Single-origin chili product breakdown', 'half'),
@@ -143,7 +143,7 @@ add(slug='antawh', title='antawh', cat='web', group='Own brands', kind='Brand id
 add(slug='moocnu', title='moocnu', cat='web', group='Own brands', kind='Brand identity and preview store',
     time=None, elev=4800, cover=M + 'moocnu-home.jpg',
     tagline='Warm gold finish, tested under day and night light before you DM.',
-    role='Brand, design, build',
+    role='Brand identity and web design',
     stats=[('1', '', 'tap to order on Instagram'), ('4', '', 'editorial templates'), ('2', '', 'live lighting modes')],
     gallery=[(M + 'moocnu-home.jpg', 'Editorial storefront opening', 'wide'),
              (M + 'moocnu-shop.jpg', 'Curated piece grid', 'half'),
@@ -152,14 +152,14 @@ add(slug='moocnu', title='moocnu', cat='web', group='Own brands', kind='Brand id
     stages=None)
 
 # Web Design: client sites -------------------------------------------------------------------
-_web = [('themescart', 'themescart', '2 weeks', 'themescart.jpg', 'A digital theme marketplace structured so the work sells itself.'),
+_web = [('themescart', 'themescart', '2 weeks', 'themescart.jpg', 'Web design for themescart, delivered in 2 weeks'),
         ('eat-anytime', 'Eat Anytime', '2 weeks', 'eatanytime.jpg', 'High-energy snack storefront built for fast mobile browsing.'),
         ('turet', 'Turet', '3 weeks', 'turet.jpg', 'Hardware-forward layout where product geometry leads every scroll.'),
         ('addmatrix', 'addMatrix', '2 weeks', 'addmatrix.jpg', 'B2B services architecture with zero fluff and one clear next step.'),
         ('ofsign', 'Ofsign', '2 weeks', 'ofsign.jpg', 'Expressive colour locked inside a disciplined Swiss grid.'),
         ('electronify', 'Electronify', '3 weeks', 'electronify.jpg', 'Dense technical specs translated into calm, scannable blocks.')]
 for i, (slug, title, time, img, tag) in enumerate(_web):
-    add(slug=slug, title=title, cat='web', group='Client sites', kind='Web design', time=time,
+    add(slug=slug, title=title, cat='web', group='Client sites', kind='Branding & Web Design', time=time,
         elev=4500 - i * 200, cover=I + img, tagline=tag, role='Design lead',
         stats=[(time.split()[0], ' wks', 'start to handoff'), ('8', '', 'page templates'), ('3', '', 'responsive breakpoints')],
         gallery=[(I + img, 'Published desktop view', 'wide'),

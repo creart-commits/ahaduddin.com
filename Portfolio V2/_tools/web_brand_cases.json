@@ -1,0 +1,574 @@
+{
+  "khodoi": {
+    "project": "khodoi",
+    "doc": "khodoi/web-brand.md",
+    "files": {
+      "brand-guide": [
+        "p-01.jpg",
+        "p-02.jpg",
+        "p-03.jpg",
+        "p-04.jpg",
+        "p-05.jpg",
+        "p-06.jpg",
+        "p-07.jpg",
+        "p-08.jpg",
+        "p-09.jpg",
+        "p-10.jpg",
+        "p-11.jpg",
+        "p-12.jpg",
+        "p-13.jpg",
+        "p-14.jpg",
+        "p-15.jpg",
+        "p-16.jpg",
+        "p-17.jpg",
+        "p-18.jpg",
+        "p-19.jpg",
+        "p-20.jpg",
+        "p-21.jpg",
+        "p-22.jpg",
+        "p-23.jpg",
+        "p-24.jpg",
+        "p-25.jpg",
+        "p-26.jpg",
+        "p-27.jpg",
+        "p-28.jpg",
+        "p-29.jpg",
+        "p-30.jpg",
+        "p-31.jpg",
+        "p-32.jpg",
+        "p-33.jpg",
+        "p-34.jpg",
+        "p-35.jpg",
+        "p-36.jpg",
+        "p-37.jpg",
+        "p-38.jpg",
+        "p-39.jpg",
+        "p-40.jpg",
+        "p-41.jpg",
+        "p-42.jpg",
+        "p-43.jpg",
+        "p-44.jpg"
+      ],
+      "logos": [
+        "khodoi-horizontal-espresso.svg",
+        "khodoi-mark-espresso.svg",
+        "khodoi-wordmark-cream.svg",
+        "khodoi-wordmark-espresso.svg",
+        "og-khodoi.png"
+      ],
+      "logo-evolution": [],
+      "patterns": [
+        "khodoi-pattern-dot-grid-tone-cream.svg",
+        "khodoi-pattern-monogram-tone-cream.svg",
+        "khodoi-pattern-star-field-tone-cream.svg"
+      ],
+      "website": [
+        "about-desktop-full.jpg",
+        "about-desktop-s01.jpg",
+        "about-desktop-s02.jpg",
+        "about-desktop-s03.jpg",
+        "about-desktop-s04.jpg",
+        "coming-soon-desktop-full.jpg",
+        "coming-soon-desktop-s01.jpg",
+        "coming-soon-desktop-s02.jpg",
+        "coming-soon-desktop-s03.jpg",
+        "home-desktop-full.jpg",
+        "home-desktop-s01.jpg",
+        "home-desktop-s02.jpg",
+        "home-desktop-s03.jpg",
+        "home-desktop-s04.jpg",
+        "home-desktop-s05.jpg",
+        "home-desktop-s06.jpg",
+        "home-desktop-s07.jpg",
+        "home-desktop-s08.jpg",
+        "home-desktop-s09.jpg",
+        "home-desktop-s10.jpg",
+        "home-mobile-full.jpg",
+        "home-mobile-s01.jpg",
+        "home-mobile-s02.jpg",
+        "home-mobile-s03.jpg",
+        "home-mobile-s04.jpg",
+        "home-mobile-s05.jpg",
+        "home-mobile-s06.jpg",
+        "home-mobile-s07.jpg",
+        "home-mobile-s08.jpg",
+        "home-mobile-s09.jpg",
+        "home-mobile-s10.jpg",
+        "home-mobile-s11.jpg",
+        "home-mobile-s12.jpg",
+        "home-mobile-s13.jpg",
+        "home-mobile-s14.jpg",
+        "home-mobile-s15.jpg",
+        "home-mobile-s16.jpg",
+        "home-mobile-s17.jpg",
+        "lookbook-desktop-full.jpg",
+        "lookbook-desktop-s01.jpg",
+        "lookbook-desktop-s02.jpg",
+        "lookbook-desktop-s03.jpg",
+        "lookbook-desktop-s04.jpg",
+        "lookbook-desktop-s05.jpg",
+        "lookbook-desktop-s06.jpg",
+        "product-desktop-full.jpg",
+        "product-desktop-s01.jpg",
+        "product-desktop-s02.jpg",
+        "product-desktop-s03.jpg",
+        "product-mobile-full.jpg",
+        "product-mobile-s01.jpg",
+        "product-mobile-s02.jpg",
+        "product-mobile-s03.jpg",
+        "product-mobile-s04.jpg",
+        "product-mobile-s05.jpg",
+        "product-mobile-s06.jpg",
+        "product-mobile-s07.jpg",
+        "shop-desktop-full.jpg",
+        "shop-desktop-s01.jpg",
+        "shop-desktop-s02.jpg",
+        "shop-desktop-s03.jpg",
+        "size-guide-desktop-full.jpg",
+        "size-guide-desktop-s01.jpg",
+        "size-guide-desktop-s02.jpg",
+        "size-guide-desktop-s03.jpg"
+      ]
+    },
+    "brand_guide_sections": [
+      {
+        "name": "Cover and contents",
+        "from": 1,
+        "to": 2
+      },
+      {
+        "name": "Brand: story, purpose, values, positioning, audience, personality",
+        "from": 3,
+        "to": 8
+      },
+      {
+        "name": "Logo: concept, construction, clear space, lockups, colourways, favicon, misuse",
+        "from": 9,
+        "to": 16
+      },
+      {
+        "name": "Colour",
+        "from": 17,
+        "to": 19
+      },
+      {
+        "name": "Typography incl. Arabic and bilingual rules",
+        "from": 20,
+        "to": 23
+      },
+      {
+        "name": "Patterns",
+        "from": 24,
+        "to": 25
+      },
+      {
+        "name": "Iconography",
+        "from": 26,
+        "to": 27
+      },
+      {
+        "name": "Graphic elements",
+        "from": 28,
+        "to": 28
+      },
+      {
+        "name": "Photography",
+        "from": 29,
+        "to": 30
+      },
+      {
+        "name": "Tone of voice",
+        "from": 31,
+        "to": 32
+      },
+      {
+        "name": "Packaging",
+        "from": 33,
+        "to": 34
+      },
+      {
+        "name": "Labels (hang tag, woven, care)",
+        "from": 35,
+        "to": 36
+      },
+      {
+        "name": "Stationery",
+        "from": 37,
+        "to": 37
+      },
+      {
+        "name": "Digital: website, product page, Instagram, email",
+        "from": 38,
+        "to": 41
+      },
+      {
+        "name": "Retail and pop-up",
+        "from": 42,
+        "to": 42
+      },
+      {
+        "name": "Do and don't summary",
+        "from": 43,
+        "to": 44
+      }
+    ]
+  },
+  "antawh": {
+    "project": "antawh",
+    "doc": "antawh/web-brand.md",
+    "files": {
+      "brand-guide": [
+        "p-01.jpg",
+        "p-02.jpg",
+        "p-03.jpg",
+        "p-04.jpg",
+        "p-05.jpg",
+        "p-06.jpg",
+        "p-07.jpg",
+        "p-08.jpg",
+        "p-09.jpg",
+        "p-10.jpg",
+        "p-11.jpg",
+        "p-12.jpg",
+        "p-13.jpg",
+        "p-14.jpg",
+        "p-15.jpg",
+        "p-16.jpg",
+        "p-17.jpg",
+        "p-18.jpg",
+        "p-19.jpg",
+        "p-20.jpg",
+        "p-21.jpg",
+        "p-22.jpg",
+        "p-23.jpg",
+        "p-24.jpg",
+        "p-25.jpg",
+        "p-26.jpg",
+        "p-27.jpg",
+        "p-28.jpg",
+        "p-29.jpg",
+        "p-30.jpg",
+        "p-31.jpg",
+        "p-32.jpg",
+        "p-33.jpg",
+        "p-34.jpg",
+        "p-35.jpg",
+        "p-36.jpg",
+        "p-37.jpg",
+        "p-38.jpg",
+        "p-39.jpg",
+        "p-40.jpg",
+        "p-41.jpg",
+        "p-42.jpg",
+        "p-43.jpg",
+        "p-44.jpg",
+        "p-45.jpg",
+        "p-46.jpg",
+        "p-47.jpg",
+        "p-48.jpg",
+        "p-49.jpg",
+        "p-50.jpg",
+        "p-51.jpg",
+        "p-52.jpg",
+        "p-53.jpg",
+        "p-54.jpg",
+        "p-55.jpg",
+        "p-56.jpg",
+        "p-57.jpg",
+        "p-58.jpg",
+        "p-59.jpg",
+        "p-60.jpg",
+        "p-61.jpg",
+        "p-62.jpg",
+        "p-63.jpg",
+        "p-64.jpg",
+        "p-65.jpg",
+        "p-66.jpg",
+        "p-67.jpg",
+        "p-68.jpg"
+      ],
+      "logos": [
+        "antawh-app-icon-1024.png",
+        "antawh-icon-on-cream.png",
+        "antawh-icon-on-red.png",
+        "antawh-icon-one-colour-red.png",
+        "antawh-icon-sticker.png",
+        "antawh-lockup-horizontal-on-cream.png",
+        "antawh-lockup-horizontal-on-dark.png",
+        "antawh-lockup-horizontal-on-red.png",
+        "antawh-lockup-stacked-on-cream.png",
+        "antawh-lockup-stacked-on-dark.png",
+        "antawh-lockup-stacked-on-red.png",
+        "antawh-wordmark-flat-charcoal.png",
+        "antawh-wordmark-flat-cream.png",
+        "antawh-wordmark-flat-red.png",
+        "antawh-wordmark-one-colour-red.png",
+        "antawh-wordmark-sticker-on-red.png",
+        "antawh-wordmark-sticker.png"
+      ],
+      "logo-evolution": [
+        "antawh-v01-logos.png",
+        "antawh-v04-01-logo-system.png",
+        "antawh-v21-01-v20-v21a-v21b.png",
+        "v22-wm-overview.png"
+      ],
+      "patterns": [],
+      "website": [
+        "about-desktop-full.jpg",
+        "about-desktop-s01.jpg",
+        "about-desktop-s02.jpg",
+        "about-desktop-s03.jpg",
+        "about-mobile-full.jpg",
+        "about-mobile-s01.jpg",
+        "about-mobile-s02.jpg",
+        "about-mobile-s03.jpg",
+        "about-mobile-s04.jpg",
+        "about-mobile-s05.jpg",
+        "about-mobile-s06.jpg",
+        "about-mobile-s07.jpg",
+        "about-mobile-s08.jpg",
+        "contact-desktop-full.jpg",
+        "contact-desktop-s01.jpg",
+        "home-desktop-full.jpg",
+        "home-desktop-s01.jpg",
+        "home-desktop-s02.jpg",
+        "home-desktop-s03.jpg",
+        "home-desktop-s04.jpg",
+        "home-desktop-s05.jpg",
+        "home-desktop-s06.jpg",
+        "home-mobile-full.jpg",
+        "home-mobile-s01.jpg",
+        "home-mobile-s02.jpg",
+        "home-mobile-s03.jpg",
+        "home-mobile-s04.jpg",
+        "home-mobile-s05.jpg",
+        "home-mobile-s06.jpg",
+        "home-mobile-s07.jpg",
+        "home-mobile-s08.jpg",
+        "home-mobile-s09.jpg",
+        "home-mobile-s10.jpg",
+        "home-mobile-s11.jpg",
+        "home-mobile-s12.jpg",
+        "home-mobile-s13.jpg",
+        "product-desktop-full.jpg",
+        "product-desktop-s01.jpg",
+        "product-desktop-s02.jpg",
+        "product-mobile-full.jpg",
+        "product-mobile-s01.jpg",
+        "product-mobile-s02.jpg",
+        "product-mobile-s03.jpg",
+        "product-mobile-s04.jpg",
+        "product-mobile-s05.jpg",
+        "product-mobile-s06.jpg"
+      ]
+    },
+    "brand_guide_sections": [
+      {
+        "name": "Cover and contents",
+        "from": 1,
+        "to": 3
+      },
+      {
+        "name": "Brand: story, roots, promise, personality, voice, taglines",
+        "from": 4,
+        "to": 11
+      },
+      {
+        "name": "Logo: icon, anatomy, construction, wordmark, lockups, clear space, colours, misuse",
+        "from": 12,
+        "to": 24
+      },
+      {
+        "name": "Colour",
+        "from": 25,
+        "to": 30
+      },
+      {
+        "name": "Typography",
+        "from": 31,
+        "to": 35
+      },
+      {
+        "name": "Graphic elements: patterns, brush, badges, icons",
+        "from": 36,
+        "to": 41
+      },
+      {
+        "name": "Photography",
+        "from": 42,
+        "to": 45
+      },
+      {
+        "name": "Packaging",
+        "from": 46,
+        "to": 53
+      },
+      {
+        "name": "Applications: website, Instagram, card, box, tote, menu, WhatsApp",
+        "from": 54,
+        "to": 62
+      },
+      {
+        "name": "Asset index, credits, open decisions",
+        "from": 63,
+        "to": 68
+      }
+    ]
+  },
+  "moocnu": {
+    "project": "moocnu",
+    "doc": "moocnu/web-brand.md",
+    "files": {
+      "brand-guide": [
+        "p-01.jpg",
+        "p-02.jpg",
+        "p-03.jpg",
+        "p-04.jpg",
+        "p-05.jpg",
+        "p-06.jpg",
+        "p-07.jpg",
+        "p-08.jpg",
+        "p-09.jpg",
+        "p-10.jpg",
+        "p-11.jpg",
+        "p-12.jpg",
+        "p-13.jpg",
+        "p-14.jpg",
+        "p-15.jpg",
+        "p-16.jpg",
+        "p-17.jpg",
+        "p-18.jpg",
+        "p-19.jpg",
+        "p-20.jpg",
+        "p-21.jpg",
+        "p-22.jpg",
+        "p-23.jpg",
+        "p-24.jpg",
+        "p-25.jpg",
+        "p-26.jpg",
+        "p-27.jpg",
+        "p-28.jpg",
+        "p-29.jpg",
+        "p-30.jpg",
+        "p-31.jpg",
+        "p-32.jpg",
+        "p-33.jpg",
+        "p-34.jpg",
+        "p-35.jpg",
+        "p-36.jpg",
+        "p-37.jpg",
+        "p-38.jpg",
+        "p-39.jpg"
+      ],
+      "logos": [
+        "moocnu-monogram-M-ivory-on-oxblood-2048.png",
+        "moocnu-seal-deepfig-on-pith-2048.png",
+        "moocnu-seal-ivory-on-oxblood-2048.png",
+        "moocnu-wordmark-ivory-on-oxblood-2048.png",
+        "moocnu-wordmark-oxblood-on-ivory-2048.png",
+        "moocnu-wordmark-pith-on-deepfig-2048.png"
+      ],
+      "logo-evolution": [
+        "ahad-final-J-single-stroke.png",
+        "ahad-logo.png",
+        "approved-option-J-board.png"
+      ],
+      "patterns": [
+        "moocnu-pattern-square-oxblood.png",
+        "moocnu-pattern-square-transparent-pith.png",
+        "moocnu-pattern-tile-oxblood-640.png"
+      ],
+      "website": [
+        "about-desktop-full.jpg",
+        "about-desktop-s01.jpg",
+        "about-desktop-s02.jpg",
+        "about-desktop-s03.jpg",
+        "about-desktop-s04.jpg",
+        "contact-desktop-full.jpg",
+        "contact-desktop-s01.jpg",
+        "contact-desktop-s02.jpg",
+        "home-desktop-full.jpg",
+        "home-desktop-s01.jpg",
+        "home-desktop-s02.jpg",
+        "home-desktop-s03.jpg",
+        "home-desktop-s04.jpg",
+        "home-desktop-s05.jpg",
+        "home-desktop-s06.jpg",
+        "home-mobile-full.jpg",
+        "home-mobile-s01.jpg",
+        "home-mobile-s02.jpg",
+        "home-mobile-s03.jpg",
+        "home-mobile-s04.jpg",
+        "home-mobile-s05.jpg",
+        "home-mobile-s06.jpg",
+        "home-mobile-s07.jpg",
+        "home-mobile-s08.jpg",
+        "home-mobile-s09.jpg",
+        "home-mobile-s10.jpg",
+        "home-mobile-s11.jpg",
+        "product-desktop-full.jpg",
+        "product-desktop-s01.jpg",
+        "product-desktop-s02.jpg",
+        "product-desktop-s03.jpg",
+        "product-mobile-full.jpg",
+        "product-mobile-s01.jpg",
+        "product-mobile-s02.jpg",
+        "product-mobile-s03.jpg",
+        "product-mobile-s04.jpg",
+        "product-mobile-s05.jpg",
+        "shop-desktop-full.jpg",
+        "shop-desktop-s01.jpg",
+        "shop-desktop-s02.jpg",
+        "shop-desktop-s03.jpg",
+        "shop-desktop-s04.jpg"
+      ]
+    },
+    "brand_guide_sections": [
+      {
+        "name": "Cover, intro, contents",
+        "from": 1,
+        "to": 3
+      },
+      {
+        "name": "Brand",
+        "from": 4,
+        "to": 7
+      },
+      {
+        "name": "Logo: wordmark, weight, clear space, colourways, monogram and seal, misuse",
+        "from": 8,
+        "to": 14
+      },
+      {
+        "name": "Colour",
+        "from": 15,
+        "to": 17
+      },
+      {
+        "name": "Typography",
+        "from": 18,
+        "to": 22
+      },
+      {
+        "name": "Pattern and icons",
+        "from": 23,
+        "to": 25
+      },
+      {
+        "name": "Imagery",
+        "from": 26,
+        "to": 27
+      },
+      {
+        "name": "Applications: box, bag, tags, cards, Instagram, website, signage, merch, kit",
+        "from": 28,
+        "to": 38
+      },
+      {
+        "name": "Back cover",
+        "from": 39,
+        "to": 39
+      }
+    ]
+  }
+}

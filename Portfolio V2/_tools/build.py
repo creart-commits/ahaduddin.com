@@ -9,9 +9,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import data  # noqa: E402
+import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '39'
+VER = '40'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -257,7 +258,7 @@ def shell(r, title, desc, nav_key, body):
           <ul>
             <li><a href="{r}work/#tab-01">Amazon &amp; E-Com</a></li>
             <li><a href="{r}work/#tab-02">AI &amp; Automations</a></li>
-            <li><a href="{r}work/#tab-03">Web Design</a></li>
+            <li><a href="{r}work/#tab-03">Branding &amp; Web Design</a></li>
             <li><a href="{r}work/#tab-04">Pre AI</a></li>
           </ul>
         </div>
@@ -417,7 +418,7 @@ def build_work():
         <div class="v2-tabs" role="tablist" aria-label="Portfolio sections">
           <button class="v2-tab-btn" type="button" role="tab" data-tab-btn="tab-01" aria-selected="true">Amazon &amp; E-Com</button>
           <button class="v2-tab-btn" type="button" role="tab" data-tab-btn="tab-02" aria-selected="false">AI &amp; Automations</button>
-          <button class="v2-tab-btn" type="button" role="tab" data-tab-btn="tab-03" aria-selected="false">Web Design</button>
+          <button class="v2-tab-btn" type="button" role="tab" data-tab-btn="tab-03" aria-selected="false">Branding &amp; Web Design</button>
           <button class="v2-tab-btn" type="button" role="tab" data-tab-btn="tab-04" aria-selected="false">Pre AI</button>
         </div>
       </div>
@@ -454,7 +455,7 @@ def build_work():
     </section>
 
     {cta06(r)}'''
-    write_page('work/index.html', shell(r, 'Work · Ahad Uddin · Art Director Portfolio', 'Pattern India (70+ brands), AI & Figma tooling, Web Design, and Pre-AI craft (2018–2024).', 'work', body))
+    write_page('work/index.html', shell(r, 'Work · Ahad Uddin · Art Director Portfolio', 'Pattern India (70+ brands), AI & Figma tooling, Branding & Web Design, and Pre-AI craft (2018–2024).', 'work', body))
 
 
 def build_home():
@@ -666,7 +667,15 @@ def build_home():
 
 def build_cases():
     r = '../../'
+    web_all = [x for x in data.P if x['cat'] == 'web']
     for idx, p in enumerate(data.P):
+        if p['slug'] in web_brand_builder.WB_CONTENT:
+            w_others = [x for x in web_all if x['slug'] != p['slug']][:2]
+            w_other_cards = ''.join(proj_card(o, r) for o in w_others)
+            body = web_brand_builder.build_web_brand_case(r, p, w_other_cards, E, ARROW_SVG)
+            write_page(f'work/{p["slug"]}/index.html', shell(r, f'{p["title"]} · Branding & Web Design · Ahad Uddin', p['tagline'], 'work', body))
+            continue
+
         stats_html = ''
         if p.get('stats'):
             items = ''.join(
@@ -706,15 +715,24 @@ def build_cases():
         others = [data.P[(idx + 1) % len(data.P)], data.P[(idx + 2) % len(data.P)]]
         other_cards = ''.join(proj_card(o, r) for o in others)
         gear = ', '.join(p.get('gear', []))
+        is_web = p['cat'] == 'web'
+        crumb_html = f'<nav class="v2-breadcrumb" aria-label="Breadcrumb"><a href="{r}work/#tab-03">Branding &amp; Web Design</a> <span>/</span> <span>{E(p.get("group", ""))}</span></nav>' if is_web else ''
+        in_prog_chip = '<span class="v2-confirm-tag">case study in progress</span>' if p['slug'] == 'themescart' else ''
+        back_href = f'{r}work/#tab-03' if is_web else f'{r}work/'
+        back_lbl = 'All Branding &amp; Web Design work' if is_web else 'All Projects'
+        page_title = f'{p["title"]} · Branding & Web Design · Ahad Uddin' if is_web else f'{p["title"]} · Ahad Uddin · Portfolio V2'
+        h1_style = ' style="text-transform:none"' if p["slug"] == "themescart" else ''
 
         body = f'''    <section class="v2-phero">
       <div class="wrap">
-        <h1 class="v2-h1" data-load>{E(p["title"])}</h1>
+        {crumb_html}
+        <h1 class="v2-h1" data-load{h1_style}>{E(p["title"])}</h1>
         <p class="v2-sec-s" data-load>{E(p["tagline"])}</p>
         <div class="v2-case-meta" data-load>
           <span class="v2-chip">Role: {E(p["role"])}</span>
           <span class="v2-chip">Status: {E(p.get("status") or p.get("time") or "Shipped")}</span>
           <span class="v2-chip">Stack: {E(gear)}</span>
+          {in_prog_chip}
         </div>
         {stats_html}
       </div>
@@ -734,7 +752,7 @@ def build_cases():
               <div><strong style="color:var(--text)">Role:</strong> {E(p["role"])}</div>
               <div><strong style="color:var(--text)">Tools:</strong> {E(gear)}</div>
             </div>
-            <a class="mod-btn mod-btn--sm" href="{r}work/" style="margin-top:6px;align-self:flex-start">All Projects {ARROW_SVG}</a>
+            <a class="mod-btn mod-btn--sm" href="{back_href}" style="margin-top:6px;align-self:flex-start">{back_lbl} {ARROW_SVG}</a>
           </aside>
           <div class="v2-case-stages">{stages_html}</div>
         </div>
@@ -745,12 +763,12 @@ def build_cases():
     <section class="v2-featured" style="border-top:1px solid var(--border)">
       <div class="wrap">
         <div class="v2-sec-head">
-          <h2 class="v2-sec-t">Other Projects</h2>
+          <h2 class="v2-sec-t">{"More Branding &amp; Web Design" if is_web else "Other Projects"}</h2>
         </div>
         <div class="v2-proj-grid">{other_cards}</div>
       </div>
     </section>'''
-        write_page(f'work/{p["slug"]}/index.html', shell(r, f'{p["title"]} · Ahad Uddin · Portfolio V2', p['tagline'], 'work', body))
+        write_page(f'work/{p["slug"]}/index.html', shell(r, page_title, p['tagline'], 'work', body))
 
     # Structured Amazon & Walmart Case Studies (from PortfolioData)
     full_keywords = ('full page', 'a+ only', 'full section', 'desktop mockup', 'modules overview', 'mobile full', 'overview on white', 'all treatments overview', 'wireframe overview', 'premium a+ full')

@@ -336,6 +336,49 @@ img,svg{display:block;max-width:100%}
 .v2-mod-copy h3{font-size:18px;font-weight:600;letter-spacing:-.02em;color:var(--text)}
 .v2-mod-copy p{font-size:14px;line-height:1.58;color:var(--muted)}
 
+/* ---------- Branding & Web Design Case Studies ---------- */
+.v2-breadcrumb{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);font-family:var(--mono);letter-spacing:.02em;margin-bottom:6px}
+.v2-breadcrumb a{color:var(--brand-accent,var(--accent-text))}
+.v2-confirm-tag{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:100px;border:1px dashed color-mix(in srgb,var(--brand-accent,var(--accent-text)) 55%,var(--border));font-size:11.5px;font-family:var(--mono);color:var(--brand-accent,var(--accent-text));background:color-mix(in srgb,var(--brand-accent,var(--accent-text)) 8%,transparent);vertical-align:middle}
+.v2-case-accent .v2-stage-k{color:var(--brand-accent,var(--primary))}
+.v2-web-hero{max-width:1180px;margin:0 auto clamp(32px,4.5vw,56px);display:grid;grid-template-columns:minmax(0,3.2fr) minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:860px){.v2-web-hero{grid-template-columns:1fr}}
+.v2-browser-frame,.v2-phone-frame{border-radius:16px;overflow:hidden;border:1px solid var(--border);background:var(--bg-2)}
+.v2-frame-bar{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--border);font-size:12px;color:var(--muted);font-family:var(--mono)}
+.v2-frame-dots{display:inline-flex;gap:6px}
+.v2-frame-dots i{width:8px;height:8px;border-radius:50%;background:var(--border-2);display:block}
+.v2-frame-scroll{max-height:540px;overflow-y:auto;background:#ffffff}
+.v2-frame-scroll img{width:100%;height:auto;display:block;cursor:zoom-in}
+.v2-slice-wrap{max-width:1180px;margin:0 auto clamp(40px,5.5vw,68px)}
+.v2-slice-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px}
+.v2-slice-head span{font-size:12.5px;color:var(--muted);font-family:var(--mono)}
+.v2-slice-strip{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x proximity}
+.v2-slice-item{flex:0 0 280px;border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--bg-2);scroll-snap-align:start}
+.v2-slice-item img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;display:block;cursor:zoom-in}
+.v2-slice-item figcaption{padding:8px 10px;font-size:11.5px;color:var(--muted);font-family:var(--mono);border-top:1px solid var(--border)}
+.v2-stage-snaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}
+.v2-stage-snap{border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--bg-3);margin:0}
+.v2-stage-snap img{width:100%;height:auto;display:block;cursor:zoom-in}
+.v2-stage-snap figcaption{padding:8px 12px;font-size:12px;color:var(--muted);border-top:1px solid var(--border)}
+.v2-logo-block,.v2-brandbook{max-width:1040px;margin:clamp(40px,5.5vw,64px) auto 0;padding:clamp(22px,3vw,34px);border-radius:18px;background:var(--bg-2);border:1px solid var(--border)}
+.v2-logo-stage{margin:18px 0;padding:clamp(28px,4vw,48px);border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:28px;border:1px solid var(--border)}
+.v2-logo-stage img{max-height:110px;width:auto;max-width:100%;object-fit:contain;display:block}
+.v2-evo-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:20px}
+.v2-evo-card{border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--bg-3);margin:0}
+.v2-evo-card img{width:100%;aspect-ratio:16/10;object-fit:contain;background:var(--bg-3);padding:8px;display:block;cursor:zoom-in}
+.v2-evo-card figcaption{padding:10px 12px;font-size:12.5px;line-height:1.45;color:var(--muted);border-top:1px solid var(--border)}
+.v2-bb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
+.v2-bb-tab{padding:7px 14px;border-radius:100px;border:1px solid var(--border);font-size:12.5px;color:var(--muted);transition:all .2s var(--ease)}
+.v2-bb-tab:hover{color:var(--text);border-color:var(--border-2)}
+.v2-bb-tab[aria-pressed="true"]{background:var(--brand-accent,var(--primary));color:#0f0f0f;border-color:transparent;font-weight:600}
+.v2-bb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.v2-bb-page{border-radius:10px;overflow:hidden;border:1px solid var(--border);background:var(--bg-3);margin:0;display:flex;flex-direction:column}
+.v2-bb-page[hidden]{display:none}
+.v2-bb-page img{width:100%;height:auto;display:block;cursor:zoom-in}
+.v2-bb-page figcaption{padding:6px 10px;font-size:11.5px;color:var(--muted);font-family:var(--mono);border-top:1px solid var(--border)}
+.v2-protected-snap{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.v2-snap-note{font-size:12.5px;color:var(--muted);margin-top:8px;font-style:italic}
+
 /* ---------- Contact Page (Modular Contact 01) ---------- */
 .v2-contact-sec{padding:clamp(124px,14vw,172px) 0 clamp(64px,8vw,108px)}
 .v2-contact-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);align-items:start}
