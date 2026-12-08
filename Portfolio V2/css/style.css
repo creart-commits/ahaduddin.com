@@ -4,6 +4,7 @@
 @font-face{font-family:'Geist Mono';src:url('../assets/fonts/GeistMono-var-latin.woff2') format('woff2');font-weight:400 600;font-style:normal;font-display:swap}
 
 :root{
+  --display:'Big Shoulders Display',sans-serif;
   --body:'Inter',system-ui,-apple-system,sans-serif;
   --mono:'Inter',system-ui,-apple-system,sans-serif;
   --ease:cubic-bezier(.22,1,.36,1);
@@ -69,7 +70,7 @@ img,svg{display:block;max-width:100%}
 .v2-pill-group{display:inline-flex;align-items:center;gap:6px;padding:4px;border-radius:100px;background:#1d1d1d}
 .v2-pill-left{justify-self:start;padding-left:6px;padding-right:6px}
 .v2-pill-right{justify-self:end;padding-left:6px;padding-right:6px}
-.v2-pill-name{justify-self:center;font-family:var(--body);font-size:16px;font-weight:700;line-height:1;letter-spacing:-.02em;color:#ffffff;white-space:nowrap;padding:0 10px;transition:opacity .2s}
+.v2-pill-name{justify-self:center;font-family:var(--display);font-size:24px;font-weight:800;line-height:1;letter-spacing:.01em;text-transform:lowercase;color:#ffffff;white-space:nowrap;padding:0 10px;transition:opacity .2s}
 .v2-pill-name:hover{opacity:.8}
 .v2-pill-logo{width:38px;height:38px;border-radius:50%;background:#ffffff;color:#0f0f0f;display:grid;place-items:center;flex-shrink:0;transition:transform .25s var(--ease)}
 .v2-pill-logo:hover{transform:scale(1.06)}
@@ -172,7 +173,7 @@ img,svg{display:block;max-width:100%}
 .v2-echo-out._3{z-index:-3;transform:translate3d(0,30px,0) scale(.88);opacity:.65;-webkit-text-stroke-color:color-mix(in srgb,var(--text) 20%,transparent)}
 .v2-echo-out._4{z-index:-4;transform:translate3d(0,40px,0) scale(.84);opacity:.48;-webkit-text-stroke-color:color-mix(in srgb,var(--text) 14%,transparent)}
 /* Creart Studio–style Variable Weight Kinetic Hero */
-.v2-vw-title{font-family:var(--body);font-weight:900;font-size:clamp(2.2rem,5.2vw,4.8rem);line-height:.96;letter-spacing:-.04em;text-transform:uppercase;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:4px;cursor:default;padding:10px 16px;user-select:none;width:100%;max-width:980px}
+.v2-vw-title{font-family:var(--display);font-weight:900;font-variation-settings:"wght" 900;font-size:clamp(2.5rem,6.2vw,6rem);line-height:.92;letter-spacing:-.01em;text-transform:uppercase;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:4px;cursor:default;padding:10px 16px;user-select:none;width:100%;max-width:980px}
 .v2-vw-title.measuring .v2-vw-line{white-space:nowrap}
 .v2-vw-line{display:inline-flex;align-items:baseline;justify-content:center;white-space:nowrap}
 .v2-vw-ch{display:inline-block;will-change:font-variation-settings}
@@ -194,7 +195,7 @@ img,svg{display:block;max-width:100%}
 /* ---------- Section Heads ---------- */
 .v2-sec-head{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:clamp(40px,5vw,60px)}
 .v2-eyebrow{font-size:12.5px;font-weight:600;color:var(--accent-text);letter-spacing:.03em;margin-bottom:10px}
-.v2-sec-t{font-size:clamp(2rem,4vw,3.2rem);font-weight:500;line-height:1.1;letter-spacing:-.03em;color:var(--text)}
+.v2-sec-t{font-family:var(--display);font-size:clamp(2.3rem,4.6vw,3.8rem);font-weight:800;line-height:.98;letter-spacing:-.01em;color:var(--text)}
 .v2-sec-s{margin-top:12px;font-size:14.5px;line-height:1.55;color:var(--muted);max-width:48ch}
 .v2-center-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:clamp(28px,4vw,44px)}
 
@@ -260,7 +261,7 @@ img,svg{display:block;max-width:100%}
 /* ---------- Inner Page Heroes & Filters ---------- */
 .v2-phero{padding:clamp(132px,14vw,180px) 0 clamp(28px,3.5vw,44px);text-align:center}
 .v2-phero .wrap{display:flex;flex-direction:column;align-items:center;gap:16px}
-.v2-h1{font-size:clamp(2.4rem,5.4vw,4.7rem);font-weight:700;line-height:1.06;letter-spacing:-.035em;color:var(--text)}
+.v2-h1{font-family:var(--display);font-size:clamp(2.8rem,6.2vw,5.4rem);font-weight:800;line-height:.96;letter-spacing:-.01em;color:var(--text)}
 .v2-filters{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:clamp(28px,4vw,44px)}
 .v2-filter-btn{padding:8px 16px;border-radius:100px;border:1px solid var(--border);font-size:13px;font-weight:500;color:var(--muted);transition:all .22s var(--ease)}
 .v2-filter-btn:hover{color:var(--text);border-color:var(--border-2)}
@@ -328,7 +329,7 @@ img,svg{display:block;max-width:100%}
 .v2-who-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:520px}
 .v2-who-cols h4{font-size:13px;font-weight:600;color:var(--text);margin-bottom:4px}
 .v2-who-cols p{font-size:13px;line-height:1.5;color:var(--muted)}
-.v2-who-h1{font-size:clamp(3rem,6.8vw,5.6rem);font-weight:800;line-height:.94;letter-spacing:-.04em;text-transform:uppercase;color:var(--text)}
+.v2-who-h1{font-family:var(--display);font-size:clamp(3.2rem,7vw,6rem);font-weight:800;line-height:.94;letter-spacing:-.01em;text-transform:uppercase;color:var(--text)}
 .v2-who-photo-box{display:flex;flex-direction:column;gap:10px}
 .v2-who-photo{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--border);aspect-ratio:4/3;background:var(--bg-2)}
 .v2-who-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
