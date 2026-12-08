@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '38'
+VER = '39'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -334,10 +334,12 @@ def build_work():
     tab01_items = [
         ('NAK Hair', 'Premium A+', 'Concept to delivery beauty benchmark.', 'nak-hair'),
         ('ROH by NAK Hair', 'Sub-Brand Premium A+', 'Distinct sub-brand A+ inside the parent system.', 'roh-nak-hair'),
-        ('Superfeet', 'Storefront Rebrand', 'Homepage art direction and visual options.', 'superfeet'),
+        ('Superfeet', 'Storefront Rebrand', 'Run Pacer Elite V2 storefront.', 'superfeet'),
         ('Fill-Rite', 'Amazon Storefront', 'First India-led Storefront blueprint.', 'fill-rite'),
         ('MegaFood', 'Brand Story (Concept B)', 'First India-led Brand Story.', 'megafood'),
-        ('EltaMD', 'Walmart A+ & Static Ads', 'First India-led Walmart A+.', 'eltamd'),
+        ('EltaMD', 'Walmart A+', 'First India-led Walmart A+.', 'eltamd'),
+        ('FINIS', 'Image Stacks', 'Coming soon.', ''),
+        ('PetSafe', 'Image Stacks & Wireframes', 'Coming soon.', ''),
         ('GAT Sport', 'Amazon Image Stack', 'Nine-panel conversion-driven pre-workout stack.', 'gat-sport'),
         ('Keeps', 'Premium A+', 'Physician-backed hair regrowth A+ system.', 'keeps'),
         ('Goodyear', 'Premium A+', 'Five-module automotive Premium A+ build.', 'goodyear'),
@@ -346,8 +348,11 @@ def build_work():
     ]
     tab01_cards_list = []
     for t, tag, d, slug in tab01_items:
-        thumb, crop_top = AMAZON_CARD_THUMBS[slug]
-        tab01_cards_list.append(uniform_card(r, t, tag, d, img_src=f'assets/{thumb}', href=f'{r}work/{slug}/', crop_top=crop_top))
+        if slug and slug in AMAZON_CARD_THUMBS:
+            thumb, crop_top = AMAZON_CARD_THUMBS[slug]
+            tab01_cards_list.append(uniform_card(r, t, tag, d, img_src=f'assets/{thumb}', href=f'{r}work/{slug}/', crop_top=crop_top))
+        else:
+            tab01_cards_list.append(uniform_card(r, t, tag, d, slot_id='Coming Soon'))
     tab01_cards = ''.join(tab01_cards_list)
     ecom_existing = ''.join(proj_card(p, r) for p in data.P if p['cat'] == 'ecom' and p['slug'] not in AMAZON_BY_SLUG)
     tab01_all_cards = tab01_cards + ecom_existing
@@ -777,12 +782,13 @@ def build_cases():
                 f'</article>'
                 for i, m in enumerate(module_views)
             )
+            mod_grid_cls = 'v2-mod-grid v2-mod-grid--flush' if slug == 'alpino' else 'v2-mod-grid'
             mod_html = (
                 f'<div class="v2-case-sec-head">'
                 f'<h2>Modules</h2>'
                 f'<span>{len(module_views)} modules &middot; Click any visual to expand</span>'
                 f'</div>'
-                f'<div class="v2-mod-grid">{mcards}</div>'
+                f'<div class="{mod_grid_cls}">{mcards}</div>'
             )
 
         o1 = AMAZON_CASES[(idx + 1) % len(AMAZON_CASES)]
