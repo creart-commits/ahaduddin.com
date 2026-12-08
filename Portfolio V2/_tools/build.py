@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '41'
+VER = '42'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -198,22 +198,24 @@ def shell(r, title, desc, nav_key, body):
 <body>
   <div class="v2-grain" aria-hidden="true"></div>
   <header class="v2-head" data-head>
-    <div class="wrap v2-head-in">
-      <div class="v2-head-left">
-        {nav_link('contact/', 'Contact', 'contact')}
-      </div>
-      <a class="v2-brand" href="{r}">{BRAND_SVG}Ahad Uddin</a>
-      <div class="v2-head-actions">
+    <div class="v2-pill-nav">
+      <a class="v2-pill-logo" href="{r}" aria-label="Ahad Uddin Home">
+        <span class="v2-hand-a" aria-hidden="true">a</span>
+      </a>
+      <nav class="v2-pill-links" aria-label="Primary">
         {nav_link('work/', 'Work', 'work')}
-        <button class="v2-theme-btn" type="button" data-theme-toggle aria-pressed="false"><span data-theme-label>Dark</span></button>
-        <button class="v2-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
-          <span class="v2-burger-box" aria-hidden="true">
-            <span class="v2-mline _t"></span>
-            <span class="v2-mline _m"></span>
-            <span class="v2-mline _b"></span>
-          </span>
-        </button>
-      </div>
+        {nav_link('about/', 'About', 'about')}
+        {nav_link('contact/', 'Contact', 'contact')}
+        <button class="v2-pill-theme" type="button" data-theme-toggle aria-pressed="false"><span data-theme-label>Dark</span></button>
+      </nav>
+      <a class="v2-pill-email" href="mailto:ahaduddin2015@gmail.com">ahaduddin2015@gmail.com</a>
+      <button class="v2-burger v2-pill-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
+        <span class="v2-burger-box" aria-hidden="true">
+          <span class="v2-mline _t"></span>
+          <span class="v2-mline _m"></span>
+          <span class="v2-mline _b"></span>
+        </span>
+      </button>
     </div>
   </header>
 
