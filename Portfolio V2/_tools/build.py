@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '44'
+VER = '45'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -188,7 +188,7 @@ def shell(r, title, desc, nav_key, body):
   <title>{E(title)}</title>
   <meta name="description" content="{E(desc)}">
   <meta name="color-scheme" content="dark light">
-  <script>(function(){{try{{var t=localStorage.getItem('v2-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}}catch(e){{}}}})();</script>
+  <script>(function(){{try{{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:localStorage.getItem('v2-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}}catch(e){{}}}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&display=swap">
@@ -211,7 +211,10 @@ def shell(r, title, desc, nav_key, body):
         {nav_link('work/', 'Work', 'work')}
         {nav_link('about/', 'About', 'about')}
         {nav_link('contact/', 'Contact', 'contact')}
-        <button class="v2-pill-theme" type="button" data-theme-toggle aria-pressed="false"><span data-theme-label>Dark</span></button>
+        <button class="v2-pill-theme" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
+          <svg data-theme-sun viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg data-theme-moon viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
       </nav>
       <button class="v2-burger v2-pill-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
         <span class="v2-burger-box" aria-hidden="true">

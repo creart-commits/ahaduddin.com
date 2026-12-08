@@ -6,12 +6,12 @@
   <title>Goodyear · Ahad Uddin · Portfolio V2</title>
   <meta name="description" content="Premium A+ for Goodyear built from full-image premium modules.">
   <meta name="color-scheme" content="dark light">
-  <script>(function(){try{var t=localStorage.getItem('v2-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+  <script>(function(){try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:localStorage.getItem('v2-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&display=swap">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../css/style.css?v=44">
+  <link rel="stylesheet" href="../../css/style.css?v=45">
 </head>
 <body>
   <div class="v2-grain" aria-hidden="true"></div>
@@ -29,7 +29,10 @@
         <a href="../../work/" aria-current="page">Work</a>
         <a href="../../about/">About</a>
         <a href="../../contact/">Contact</a>
-        <button class="v2-pill-theme" type="button" data-theme-toggle aria-pressed="false"><span data-theme-label>Dark</span></button>
+        <button class="v2-pill-theme" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
+          <svg data-theme-sun viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg data-theme-moon viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
       </nav>
       <button class="v2-burger v2-pill-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
         <span class="v2-burger-box" aria-hidden="true">
@@ -146,6 +149,6 @@
   <script src="../../js/vendor/gsap.min.js"></script>
   <script src="../../js/vendor/ScrollTrigger.min.js"></script>
   <script src="../../js/vendor/lenis.min.js"></script>
-  <script src="../../js/main.js?v=44"></script>
+  <script src="../../js/main.js?v=45"></script>
 </body>
 </html>

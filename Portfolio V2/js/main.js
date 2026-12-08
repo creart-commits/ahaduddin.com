@@ -8,12 +8,14 @@
 
   /* ---------- Theme Toggle (Dark / Light) ---------- */
   var themeBtn = $('[data-theme-toggle]');
-  var themeLabel = $('[data-theme-label]');
+  var themeSun = $('[data-theme-sun]');
+  var themeMoon = $('[data-theme-moon]');
   function syncTheme() {
     var light = doc.dataset.theme === 'light';
     if (themeBtn) {
       themeBtn.setAttribute('aria-pressed', light ? 'true' : 'false');
-      (themeLabel || themeBtn).textContent = light ? 'Light' : 'Dark';
+      if (themeSun) themeSun.hidden = light;
+      if (themeMoon) themeMoon.hidden = !light;
     }
   }
   syncTheme();
