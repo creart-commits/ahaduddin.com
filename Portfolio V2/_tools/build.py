@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 import data  # noqa: E402
 
 E = html.escape
-VER = '31'
+VER = '32'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -186,7 +186,7 @@ def shell(r, title, desc, nav_key, body):
   <script>(function(){{try{{var t=localStorage.getItem('v2-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}}catch(e){{}}}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@200..900&family=Caveat:wght@500;600&family=Host+Grotesk:wght@300..800&display=swap">
   <link rel="icon" href="{r}assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="{r}css/style.css?v={VER}">
 </head>
@@ -452,9 +452,10 @@ def build_home():
     cards = ''.join(proj_card(p, r) for p in featured)
     if HERO_MODE == 'creart':
         hero_h1 = (
-            f'<h1 class="v2-vw-title" data-vw-hero aria-label="Concept to scale">'
-            f'{vw_line("CONCEPT")}'
-            f'{vw_line("TO SCALE")}'
+            f'<h1 class="v2-vw-title" data-vw-hero aria-label="Setting creative standards once, scaling across brands.">'
+            f'{vw_line("SETTING CREATIVE")}'
+            f'{vw_line("STANDARDS ONCE,")}'
+            f'{vw_line("SCALING ACROSS BRANDS.")}'
             f'</h1>'
         )
     else:

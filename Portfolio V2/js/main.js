@@ -284,7 +284,7 @@
 
     if (vwHero) {
       var vwChars = $$('.v2-vw-ch', vwHero);
-      var vwState = vwChars.map(function (el) { return { el: el, w: 340, s: 1, y: 0 }; });
+      var vwState = vwChars.map(function (el) { return { el: el, w: 260, s: 1, y: 0 }; });
       var mx = -9999, my = -9999, active = false;
       hero.addEventListener('pointermove', function (e) {
         mx = e.clientX;
@@ -294,10 +294,11 @@
       hero.addEventListener('pointerleave', function () { active = false; });
       var t0 = performance.now();
       (function tickVw(now) {
-        var elapsed = (now - t0) * 0.0022;
+        var elapsed = (now - t0) * 0.0018;
         for (var i = 0; i < vwState.length; i++) {
           var item = vwState[i];
-          var targetW = 340 + 230 * (0.5 + 0.5 * Math.sin(elapsed - i * 0.42));
+          var wave = Math.pow(0.5 + 0.5 * Math.sin(elapsed - i * 0.22), 1.6);
+          var targetW = 240 + wave * 640;
           var targetS = 1;
           var targetY = 0;
           if (active && fine) {
@@ -305,15 +306,15 @@
             var cx = rect.left + rect.width * 0.5;
             var cy = rect.top + rect.height * 0.5;
             var dist = Math.hypot(mx - cx, my - cy);
-            var influence = Math.max(0, 1 - dist / 240);
+            var influence = Math.max(0, 1 - dist / 320);
             var easeInf = influence * influence * (3 - 2 * influence);
-            targetW = 300 + easeInf * 500;
-            targetS = 1 + easeInf * 0.06;
-            targetY = -easeInf * 4;
+            targetW = 220 + easeInf * 680;
+            targetS = 1 + easeInf * 0.04;
+            targetY = -easeInf * 3;
           }
-          item.w += (targetW - item.w) * 0.16;
-          item.s += (targetS - item.s) * 0.16;
-          item.y += (targetY - item.y) * 0.16;
+          item.w += (targetW - item.w) * 0.14;
+          item.s += (targetS - item.s) * 0.14;
+          item.y += (targetY - item.y) * 0.14;
           var wRound = Math.round(item.w);
           item.el.style.fontVariationSettings = '"wght" ' + wRound;
           item.el.style.fontWeight = wRound;
