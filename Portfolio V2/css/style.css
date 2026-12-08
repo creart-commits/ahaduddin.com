@@ -115,7 +115,7 @@ img,svg{display:block;max-width:100%}
 .v2-echo-out._3{z-index:-3;transform:translate3d(0,30px,0) scale(.88);opacity:.65;-webkit-text-stroke-color:color-mix(in srgb,var(--text) 20%,transparent)}
 .v2-echo-out._4{z-index:-4;transform:translate3d(0,40px,0) scale(.84);opacity:.48;-webkit-text-stroke-color:color-mix(in srgb,var(--text) 14%,transparent)}
 /* Creart Studio–style Variable Weight Kinetic Hero */
-.v2-vw-title{font-family:'Big Shoulders Display',var(--sans);font-weight:300;font-variation-settings:"wght" 260;font-size:clamp(3.2rem,7.8vw,7.4rem);line-height:.9;letter-spacing:.01em;text-transform:uppercase;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:4px;cursor:default;padding:10px 16px;user-select:none;max-width:100%}
+.v2-vw-title{font-family:'Big Shoulders Display',var(--body);font-weight:300;font-variation-settings:"wght" 260;font-size:clamp(2.5rem,6.2vw,6rem);line-height:.92;letter-spacing:-.02em;text-transform:uppercase;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:4px;cursor:default;padding:10px 16px;user-select:none;max-width:100%}
 .v2-vw-line{display:inline-flex;align-items:baseline;justify-content:center}
 .v2-vw-ch{display:inline-block;will-change:font-variation-settings,transform;font-variation-settings:"wght" 260;transform-origin:center bottom}
 .v2-vw-space{display:inline-block;width:.22em}
