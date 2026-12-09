@@ -2,7 +2,7 @@
 if(typeof PW_DATA==='undefined')return;
 var ov=document.querySelector('[data-ov]');
 if(!ov)return;
-var pn=ov.querySelector('[data-ov-panel]'),info=ov.querySelector('[data-ov-info]'),st=ov.querySelector('[data-ov-stack]'),num=ov.querySelector('[data-ov-n]'),ORDER=Object.keys(PW_DATA),curS=null,busy=false,lastOrigin={x:'50%',y:'50%'};
+var pn=ov.querySelector('[data-ov-panel]'),bodyEl=ov.querySelector('.pw-ov__body'),info=ov.querySelector('[data-ov-info]'),st=ov.querySelector('[data-ov-stack]'),num=ov.querySelector('[data-ov-n]'),ORDER=Object.keys(PW_DATA),curS=null,busy=false,lastOrigin={x:'50%',y:'50%'};
 
 // Circular click-origin preloader with exact multi-pass ink-stroke SVG animation
 var pre=document.createElement('div');
@@ -72,6 +72,7 @@ function fill(s){
   num.textContent=String(ORDER.indexOf(s)+1).padStart(2,'0')+' / '+String(ORDER.length).padStart(2,'0');
   st.scrollTop=0;
   info.scrollTop=0;
+  if(bodyEl)bodyEl.scrollTop=0;
 }
 
 function open(s,origin){
@@ -138,10 +139,13 @@ function go(dir){
 }
 
 var prog=ov.querySelector('[data-prog]');
-st.addEventListener('scroll',function(){
-  var m=st.scrollHeight-st.clientHeight;
-  if(prog)prog.style.width=(m>0?st.scrollTop/m*100:0)+'%';
-},{passive:true});
+function syncProg(el){
+  if(!prog||!el)return;
+  var m=el.scrollHeight-el.clientHeight;
+  prog.style.width=(m>0?el.scrollTop/m*100:0)+'%';
+}
+st.addEventListener('scroll',function(){syncProg(st);},{passive:true});
+if(bodyEl)bodyEl.addEventListener('scroll',function(){syncProg(bodyEl);},{passive:true});
 
 document.addEventListener('click',function(e){
   var a=e.target.closest('a.v2-proj[href*="../work/"]');
