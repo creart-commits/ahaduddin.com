@@ -12,7 +12,7 @@ import data  # noqa: E402
 import web_brand_builder  # noqa: E402
 
 E = html.escape
-VER = '58'
+VER = '59'
 HERO_MODE = 'creart'  # Set to 'echo' to recall the dormant 4-layer echo hero
 
 with open(os.path.join(HERE, 'amazon_cases.json'), 'r', encoding='utf-8') as _f:
@@ -251,24 +251,26 @@ def shell(r, title, desc, nav_key, body):
           <svg data-theme-moon viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
       </nav>
-      <button class="v2-burger v2-pill-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
-        <span class="v2-burger-box" aria-hidden="true">
-          <span class="v2-mline _t"></span>
-          <span class="v2-mline _m"></span>
-          <span class="v2-mline _b"></span>
-        </span>
-      </button>
+      <div class="v2-pill-mob">
+        <button class="v2-pill-theme" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
+          <svg data-theme-sun viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg data-theme-moon viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="v2-burger v2-pill-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
+          <span class="v2-burger-box" aria-hidden="true">
+            <span class="v2-mline _t"></span>
+            <span class="v2-mline _m"></span>
+            <span class="v2-mline _b"></span>
+          </span>
+        </button>
+      </div>
     </div>
   </header>
 
   <div class="v2-drawer" data-drawer hidden>
-    <a href="{r}about/">Me</a>
     <a href="{r}work/">Work</a>
+    <a href="{r}about/">About</a>
     <a href="{r}contact/">Contact</a>
-    <button class="v2-drawer-game" type="button" data-game-soon>
-      <span>Play a game</span>
-      <span class="v2-game-badge" data-game-msg hidden>Coming soon</span>
-    </button>
   </div>
 
   <main>

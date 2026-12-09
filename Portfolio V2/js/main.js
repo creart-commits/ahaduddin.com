@@ -56,26 +56,24 @@
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
   /* ---------- Theme Toggle (Dark / Light) ---------- */
-  var themeBtn = $('[data-theme-toggle]');
-  var themeSun = $('[data-theme-sun]');
-  var themeMoon = $('[data-theme-moon]');
+  var themeBtns = $$('[data-theme-toggle]');
+  var themeSuns = $$('[data-theme-sun]');
+  var themeMoons = $$('[data-theme-moon]');
   function syncTheme() {
     var light = doc.dataset.theme === 'light';
-    if (themeBtn) {
-      themeBtn.setAttribute('aria-pressed', light ? 'true' : 'false');
-      if (themeSun) themeSun.hidden = light;
-      if (themeMoon) themeMoon.hidden = !light;
-    }
+    themeBtns.forEach(function (b) { b.setAttribute('aria-pressed', light ? 'true' : 'false'); });
+    themeSuns.forEach(function (s) { s.hidden = light; });
+    themeMoons.forEach(function (m) { m.hidden = !light; });
   }
   syncTheme();
-  if (themeBtn) {
-    themeBtn.addEventListener('click', function () {
+  themeBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
       var next = doc.dataset.theme === 'light' ? 'dark' : 'light';
       doc.dataset.theme = next;
       try { localStorage.setItem('v2-theme', next); } catch (e) {}
       syncTheme();
     });
-  }
+  });
 
   /* ---------- Lenis + ScrollTrigger ---------- */
   var lenis = null;
