@@ -1,0 +1,1840 @@
+var PW_DATA = {
+  "goodyear": {
+    "title": "Goodyear",
+    "tags": "Case Study",
+    "line": "Position Goodyear Belts as the engineered OEM-grade choice in a crowded aftermarket. Each module pairs high-contrast tec...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 6,
+      "about": "Position Goodyear Belts as the engineered OEM-grade choice in a crowded aftermarket. Each module pairs high-contrast technical callouts with fitment clarity so mechanics and DIY buyers can verify compatibility in seconds."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/goodyear/Goodyear_Module_M1_2x.jpg",
+        "n": "M1",
+        "p": "Premium full-image module 1."
+      },
+      {
+        "f": "assets/amazon/goodyear/Goodyear_Module_M2_2x.jpg",
+        "n": "M2",
+        "p": "Premium full-image module 2."
+      },
+      {
+        "f": "assets/amazon/goodyear/Goodyear_Module_M3_2x.jpg",
+        "n": "M3",
+        "p": "Premium full-image module 3."
+      },
+      {
+        "f": "assets/amazon/goodyear/Goodyear_Module_M4_2x.jpg",
+        "n": "M4",
+        "p": "Premium full-image module 4."
+      },
+      {
+        "f": "assets/amazon/goodyear/Goodyear_Module_M5_2x.jpg",
+        "n": "M5",
+        "p": "Premium full-image module 5."
+      }
+    ]
+  },
+  "eltamd": {
+    "title": "EltaMD",
+    "tags": "Case Study",
+    "line": "Translate EltaMD\u2019s dermatologist-recommended clinical authority into a scannable Walmart A+ system\u2014leading with trust, b...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 7,
+      "about": "Translate EltaMD\u2019s dermatologist-recommended clinical authority into a scannable Walmart A+ system\u2014leading with trust, breaking down active ingredients clearly, and closing with 12-week clinical proof."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/eltamd/EltaMD_Module_M1-Brand-Messaging_2x.jpg",
+        "n": "M1 Brand messaging",
+        "p": "Opens with the dermatologist in clinic and the #1 Dermatologist Recommended claim."
+      },
+      {
+        "f": "assets/amazon/eltamd/EltaMD_Module_M2-Key-Ingredients_2x.jpg",
+        "n": "M2 Key ingredients",
+        "p": "Four key ingredients (Zinc Oxide and Octinoxate, Vitamin E, 5% Niacinamide, Iron Oxide) and."
+      },
+      {
+        "f": "assets/amazon/eltamd/EltaMD_Module_M3-How-to-Use_2x.jpg",
+        "n": "M3 How to use",
+        "p": "Two-step application: pump into hand, apply to face and neck 15 minutes before sun."
+      },
+      {
+        "f": "assets/amazon/eltamd/EltaMD_Module_M4-Product-Specs_2x.jpg",
+        "n": "M4 Product specs",
+        "p": "Four trust icons: fragrance-free, paraben-free, noncomedogenic, dermatologically tested."
+      },
+      {
+        "f": "assets/amazon/eltamd/EltaMD_Module_M5-Product-Benefits_2x.jpg",
+        "n": "M5 Product benefits",
+        "p": "Suited for sensitive and acne-prone skin; lightweight, invisible on skin."
+      },
+      {
+        "f": "assets/amazon/eltamd/EltaMD_Module_M6-Proven-Results_2x.jpg",
+        "n": "M6 Proven results",
+        "p": "Clinical proof point: +40% skin texture improvement in a 12-week study."
+      }
+    ]
+  },
+  "roh-nak-hair": {
+    "title": "ROH by NAK Hair",
+    "tags": "Case Study",
+    "line": "Carve out a distinct, editorial sub-brand identity for ROH inside the parent NAK Hair ecosystem\u2014using calm botanical pac...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 8,
+      "about": "Carve out a distinct, editorial sub-brand identity for ROH inside the parent NAK Hair ecosystem\u2014using calm botanical pacing and ingredient transparency to convert conscious haircare shoppers."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/roh-nak-hair/ROH_Desktop_Module-01_2x.jpg",
+        "n": "Module 1",
+        "p": "Brand intro."
+      },
+      {
+        "f": "assets/amazon/roh-nak-hair/ROH_Desktop_Module-02_2x.jpg",
+        "n": "Module 2",
+        "p": "Science / Elixir positioning."
+      },
+      {
+        "f": "assets/amazon/roh-nak-hair/ROH_Desktop_Module-03_2x.jpg",
+        "n": "Module 3",
+        "p": "Ingredient integrity and benefits, using icons to carry detail."
+      },
+      {
+        "f": "assets/amazon/roh-nak-hair/ROH_Desktop_Module-04_2x.jpg",
+        "n": "Module 4",
+        "p": "Benefits / approach education."
+      },
+      {
+        "f": "assets/amazon/roh-nak-hair/ROH_Desktop_Module-05_2x.jpg",
+        "n": "Module 5",
+        "p": "Brand values (uncomplicated expertise, inclusive science, efficacy obsessed, attainable luxury)."
+      },
+      {
+        "f": "assets/amazon/roh-nak-hair/ROH_Desktop_Carousel_2x.jpg",
+        "n": "Image carousel",
+        "p": "Range navigation by product, supports discovery."
+      },
+      {
+        "f": "assets/amazon/roh-nak-hair/ROH_Desktop_Comparison-Table_2x.jpg",
+        "n": "Comparison table",
+        "p": "Range comparison to help shoppers pick."
+      }
+    ]
+  },
+  "superfeet": {
+    "title": "Superfeet",
+    "tags": "Case Study",
+    "line": "Simplify complex biomechanics into an intuitive visual story. Side-by-side arch-support diagrams and activity-led module...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 12,
+      "about": "Simplify complex biomechanics into an intuitive visual story. Side-by-side arch-support diagrams and activity-led modules help shoppers pick the right insole without guesswork."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Full_2x.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-01-Hero_2x.jpg",
+        "n": "Hero",
+        "p": "Opening hero banner with the Superfeet wordmark over running imagery."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-02-Navigation_2x.jpg",
+        "n": "Navigation",
+        "p": "Store nav bar: Follow, Home/Run/Hike/Work tabs, search."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-03-Banner_2x.jpg",
+        "n": "Run Pacer Elite banner",
+        "p": "Lime brand bar naming the product page: Run Pacer Elite."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-04-Intro_2x.jpg",
+        "n": "Product and headline",
+        "p": "Product tile beside a headline tile: go farther, faster and feel better."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-05-Energy-Carbitex_2x.jpg",
+        "n": "Energy on Demand and Carbitex plate",
+        "p": "Two feature tiles: energy return and the carbon fiber plate."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-06-Foam-Lift-Landing_2x.jpg",
+        "n": "SuperRev foam, lift, landing, propulsion",
+        "p": "Mosaic of foam, stronger lift, softer landing and explosive propulsion tiles."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-07-Learn-More_2x.jpg",
+        "n": "Learn more carousel",
+        "p": "Carousel: not your average insole, with supporting feature tiles."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-08-Product-Highlight_2x.jpg",
+        "n": "Single product highlight",
+        "p": "Large product highlight with gallery, price and add-to-cart."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-09-Shop-Range_2x.jpg",
+        "n": "Shop Our Range",
+        "p": "Lime divider bar introducing the range."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-10-Product-Grid-A_2x.jpg",
+        "n": "Product grid: Run Support",
+        "p": "Run Support high, medium, low arch and women's."
+      },
+      {
+        "f": "assets/amazon/superfeet/Superfeet_Home_Module-11-Product-Grid-B_2x.jpg",
+        "n": "Product grid: Run Cushion/Comfort",
+        "p": "Run Comfort and Run Cushion variants."
+      }
+    ]
+  },
+  "gat-sport": {
+    "title": "GAT Sport Nitraflex Advanced",
+    "tags": "Case Study",
+    "line": "Cut through noisy supplement aisles with disciplined, high-energy hierarchy\u2014pairing bold performance claims with clean, ...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 10,
+      "about": "Cut through noisy supplement aisles with disciplined, high-energy hierarchy\u2014pairing bold performance claims with clean, compliant ingredient and dosage callouts."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/gat-sport/GAT_ImageStack_Overview_White.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/gat-sport/GAT_ImageStack_01-Hero_2x.jpg",
+        "n": "01 Hero",
+        "p": "Clean white-background product hero."
+      },
+      {
+        "f": "assets/amazon/gat-sport/GAT_ImageStack_02-Clean-Energy-Pumps_2x.jpg",
+        "n": "02 Clean energy + pumps",
+        "p": "Value proposition: 325mg clean energy, clinically dosed pumps, three benefits."
+      },
+      {
+        "f": "assets/amazon/gat-sport/GAT_ImageStack_03-Tested-For-Quality_2x.jpg",
+        "n": "03 Tested for quality",
+        "p": "Trust: third-party tested, clinically dosed, cGMP manufactured."
+      },
+      {
+        "f": "assets/amazon/gat-sport/GAT_ImageStack_04-Explosive-Energy-Laser-Focus_2x.jpg",
+        "n": "04 Explosive energy, laser focus",
+        "p": "Outcome: gym performance scene."
+      },
+      {
+        "f": "assets/amazon/gat-sport/GAT_ImageStack_05-Clinically-Dosed_2x.jpg",
+        "n": "05 Clinically dosed",
+        "p": "Mechanism: caffeine > energy, beta-alanine > endurance, Nitrosigine > pumps, electrolytes >."
+      },
+      {
+        "f": "assets/amazon/gat-sport/GAT_ImageStack_06-Why-Nitraflex-Stands-Apart_2x.jpg",
+        "n": "06 Why Nitraflex stands apart",
+        "p": "Differentiation table against others."
+      },
+      {
+        "f": "assets/amazon/gat-sport/GAT_ImageStack_07-How-To-Use_2x.jpg",
+        "n": "07 How to use",
+        "p": "Objection handling: start with half a scoop, adjust water, shake 10-15 seconds."
+      },
+      {
+        "f": "assets/amazon/gat-sport/GAT_ImageStack_08-Supplement-Facts_2x.jpg",
+        "n": "08 Supplement facts",
+        "p": "Rebuilt supplement facts panel."
+      },
+      {
+        "f": "assets/amazon/gat-sport/GAT_ImageStack_09-For-Serious-Training_2x.jpg",
+        "n": "09 For serious training",
+        "p": "Brand identity: 25+ years, legacy badging."
+      }
+    ]
+  },
+  "megafood": {
+    "title": "MegaFood",
+    "tags": "Case Study",
+    "line": "Build immediate warmth and transparency around whole-food nutrition. Farm-to-tablet storytelling and clear benefit badge...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 9,
+      "about": "Build immediate warmth and transparency around whole-food nutrition. Farm-to-tablet storytelling and clear benefit badges turn dense supplement facts into an approachable daily ritual."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/megafood/MegaFood_V2_Page2_Modules-Overview_2x.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/megafood/MegaFood_V2_Module-1_2x.jpg",
+        "n": "Card 1",
+        "p": "Opening brand card."
+      },
+      {
+        "f": "assets/amazon/megafood/MegaFood_V2_Module-2_2x.jpg",
+        "n": "Card 2",
+        "p": "[CONFIRM content]."
+      },
+      {
+        "f": "assets/amazon/megafood/MegaFood_V2_Module-3_2x.jpg",
+        "n": "Card 3",
+        "p": "[CONFIRM content]."
+      },
+      {
+        "f": "assets/amazon/megafood/MegaFood_V2_Module-4_2x.jpg",
+        "n": "Card 4",
+        "p": "[CONFIRM content]."
+      },
+      {
+        "f": "assets/amazon/megafood/MegaFood_V2_Module-5_2x.jpg",
+        "n": "Card 5",
+        "p": "[CONFIRM content]."
+      },
+      {
+        "f": "assets/amazon/megafood/MegaFood_V2_Module-6_2x.jpg",
+        "n": "Card 6",
+        "p": "[CONFIRM content]."
+      },
+      {
+        "f": "assets/amazon/megafood/MegaFood_V2_Module-7_2x.jpg",
+        "n": "Card 7",
+        "p": "[CONFIRM content]."
+      },
+      {
+        "f": "assets/amazon/megafood/MegaFood_V2_Module-9_2x.jpg",
+        "n": "Card 9",
+        "p": "[CONFIRM content]."
+      }
+    ]
+  },
+  "nak-hair": {
+    "title": "NAK Hair",
+    "tags": "Case Study",
+    "line": "Elevate salon-grade haircare for Amazon\u2019s beauty aisle\u2014balancing editorial restraint with clear hair-type benefits and r...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 8,
+      "about": "Elevate salon-grade haircare for Amazon\u2019s beauty aisle\u2014balancing editorial restraint with clear hair-type benefits and regimen pairing to lift basket size."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/nak-hair/NAK-Hair_Desktop_Full_2x.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/nak-hair/NAK-Hair_Desktop_Module-01_2x.jpg",
+        "n": "Module 1",
+        "p": "Brand Banner (evergreen)."
+      },
+      {
+        "f": "assets/amazon/nak-hair/NAK-Hair_Desktop_Module-02_2x.jpg",
+        "n": "Module 2",
+        "p": "4-Pillar Carousel (evergreen)."
+      },
+      {
+        "f": "assets/amazon/nak-hair/NAK-Hair_Desktop_Module-03_2x.jpg",
+        "n": "Module 3",
+        "p": "Feature & Benefit Grid (product-specific)."
+      },
+      {
+        "f": "assets/amazon/nak-hair/NAK-Hair_Desktop_Module-04_2x.jpg",
+        "n": "Module 4",
+        "p": "Ingredient Transparency Panel (product-specific)."
+      },
+      {
+        "f": "assets/amazon/nak-hair/NAK-Hair_Desktop_Module-05_2x.jpg",
+        "n": "Module 5",
+        "p": "Salon Trust & Proof (evergreen)."
+      },
+      {
+        "f": "assets/amazon/nak-hair/NAK-Hair_Desktop_Module-06_2x.jpg",
+        "n": "Module 6",
+        "p": "Range Comparison Chart (evergreen, the critical conversion module)."
+      },
+      {
+        "f": "assets/amazon/nak-hair/NAK-Hair_Desktop_Module-07_2x.jpg",
+        "n": "Module 7",
+        "p": "Final Reassurance CTA (evergreen)."
+      }
+    ]
+  },
+  "alpino": {
+    "title": "Alpino",
+    "tags": "Case Study",
+    "line": "Differentiate Alpino\u2019s high-protein peanut butter with bold macro callouts, clean flavor-variant navigation, and lifesty...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 18,
+      "about": "Differentiate Alpino\u2019s high-protein peanut butter with bold macro callouts, clean flavor-variant navigation, and lifestyle-led usage moments."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/alpino/Alpino_Store_Desktop_Full_2x.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_Store_Module-01_2x.jpg",
+        "n": "Banner, nav and Oats header",
+        "p": "Brand banner, store nav and OATS section header."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_Store_Module-02_2x.jpg",
+        "n": "Super Oats hero",
+        "p": "Super Oats hero banner."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_Store_Module-03_2x.jpg",
+        "n": "Oats tiles",
+        "p": "Four flavour tiles: Chocolate, Honey, Overnight, Unsweetened."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_Store_Module-04_2x.jpg",
+        "n": "Peanut Butter header",
+        "p": "PEANUT BUTTER section header."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_Store_Module-05_2x.jpg",
+        "n": "Peanut Butter hero",
+        "p": "Peanut butter range hero banner."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_Store_Module-06_2x.jpg",
+        "n": "Peanut Butter tiles and Muesli header",
+        "p": "Natural and Dark Chocolate peanut butter tiles, then MUESLI header."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_Store_Module-07_2x.jpg",
+        "n": "Super Muesli hero",
+        "p": "Super Muesli hero banner."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_Store_Module-08_2x.jpg",
+        "n": "Muesli tiles and Peanut Protein header",
+        "p": "Four Super Muesli flavour tiles, then PEANUT PROTEIN header."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_Store_Module-09_2x.jpg",
+        "n": "Peanut Protein banner",
+        "p": "Supernatural Peanut Protein banner."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_APlus_Module_M1_2x.jpg",
+        "n": "A+ Module 1",
+        "p": "Opening brand banner: Oats ne meri zindagi badal di."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_APlus_Module_M2_2x.jpg",
+        "n": "A+ Module 2",
+        "p": "Masala Oats and Super Oats range."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_APlus_Module_M3_2x.jpg",
+        "n": "A+ Module 3",
+        "p": "Comparison table: Alpino vs other brand."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_APlus_Module_M4_2x.jpg",
+        "n": "A+ Module 4",
+        "p": "Transformed 35,00,000+ mornings, social proof."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_APlus_Module_M5_2x.jpg",
+        "n": "A+ Module 5",
+        "p": "What's inside every bowl: ingredients."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_APlus_Module_M6_2x.jpg",
+        "n": "A+ Module 6",
+        "p": "100% Australian oats, powdered jaggery, nuts and seeds."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_APlus_Module_M7_2x.jpg",
+        "n": "A+ Module 7",
+        "p": "27G protein, usage steps and dark chocolate taste."
+      },
+      {
+        "f": "assets/amazon/alpino/Alpino_APlus_Module_M8_2x.jpg",
+        "n": "A+ Module 8",
+        "p": "High Protein Dark Chocolate Oats closing banner."
+      }
+    ]
+  },
+  "keeps": {
+    "title": "Keeps",
+    "tags": "Case Study",
+    "line": "Replace clinical anxiety with calm, straightforward confidence. Five modular sections guide men through how Minoxidil wo...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 6,
+      "about": "Replace clinical anxiety with calm, straightforward confidence. Five modular sections guide men through how Minoxidil works, expected timelines, and real consistency."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/keeps/Keeps_Module_M1_2x.jpg",
+        "n": "M1 Brand message",
+        "p": "Do something about it."
+      },
+      {
+        "f": "assets/amazon/keeps/Keeps_Module_M2_2x.jpg",
+        "n": "M2 Thinning hair",
+        "p": "Four proof points on physician-backed, clinically studied, honest timelines and daily routine."
+      },
+      {
+        "f": "assets/amazon/keeps/Keeps_Module_M3_2x.jpg",
+        "n": "M3 Real results",
+        "p": "Before and after scalp photos after 4 to 6 months of use."
+      },
+      {
+        "f": "assets/amazon/keeps/Keeps_Module_M4_2x.jpg",
+        "n": "M4 Product explainer",
+        "p": "What it is, how it works, who it is for, with Minoxidil Solution 5% copy."
+      },
+      {
+        "f": "assets/amazon/keeps/Keeps_Module_M5_2x.jpg",
+        "n": "M5 What to expect",
+        "p": "Four-stage timeline: weeks 1-6, month 2-3, month 4-6, month 6+."
+      }
+    ]
+  },
+  "foxtale": {
+    "title": "Foxtale",
+    "tags": "Case Study",
+    "line": "Capture D2C skincare energy inside a structured marketplace grid\u2014highlighting active percentages, skin-concern targeting...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 5,
+      "about": "Capture D2C skincare energy inside a structured marketplace grid\u2014highlighting active percentages, skin-concern targeting, and before/after clarity."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/foxtale/Foxtale_Store_Desktop_Full_2x.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/foxtale/Foxtale_Store_Module-01_2x.jpg",
+        "n": "Logo and nav",
+        "p": "Foxtale logo with tagline and store navigation."
+      },
+      {
+        "f": "assets/amazon/foxtale/Foxtale_Store_Module-02_2x.jpg",
+        "n": "Hero grid",
+        "p": "Hero banner grid: campaign, serum and product tiles."
+      },
+      {
+        "f": "assets/amazon/foxtale/Foxtale_Store_Module-03_2x.jpg",
+        "n": "Best-sellers",
+        "p": "BEST-SELLERS header with four product tiles."
+      },
+      {
+        "f": "assets/amazon/foxtale/Foxtale_Store_Module-04_2x.jpg",
+        "n": "Shop by concern",
+        "p": "SHOP BY CONCERN header with four concern tiles."
+      }
+    ]
+  },
+  "fill-rite": {
+    "title": "Fill-Rite",
+    "tags": "Case Study",
+    "line": "Bring industrial clarity to heavy-duty fuel transfer pumps\u2014using exploded spec callouts and rugged application photograp...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 11,
+      "about": "Bring industrial clarity to heavy-duty fuel transfer pumps\u2014using exploded spec callouts and rugged application photography so commercial buyers spec with confidence."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg",
+        "n": "Full View",
+        "p": "Complete desktop presentation."
+      },
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Module-01_2x.jpg",
+        "n": "01 Brand header",
+        "p": "Brand identity and navigation anchor (existing main banner kept)."
+      },
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Module-02_2x.jpg",
+        "n": "02 Follow banner",
+        "p": "Prompts shoppers to follow the store."
+      },
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Module-03_2x.jpg",
+        "n": "03 Hero",
+        "p": "Hero video frame that sells the brand promise."
+      },
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Module-04-Category-Tiles_2x.jpg",
+        "n": "04 Category tiles",
+        "p": "Entry tiles into each product category."
+      },
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Module-05-H-Series_2x.jpg",
+        "n": "05 H-Series",
+        "p": "Sub-nav banner for the H-Series pumps."
+      },
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Module-06-NX25-Series_2x.jpg",
+        "n": "06 NX25 Series",
+        "p": "Sub-nav banner for the NX25 series."
+      },
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Module-07-FR700-Series_2x.jpg",
+        "n": "07 FR700 Series",
+        "p": "Sub-nav banner for the FR700 series."
+      },
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Module-08-FR300-Series_2x.jpg",
+        "n": "08 FR300 Series",
+        "p": "Sub-nav banner for the FR300 series."
+      },
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Module-09_2x.jpg",
+        "n": "09 Follow banner",
+        "p": "Shop-all bar before the grid."
+      },
+      {
+        "f": "assets/amazon/fill-rite/Fill-Rite_Home_Module-10-Product-Grid_2x.jpg",
+        "n": "10 Product grid",
+        "p": "Product grid (placeholder boxes in file)."
+      }
+    ]
+  },
+  "aravi-organics": {
+    "title": "Aravi Organics",
+    "tags": "Case Study",
+    "line": "Botanical restraint paired with sharp benefit callouts.",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 1,
+      "about": "Botanical restraint paired with sharp benefit callouts."
+    },
+    "items": [
+      {
+        "f": "assets/images/aravi.jpg",
+        "n": "Live marketplace layout",
+        "p": ""
+      }
+    ]
+  },
+  "lumos-learning": {
+    "title": "Lumos Learning",
+    "tags": "Case Study",
+    "line": "Dozens of workbooks sorted the way parents actually shop.",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 1,
+      "about": "Dozens of workbooks sorted the way parents actually shop."
+    },
+    "items": [
+      {
+        "f": "assets/images/lumos.jpg",
+        "n": "Live marketplace layout",
+        "p": ""
+      }
+    ]
+  },
+  "shishu": {
+    "title": "Shishu",
+    "tags": "Case Study",
+    "line": "Warm, gentle baby-care aisles built for tired parents\u2014pairing soft pastel hierarchy, clear safety callouts, and calm vis...",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 1,
+      "about": "Warm, gentle baby-care aisles built for tired parents\u2014pairing soft pastel hierarchy, clear safety callouts, and calm visual pacing so essentials are effortless to trust at a glance."
+    },
+    "items": [
+      {
+        "f": "assets/images/shishu.jpg",
+        "n": "Live marketplace layout",
+        "p": ""
+      }
+    ]
+  },
+  "ethora": {
+    "title": "Ethora",
+    "tags": "Case Study",
+    "line": "Quiet visual breathing room in a loud marketplace.",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 1,
+      "about": "Quiet visual breathing room in a loud marketplace."
+    },
+    "items": [
+      {
+        "f": "assets/images/ethora.jpg",
+        "n": "Live marketplace layout",
+        "p": ""
+      }
+    ]
+  },
+  "blamblack": {
+    "title": "Blamblack",
+    "tags": "Case Study",
+    "line": "High-contrast typography with the product dead center.",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 1,
+      "about": "High-contrast typography with the product dead center."
+    },
+    "items": [
+      {
+        "f": "assets/images/blamblack.jpg",
+        "n": "Live marketplace layout",
+        "p": ""
+      }
+    ]
+  },
+  "copy-design": {
+    "title": "Copy Design",
+    "tags": "Figma plugin \u00b7 Internal tool",
+    "line": "Names every layer in an image stack or A+ file to the CopyDoc schema, then hands back a ready content sheet.",
+    "meta": {
+      "format": "Figma Plugin",
+      "platform": "Figma \u00b7 Google Sheets",
+      "timeline": "Stable release first, then an experimental A+ mode behind a toggle.",
+      "count": 4,
+      "about": "A Figma plugin that reads an image stack or A+ file, renames every layer to the Hypermatic CopyDoc schema, and generates a CSV content sheet for Google Sheets.",
+      "goal": "Remove the manual layer naming and sheet building that slowed production on every new stack."
+    },
+    "items": [
+      {
+        "f": "assets/work/copy-design/01-overview.png",
+        "n": "Overview",
+        "p": "Home screen with a frame selected, experimental mode, and dark theme."
+      },
+      {
+        "f": "assets/work/copy-design/02-workflow.png",
+        "n": "Workflow",
+        "p": "Detection with flagged layers, rename preview, and the generated content sheet."
+      },
+      {
+        "f": "assets/work/copy-design/03-before-after.png",
+        "n": "Layer names, before and after",
+        "p": "Unnamed layers renamed to the CopyDoc schema."
+      },
+      {
+        "f": "assets/work/copy-design/04-aplus-mode.png",
+        "n": "A+ mode",
+        "p": "The same flow for A+ module layers, desktop or mobile."
+      }
+    ]
+  },
+  "sfp-panel-rebuilder": {
+    "title": "SFP Panel Rebuilder",
+    "tags": "Claude skill \u00b7 Internal tool",
+    "line": "Rebuilds tall Supplement Facts panels into wide, full-width tables, checked before they ship.",
+    "meta": {
+      "format": "Claude Skill",
+      "platform": "HTML \u00b7 PNG \u00b7 OCR QA",
+      "count": 1,
+      "about": "A Claude skill that rebuilds tall, narrow Supplement Facts panels into wide, full-width tables. Each panel is transcribed, rebuilt in HTML, rendered as a high-res PNG, and checked with OCR and layout QA before it reaches approval.",
+      "goal": "Fix dead space beside supplement panels without retyping them by hand or letting an image model touch the text."
+    },
+    "items": [
+      {
+        "f": "assets/work/sfp-panel-rebuilder/sfp-panel-rebuilder-banner-4k.png",
+        "n": "Overview",
+        "p": "A panel printed on a jar label becomes a wide table, with the five steps of the skill."
+      }
+    ]
+  },
+  "khodoi": {
+    "title": "khodoi",
+    "tags": "Case Study",
+    "line": "Selected creative modules and visual direction for khodoi.",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 44,
+      "about": "Selected creative modules and visual storytelling for khodoi."
+    },
+    "items": [
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-01.jpg",
+        "n": "Page 01",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-02.jpg",
+        "n": "Page 02",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-03.jpg",
+        "n": "Page 03",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-04.jpg",
+        "n": "Page 04",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-05.jpg",
+        "n": "Page 05",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-06.jpg",
+        "n": "Page 06",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-07.jpg",
+        "n": "Page 07",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-08.jpg",
+        "n": "Page 08",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-09.jpg",
+        "n": "Page 09",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-10.jpg",
+        "n": "Page 10",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-11.jpg",
+        "n": "Page 11",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-12.jpg",
+        "n": "Page 12",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-13.jpg",
+        "n": "Page 13",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-14.jpg",
+        "n": "Page 14",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-15.jpg",
+        "n": "Page 15",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-16.jpg",
+        "n": "Page 16",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-17.jpg",
+        "n": "Page 17",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-18.jpg",
+        "n": "Page 18",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-19.jpg",
+        "n": "Page 19",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-20.jpg",
+        "n": "Page 20",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-21.jpg",
+        "n": "Page 21",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-22.jpg",
+        "n": "Page 22",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-23.jpg",
+        "n": "Page 23",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-24.jpg",
+        "n": "Page 24",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-25.jpg",
+        "n": "Page 25",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-26.jpg",
+        "n": "Page 26",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-27.jpg",
+        "n": "Page 27",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-28.jpg",
+        "n": "Page 28",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-29.jpg",
+        "n": "Page 29",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-30.jpg",
+        "n": "Page 30",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-31.jpg",
+        "n": "Page 31",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-32.jpg",
+        "n": "Page 32",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-33.jpg",
+        "n": "Page 33",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-34.jpg",
+        "n": "Page 34",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-35.jpg",
+        "n": "Page 35",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-36.jpg",
+        "n": "Page 36",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-37.jpg",
+        "n": "Page 37",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-38.jpg",
+        "n": "Page 38",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-39.jpg",
+        "n": "Page 39",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-40.jpg",
+        "n": "Page 40",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-41.jpg",
+        "n": "Page 41",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-42.jpg",
+        "n": "Page 42",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-43.jpg",
+        "n": "Page 43",
+        "p": "khodoi brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/khodoi/brand-guide/p-44.jpg",
+        "n": "Page 44",
+        "p": "khodoi brand guidelines sequence."
+      }
+    ]
+  },
+  "antawh": {
+    "title": "antawh",
+    "tags": "Case Study",
+    "line": "Selected creative modules and visual direction for antawh.",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 68,
+      "about": "Selected creative modules and visual storytelling for antawh."
+    },
+    "items": [
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-01.jpg",
+        "n": "Page 01",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-02.jpg",
+        "n": "Page 02",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-03.jpg",
+        "n": "Page 03",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-04.jpg",
+        "n": "Page 04",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-05.jpg",
+        "n": "Page 05",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-06.jpg",
+        "n": "Page 06",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-07.jpg",
+        "n": "Page 07",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-08.jpg",
+        "n": "Page 08",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-09.jpg",
+        "n": "Page 09",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-10.jpg",
+        "n": "Page 10",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-11.jpg",
+        "n": "Page 11",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-12.jpg",
+        "n": "Page 12",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-13.jpg",
+        "n": "Page 13",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-14.jpg",
+        "n": "Page 14",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-15.jpg",
+        "n": "Page 15",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-16.jpg",
+        "n": "Page 16",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-17.jpg",
+        "n": "Page 17",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-18.jpg",
+        "n": "Page 18",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-19.jpg",
+        "n": "Page 19",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-20.jpg",
+        "n": "Page 20",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-21.jpg",
+        "n": "Page 21",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-22.jpg",
+        "n": "Page 22",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-23.jpg",
+        "n": "Page 23",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-24.jpg",
+        "n": "Page 24",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-25.jpg",
+        "n": "Page 25",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-26.jpg",
+        "n": "Page 26",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-27.jpg",
+        "n": "Page 27",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-28.jpg",
+        "n": "Page 28",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-29.jpg",
+        "n": "Page 29",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-30.jpg",
+        "n": "Page 30",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-31.jpg",
+        "n": "Page 31",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-32.jpg",
+        "n": "Page 32",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-33.jpg",
+        "n": "Page 33",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-34.jpg",
+        "n": "Page 34",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-35.jpg",
+        "n": "Page 35",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-36.jpg",
+        "n": "Page 36",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-37.jpg",
+        "n": "Page 37",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-38.jpg",
+        "n": "Page 38",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-39.jpg",
+        "n": "Page 39",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-40.jpg",
+        "n": "Page 40",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-41.jpg",
+        "n": "Page 41",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-42.jpg",
+        "n": "Page 42",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-43.jpg",
+        "n": "Page 43",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-44.jpg",
+        "n": "Page 44",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-45.jpg",
+        "n": "Page 45",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-46.jpg",
+        "n": "Page 46",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-47.jpg",
+        "n": "Page 47",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-48.jpg",
+        "n": "Page 48",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-49.jpg",
+        "n": "Page 49",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-50.jpg",
+        "n": "Page 50",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-51.jpg",
+        "n": "Page 51",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-52.jpg",
+        "n": "Page 52",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-53.jpg",
+        "n": "Page 53",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-54.jpg",
+        "n": "Page 54",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-55.jpg",
+        "n": "Page 55",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-56.jpg",
+        "n": "Page 56",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-57.jpg",
+        "n": "Page 57",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-58.jpg",
+        "n": "Page 58",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-59.jpg",
+        "n": "Page 59",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-60.jpg",
+        "n": "Page 60",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-61.jpg",
+        "n": "Page 61",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-62.jpg",
+        "n": "Page 62",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-63.jpg",
+        "n": "Page 63",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-64.jpg",
+        "n": "Page 64",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-65.jpg",
+        "n": "Page 65",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-66.jpg",
+        "n": "Page 66",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-67.jpg",
+        "n": "Page 67",
+        "p": "antawh brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/antawh/brand-guide/p-68.jpg",
+        "n": "Page 68",
+        "p": "antawh brand guidelines sequence."
+      }
+    ]
+  },
+  "moocnu": {
+    "title": "moocnu",
+    "tags": "Case Study",
+    "line": "Selected creative modules and visual direction for moocnu.",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 39,
+      "about": "Selected creative modules and visual storytelling for moocnu."
+    },
+    "items": [
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-01.jpg",
+        "n": "Page 01",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-02.jpg",
+        "n": "Page 02",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-03.jpg",
+        "n": "Page 03",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-04.jpg",
+        "n": "Page 04",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-05.jpg",
+        "n": "Page 05",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-06.jpg",
+        "n": "Page 06",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-07.jpg",
+        "n": "Page 07",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-08.jpg",
+        "n": "Page 08",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-09.jpg",
+        "n": "Page 09",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-10.jpg",
+        "n": "Page 10",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-11.jpg",
+        "n": "Page 11",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-12.jpg",
+        "n": "Page 12",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-13.jpg",
+        "n": "Page 13",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-14.jpg",
+        "n": "Page 14",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-15.jpg",
+        "n": "Page 15",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-16.jpg",
+        "n": "Page 16",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-17.jpg",
+        "n": "Page 17",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-18.jpg",
+        "n": "Page 18",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-19.jpg",
+        "n": "Page 19",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-20.jpg",
+        "n": "Page 20",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-21.jpg",
+        "n": "Page 21",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-22.jpg",
+        "n": "Page 22",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-23.jpg",
+        "n": "Page 23",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-24.jpg",
+        "n": "Page 24",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-25.jpg",
+        "n": "Page 25",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-26.jpg",
+        "n": "Page 26",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-27.jpg",
+        "n": "Page 27",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-28.jpg",
+        "n": "Page 28",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-29.jpg",
+        "n": "Page 29",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-30.jpg",
+        "n": "Page 30",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-31.jpg",
+        "n": "Page 31",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-32.jpg",
+        "n": "Page 32",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-33.jpg",
+        "n": "Page 33",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-34.jpg",
+        "n": "Page 34",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-35.jpg",
+        "n": "Page 35",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-36.jpg",
+        "n": "Page 36",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-37.jpg",
+        "n": "Page 37",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-38.jpg",
+        "n": "Page 38",
+        "p": "moocnu brand guidelines sequence."
+      },
+      {
+        "f": "assets/web-brand/moocnu/brand-guide/p-39.jpg",
+        "n": "Page 39",
+        "p": "moocnu brand guidelines sequence."
+      }
+    ]
+  },
+  "themescart": {
+    "title": "themescart",
+    "tags": "Case Study",
+    "line": "Web design for themescart, delivered in 2 weeks",
+    "meta": {
+      "format": "Amazon / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 1,
+      "about": "Web design for themescart, delivered in 2 weeks"
+    },
+    "items": [
+      {
+        "f": "assets/images/themescart.jpg",
+        "n": "Published desktop view",
+        "p": ""
+      }
+    ]
+  },
+  "r1": {
+    "title": "R1",
+    "tags": "Case Study",
+    "line": "Search terms drift, bids creep, and wasted spend hides in long-tail campaigns\u2014catching it every morning takes hours of s...",
+    "meta": {
+      "format": "Product / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 4,
+      "about": "Search terms drift, bids creep, and wasted spend hides in long-tail campaigns\u2014catching it every morning takes hours of spreadsheet squinting."
+    },
+    "items": [
+      {
+        "f": "assets/shots/r1-dashboard.jpg",
+        "n": "R1",
+        "p": ""
+      },
+      {
+        "f": "assets/shots/r1-chat.jpg",
+        "n": "R1",
+        "p": ""
+      },
+      {
+        "f": "assets/shots/khodoi-cover.jpg",
+        "n": "R1",
+        "p": ""
+      },
+      {
+        "f": "assets/shots/antawh-home.jpg",
+        "n": "R1",
+        "p": ""
+      }
+    ]
+  },
+  "aplus-compliance-checker": {
+    "title": "A+ Compliance Checker",
+    "tags": "Case Study",
+    "line": "Amazon A+ rejections rarely come from bad design\u2014they come from a tiny unverified claim, a crispness check, or mobile te...",
+    "meta": {
+      "format": "Product / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 4,
+      "about": "Amazon A+ rejections rarely come from bad design\u2014they come from a tiny unverified claim, a crispness check, or mobile text dipping below readable threshold."
+    },
+    "items": [
+      {
+        "f": "assets/shots/compliance-report.jpg",
+        "n": "A+ Compliance Checker",
+        "p": ""
+      },
+      {
+        "f": "assets/shots/compliance-upload.jpg",
+        "n": "A+ Compliance Checker",
+        "p": ""
+      },
+      {
+        "f": "assets/shots/r1-dashboard.jpg",
+        "n": "A+ Compliance Checker",
+        "p": ""
+      },
+      {
+        "f": "assets/shots/khodoi-cover.jpg",
+        "n": "A+ Compliance Checker",
+        "p": ""
+      }
+    ]
+  },
+  "content-localizer": {
+    "title": "Content Localizer",
+    "tags": "Case Study",
+    "line": "Every European and Middle-Eastern marketplace launch meant duplicating A+ files by hand, pasting translations line by li...",
+    "meta": {
+      "format": "Product / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 4,
+      "about": "Every European and Middle-Eastern marketplace launch meant duplicating A+ files by hand, pasting translations line by line, and hunting down clipped headlines."
+    },
+    "items": [
+      {
+        "f": "assets/shots/localizer-plugin.jpg",
+        "n": "Content Localizer",
+        "p": ""
+      },
+      {
+        "f": "assets/shots/localizer-grid.jpg",
+        "n": "Content Localizer",
+        "p": ""
+      },
+      {
+        "f": "assets/shots/compliance-report.jpg",
+        "n": "Content Localizer",
+        "p": ""
+      },
+      {
+        "f": "assets/shots/r1-dashboard.jpg",
+        "n": "Content Localizer",
+        "p": ""
+      }
+    ]
+  },
+  "eat-anytime": {
+    "title": "Eat Anytime",
+    "tags": "Case Study",
+    "line": "High-energy snack storefront built for fast mobile browsing.",
+    "meta": {
+      "format": "Product / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 3,
+      "about": "High-energy snack storefront built for fast mobile browsing."
+    },
+    "items": [
+      {
+        "f": "assets/images/eatanytime.jpg",
+        "n": "Eat Anytime",
+        "p": ""
+      },
+      {
+        "f": "assets/images/turet.jpg",
+        "n": "Eat Anytime",
+        "p": ""
+      },
+      {
+        "f": "assets/images/addmatrix.jpg",
+        "n": "Eat Anytime",
+        "p": ""
+      }
+    ]
+  },
+  "electronify": {
+    "title": "Electronify",
+    "tags": "Case Study",
+    "line": "Dense technical specs translated into calm, scannable blocks.",
+    "meta": {
+      "format": "Product / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 3,
+      "about": "Dense technical specs translated into calm, scannable blocks."
+    },
+    "items": [
+      {
+        "f": "assets/images/electronify.jpg",
+        "n": "Electronify",
+        "p": ""
+      },
+      {
+        "f": "assets/images/drygoods.jpg",
+        "n": "Electronify",
+        "p": ""
+      },
+      {
+        "f": "assets/images/foxtale.jpg",
+        "n": "Electronify",
+        "p": ""
+      }
+    ]
+  },
+  "ofsign": {
+    "title": "Ofsign",
+    "tags": "Case Study",
+    "line": "Expressive colour locked inside a disciplined Swiss grid.",
+    "meta": {
+      "format": "Product / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 3,
+      "about": "Expressive colour locked inside a disciplined Swiss grid."
+    },
+    "items": [
+      {
+        "f": "assets/images/ofsign.jpg",
+        "n": "Ofsign",
+        "p": ""
+      },
+      {
+        "f": "assets/images/electronify.jpg",
+        "n": "Ofsign",
+        "p": ""
+      },
+      {
+        "f": "assets/images/drygoods.jpg",
+        "n": "Ofsign",
+        "p": ""
+      }
+    ]
+  },
+  "turet": {
+    "title": "Turet",
+    "tags": "Case Study",
+    "line": "Hardware-forward layout where product geometry leads every scroll.",
+    "meta": {
+      "format": "Product / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 3,
+      "about": "Hardware-forward layout where product geometry leads every scroll."
+    },
+    "items": [
+      {
+        "f": "assets/images/turet.jpg",
+        "n": "Turet",
+        "p": ""
+      },
+      {
+        "f": "assets/images/addmatrix.jpg",
+        "n": "Turet",
+        "p": ""
+      },
+      {
+        "f": "assets/images/ofsign.jpg",
+        "n": "Turet",
+        "p": ""
+      }
+    ]
+  },
+  "addmatrix": {
+    "title": "addMatrix",
+    "tags": "Case Study",
+    "line": "B2B services architecture with zero fluff and one clear next step.",
+    "meta": {
+      "format": "Product / Brand System",
+      "platform": "Desktop & Mobile",
+      "count": 3,
+      "about": "B2B services architecture with zero fluff and one clear next step."
+    },
+    "items": [
+      {
+        "f": "assets/images/addmatrix.jpg",
+        "n": "addMatrix",
+        "p": ""
+      },
+      {
+        "f": "assets/images/ofsign.jpg",
+        "n": "addMatrix",
+        "p": ""
+      },
+      {
+        "f": "assets/images/electronify.jpg",
+        "n": "addMatrix",
+        "p": ""
+      }
+    ]
+  }
+};

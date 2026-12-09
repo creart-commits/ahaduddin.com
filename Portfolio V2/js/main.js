@@ -572,27 +572,7 @@
     gsap.to(c, { y: -8, rotation: 3, duration: 3.6, yoyo: true, repeat: -1, ease: 'sine.inOut' });
   });
 
-  /* ---------- 2. Inner Page Load Stagger (Work / About / Case / Contact) ---------- */
-  var loadEls = $$('[data-load]');
-  if (loadEls.length) {
-    gsap.from(loadEls, { y: 32, opacity: 0, duration: 0.85, stagger: 0.1, delay: 0.08, ease: 'power3.out' });
-  }
-
-  /* ---------- 3. Fade In & Scale On Scroll (a-13: 0.8 -> 1.0) ---------- */
-  $$('.v2-about-h, .v2-about-copy, .v2-pillar, .v2-client-chip, .v2-who-lead p').forEach(function (el) {
-    gsap.fromTo(el, { opacity: 0, scale: 0.86 }, {
-      opacity: 1, scale: 1, duration: 0.95, delay: 0.08, ease: 'power2.out',
-      scrollTrigger: { trigger: el, start: 'top 88%', once: true }
-    });
-  });
-
-  /* Vibrant Asymmetric Bento + Ribbon Feature Card */
-  $$('.v2-vib').forEach(function (card, idx) {
-    gsap.fromTo(card, { opacity: 0, y: 32, scale: 0.96 }, {
-      opacity: 1, y: 0, scale: 1, duration: 0.85, delay: idx * 0.1, ease: 'power3.out',
-      scrollTrigger: { trigger: card, start: 'top 88%', once: true }
-    });
-  });
+  /* ---------- 2 & 3. Reveal Animations Disabled (Immediate Visibility) ---------- */
   var ribSvg = $('.v2-rib-svg');
   if (ribSvg) {
     gsap.to(ribSvg, { y: -10, rotation: 2.5, duration: 3.4, yoyo: true, repeat: -1, ease: 'sine.inOut' });
@@ -603,23 +583,7 @@
     gsap.to(badge404, { y: -8, duration: 2.8, yoyo: true, repeat: -1, ease: 'sine.inOut', delay: 0.9 });
   }
 
-  /* ---------- 4. Section Heads & Case Stages (a-172) ---------- */
-  $$('.v2-sec-head, .v2-stage, .v2-career-row, .v2-gshot').forEach(function (el) {
-    gsap.fromTo(el, { opacity: 0, y: 24 }, {
-      opacity: 1, y: 0, duration: 0.75, delay: 0.08, ease: 'power2.out',
-      scrollTrigger: { trigger: el, start: 'top 88%', once: true }
-    });
-  });
-
-  /* ---------- 5. Portfolio Grid Cards Stagger ---------- */
-  $$('.v2-proj-grid').forEach(function (grid) {
-    var cards = $$('.v2-proj', grid);
-    if (!cards.length) return;
-    gsap.from(cards, {
-      opacity: 0, y: 36, scale: 0.95, duration: 0.85, stagger: 0.1, ease: 'power3.out',
-      scrollTrigger: { trigger: grid, start: 'top 86%', once: true }
-    });
-  });
+  /* ---------- 4 & 5. Section Heads & Grid Cards Reveal Disabled ---------- */
 
   /* ---------- 6. Bento Grid + Parallax Media (a-161 + a-162) ---------- */
   var bCards = $$('.v2-bcard');
@@ -785,4 +749,123 @@
 
   window.addEventListener('load', function () { if (window.ScrollTrigger) ScrollTrigger.refresh(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (window.ScrollTrigger) ScrollTrigger.refresh(); });
+})();
+
+(function(){'use strict';
+var doc=document.documentElement;
+var canvas=document.querySelector('.hs-ring');
+var list=document.querySelector('.hs-work__list');
+var heroWrap=document.querySelector('.hs-hero-wrap');
+var story=document.querySelector('.story-hero');
+if(!canvas||!list||!heroWrap)return;
+
+var ITEMS=[
+  {title:'Goodyear',sub:'Five-module automotive Premium A+ build.',img:'assets/amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg',href:'work/goodyear/'},
+  {title:'EltaMD',sub:'First India-led Walmart A+ system.',img:'assets/amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg',href:'work/eltamd/'},
+  {title:'ROH by NAK Hair',sub:'Sub-brand A+ inside the parent system.',img:'assets/amazon/roh-nak-hair/ROH_Desktop_Module-01_2x.jpg',href:'work/roh-nak-hair/'},
+  {title:'Superfeet',sub:'High-velocity performance footwear storefront.',img:'assets/amazon/superfeet/Superfeet_BrandStory_Desktop-Mockup_2x.jpg',href:'work/superfeet/'},
+  {title:'GAT Sport',sub:'Nitraflex image stack, built for serious training.',img:'assets/amazon/gat-sport/GAT_ImageStack_Overview_White.jpg',href:'work/gat-sport/'},
+  {title:'MegaFood',sub:'Clean supplement storytelling on Amazon.',img:'assets/amazon/megafood/MegaFood_Premium-APlus_Desktop-Mockup_2x.jpg',href:'work/megafood/'},
+  {title:'Keeps',sub:'Premium A+ concept across product categories.',img:'assets/amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg',href:'work/keeps/'}
+];
+ITEMS.forEach(function(it){var im=new Image();im.onload=function(){it._img=im};im.src=it.img});
+
+var POOL=6,slots=[];
+for(var s=0;s<POOL;s++){
+  var li=document.createElement('li');li.className='hs-work__item';
+  li.innerHTML='<a class="hs-work__link" href="#"><span class="hs-work__t"></span><span class="hs-work__s"></span></a>';
+  list.appendChild(li);
+  slots.push({el:li,a:li.querySelector('a'),t:li.querySelector('.hs-work__t'),s:li.querySelector('.hs-work__s')});
+}
+
+var ctx=canvas.getContext('2d'),dpr=Math.min(window.devicePixelRatio||1,2),W=0,H=0;
+function resize(){var r=heroWrap.getBoundingClientRect();W=Math.max(1,Math.round(r.width));H=Math.max(1,Math.round(r.height));canvas.width=W*dpr;canvas.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+resize();window.addEventListener('resize',resize);
+
+var phase=1.2,vel=0,dragging=false,lastX=0,lastScrollY=window.scrollY;
+canvas.addEventListener('pointerdown',function(e){dragging=true;lastX=e.clientX;canvas.setPointerCapture(e.pointerId)});
+canvas.addEventListener('pointermove',function(e){if(!dragging)return;var dx=e.clientX-lastX;lastX=e.clientX;phase-=dx*0.0045});
+canvas.addEventListener('pointerup',function(){dragging=false});
+canvas.addEventListener('pointercancel',function(){dragging=false});
+window.addEventListener('scroll',function(){var sy=window.scrollY,ds=sy-lastScrollY;lastScrollY=sy;if(story&&sy<=story.offsetTop+story.offsetHeight+400)vel+=ds*0.0022},{passive:true});
+
+function drawRoundedImage(img,x,y,w,h,r,alpha){
+  ctx.save();ctx.globalAlpha=alpha;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.closePath();ctx.clip();
+  if(img){
+    var ir=img.width/img.height,cr=w/h,sx=0,sy=0,sw=img.width,sh=img.height;
+    if(ir>cr){sw=img.height*cr;sx=(img.width-sw)/2}else{sh=img.width/cr}
+    ctx.drawImage(img,sx,sy,sw,sh,x,y,w,h);
+  }else{ctx.fillStyle='#1c1c1f';ctx.fillRect(x,y,w,h)}
+  ctx.restore();
+  ctx.save();ctx.globalAlpha=alpha*0.65;ctx.strokeStyle=doc.dataset.theme==='light'?'rgba(11,11,11,0.14)':'rgba(255,255,255,0.16)';ctx.lineWidth=1;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.stroke();ctx.restore();
+}
+
+var lastT=performance.now();
+function tick(now){
+  var dt=Math.min((now-lastT)/1000,0.05);lastT=now;
+  if(!dragging){phase+=dt*0.18+vel;vel*=0.90}
+  ctx.clearRect(0,0,W,H);
+
+  var isLight=doc.dataset.theme==='light';
+  var R=Math.max(W*1.45,1600);
+  var cx=W*0.5;
+  var cy=H*0.56-R;
+  var maxAng=Math.min(0.42,(W*0.62)/R);
+
+  // Horizontal concave arc (dotted + subtle solid highlight)
+  ctx.save();
+  ctx.strokeStyle=isLight?'rgba(11,11,11,0.20)':'rgba(255,255,255,0.24)';
+  ctx.lineWidth=1.4;
+  ctx.setLineDash([2,6]);
+  ctx.beginPath();
+  ctx.arc(cx,cy,R,Math.PI*0.5-maxAng,Math.PI*0.5+maxAng);
+  ctx.stroke();
+
+  ctx.setLineDash([]);
+  ctx.strokeStyle=isLight?'rgba(11,11,11,0.65)':'rgba(255,255,255,0.72)';
+  ctx.lineWidth=1.8;
+  ctx.beginPath();
+  ctx.arc(cx,cy,R,Math.PI*0.5-maxAng*0.38,Math.PI*0.5+maxAng*0.38);
+  ctx.stroke();
+  ctx.restore();
+
+  var baseIdx=Math.floor(phase),frac=phase-baseIdx;
+  var cardW=Math.max(170,Math.min(W*0.20,255)),cardH=cardW*0.64;
+  var spacingRad=Math.max(0.14,(cardW*1.45)/R);
+  var usedSlots=0;
+
+  for(var k=-2;k<=2;k++){
+    var offset=k-frac,angle=offset*spacingRad;
+    if(Math.abs(angle)>maxAng*1.15)continue;
+    var norm=Math.abs(angle)/(maxAng*1.05);
+    var scale=1-Math.min(norm,1)*0.14;
+    var alpha=Math.max(0,1-Math.pow(norm,2.0));
+    var px=cx+Math.sin(angle)*R;
+    var py=cy+Math.cos(angle)*R;
+    var cw=cardW*scale,ch=cardH*scale,rx=px-cw*0.5,ry=py-ch*0.56;
+    var item=ITEMS[((baseIdx+k)%ITEMS.length+ITEMS.length)%ITEMS.length];
+    drawRoundedImage(item._img,rx,ry,cw,ch,12*scale,alpha);
+    if(usedSlots<slots.length){
+      var sl=slots[usedSlots++];sl.t.textContent=item.title;sl.s.textContent=item.sub;sl.a.href=item.href;
+      sl.el.style.transform='translate('+rx.toFixed(1)+'px,'+(ry+ch+8).toFixed(1)+'px)';
+      sl.el.style.opacity=alpha.toFixed(3);sl.el.style.zIndex=String(Math.round((1-norm)*100));
+      sl.el.style.pointerEvents=alpha>0.35?'auto':'none';
+    }
+  }
+  for(var u=usedSlots;u<slots.length;u++){slots[u].el.style.opacity='0';slots[u].el.style.pointerEvents='none'}
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+})();
+
+(function(){
+  var strip=document.querySelector('.v2-brands-strip');
+  var track=document.querySelector('.v2-brands-track');
+  if(!strip||!track||!track.getAnimations)return;
+  strip.addEventListener('mouseenter',function(){
+    track.getAnimations().forEach(function(a){a.playbackRate=0.32});
+  });
+  strip.addEventListener('mouseleave',function(){
+    track.getAnimations().forEach(function(a){a.playbackRate=1});
+  });
 })();
