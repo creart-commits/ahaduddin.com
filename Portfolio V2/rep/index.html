@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" class="no-js" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>REP · Ahad Uddin</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(h){h.classList.replace('no-js','js');h.dataset.theme='dark';})(document.documentElement);</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Smooch&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=77">
+  <style>
+    .rep-gate{position:fixed;inset:0;display:grid;place-items:center;padding:24px;background:var(--bg);z-index:5000}
+    .rep-gate[hidden]{display:none}
+    .rep-gate-card{width:min(100%,360px);padding:28px;border-radius:16px;border:1px solid var(--border);background:var(--bg-2)}
+    .rep-gate-label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+    .rep-gate-title{font-size:22px;font-weight:500;letter-spacing:-.02em;margin-bottom:18px;color:var(--text)}
+    .rep-gate-form{display:flex;flex-direction:column;gap:12px}
+    .rep-gate-input{width:100%;height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);font:inherit;font-size:15px;outline:none;transition:border-color .2s}
+    .rep-gate-input:focus{border-color:var(--primary)}
+    .rep-gate-btn{height:44px;border-radius:10px;border:0;background:var(--primary);color:#0f0f0f;font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:opacity .2s}
+    .rep-gate-btn:hover{opacity:.9}
+    .rep-gate-err{min-height:18px;font-size:13px;color:#ff6b6b}
+
+    .rep-stage[hidden]{display:none}
+    .rep-main{padding:132px 0 96px;min-height:70vh}
+    .rep-sec{padding-block:0 56px}
+    .rep-sec + .rep-sec{padding-top:44px;border-top:1px dotted var(--border)}
+    .rep-h{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:600;letter-spacing:-.03em;margin-bottom:24px;color:var(--text)}
+    .rep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+    .rep-card{display:flex;align-items:center;justify-content:space-between;padding:24px;border-radius:16px;border:1px solid var(--border);background:var(--bg-2);transition:border-color .25s,transform .25s}
+    .rep-card:hover{border-color:var(--primary);transform:translateY(-2px)}
+    .rep-card-title{font-size:22px;font-weight:600;letter-spacing:-.02em;color:var(--text)}
+    .rep-card-arrow{font-size:18px;color:var(--primary)}
+  </style>
+</head>
+<body>
+  <div class="rep-gate" id="repGate">
+    <div class="rep-gate-card">
+      <div class="rep-gate-label">Protected</div>
+      <h1 class="rep-gate-title">REP</h1>
+      <form class="rep-gate-form" id="repForm" autocomplete="off">
+        <input class="rep-gate-input" id="repPass" type="password" placeholder="Enter password" autofocus required>
+        <button class="rep-gate-btn" type="submit">Unlock</button>
+        <div class="rep-gate-err" id="repErr" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="rep-stage" id="repStage" hidden>
+    <div class="v2-grain" aria-hidden="true"></div>
+
+    <header class="v2-head" data-head>
+      <div class="v2-pill-nav">
+        <div class="v2-pill-group v2-pill-left">
+          <a href="../contact/">Contact</a>
+        </div>
+        <a class="v2-pill-name" href="../">ahad.</a>
+        <nav class="v2-pill-group v2-pill-right" aria-label="Primary">
+          <a href="../work/">Work</a>
+          <a href="../about/">About</a>
+          <a href="../contact/">Contact</a>
+        </nav>
+        <div class="v2-pill-mob">
+          <button class="v2-burger v2-pill-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
+            <span class="v2-burger-box" aria-hidden="true">
+              <span class="v2-mline _t"></span>
+              <span class="v2-mline _m"></span>
+              <span class="v2-mline _b"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="v2-drawer" data-drawer hidden>
+      <a href="../work/">Work</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+    </div>
+
+    <main class="rep-main">
+      <div class="wrap">
+        <section class="rep-sec" aria-labelledby="repCurrent">
+          <h1 class="rep-h" id="repCurrent">Currently Working On</h1>
+          <div class="rep-grid">
+            <a class="rep-card" href="v2/">
+              <span class="rep-card-title">Pattern V1</span>
+              <span class="rep-card-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="rep-sec" aria-labelledby="repArchives">
+          <h2 class="rep-h" id="repArchives">Archives</h2>
+        </section>
+      </div>
+    </main>
+
+    <footer class="v2-foot">
+      <div class="wrap">
+        <div class="v2-foot-grid">
+          <div class="v2-foot-brand">
+            <a class="v2-logo" href="../">
+              <span class="v2-logo-mark">A.</span>
+              <span class="v2-logo-text">Ahad Uddin</span>
+            </a>
+            <p class="v2-foot-bio">Senior Designer &amp; Art Director from Lamka, Manipur — building brand systems, Amazon creative, and concept-led digital work.</p>
+          </div>
+          <div class="v2-foot-col">
+            <h4>Pages</h4>
+            <ul>
+              <li><a href="../">Home</a></li>
+              <li><a href="../work/">Work</a></li>
+              <li><a href="../about/">About</a></li>
+              <li><a href="../contact/">Contact</a></li>
+              <li><a href="./" aria-current="page">REP</a></li>
+            </ul>
+          </div>
+          <div class="v2-foot-col">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="mailto:hello@ahaduddin.com">hello@ahaduddin.com</a></li>
+              <li><a href="https://linkedin.com/in/ahaduddin" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="../Ahad_Uddin_Art_Director_CV.pdf" download>Download CV</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="v2-foot-bottom">
+          <span>&copy; 2026 Ahad Uddin</span>
+          <span>Lamka &middot; Pune</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="v2-cursor" data-cursor-el aria-hidden="true"><div class="v2-cursor-dot" data-cursor-dot></div></div>
+    <canvas class="v2-cursor-canvas" data-cursor-canvas aria-hidden="true"></canvas>
+  </div>
+
+  <script>
+    (function () {
+      var PASS = '123';
+      var KEY = 'rep-unlocked';
+      var gate = document.getElementById('repGate');
+      var stage = document.getElementById('repStage');
+      var form = document.getElementById('repForm');
+      var input = document.getElementById('repPass');
+      var err = document.getElementById('repErr');
+
+      function unlock() {
+        gate.hidden = true;
+        stage.hidden = false;
+      }
+
+      try {
+        if (sessionStorage.getItem(KEY) === '1') {
+          unlock();
+        }
+      } catch (_) {}
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (input.value === PASS) {
+          try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+          err.textContent = '';
+          unlock();
+        } else {
+          err.textContent = 'Incorrect password.';
+          input.value = '';
+          input.focus();
+        }
+      });
+    })();
+  </script>
+  <script src="../js/main.js?v=67"></script>
+</body>
+</html>
