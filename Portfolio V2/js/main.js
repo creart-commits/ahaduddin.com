@@ -17,7 +17,7 @@
     document.addEventListener('click', function (e) {
       if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-      if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+      if (!a || a.target === '_blank' || a.hasAttribute('download') || a.classList.contains('v2-proj')) return;
       var raw = a.getAttribute('href');
       if (!raw || raw.charAt(0) === '#' || /^(mailto:|tel:|javascript:)/i.test(raw)) return;
       var url;
@@ -652,7 +652,7 @@
 
   /* ---------- Smooth Tapered Ink Ribbon Cursor ---------- */
   var cur = $('[data-cursor-el]'), curDot = $('[data-cursor-dot]'), canvas = $('[data-cursor-canvas]');
-  if (cur && curDot && canvas && hasGsap && fine) {
+  if (cur && curDot && canvas && hasGsap && fine && window.innerWidth > 800) {
     doc.classList.add('cursor-on');
     var ctx = canvas.getContext('2d');
     var dpr = Math.min(window.devicePixelRatio || 1, 2);

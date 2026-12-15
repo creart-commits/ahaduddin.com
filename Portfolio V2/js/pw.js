@@ -6,15 +6,15 @@ var pn=ov.querySelector('[data-ov-panel]'),bodyEl=ov.querySelector('.pw-ov__body
 
 // Circular click-origin preloader with exact multi-pass ink-stroke SVG animation
 var pre=document.createElement('div');
-pre.style.cssText='position:fixed;inset:0;z-index:3000;background:#0f0f0f;display:grid;place-items:center;pointer-events:none;clip-path:circle(0px at 50% 50%);will-change:clip-path,opacity;';
+pre.style.cssText='position:fixed;inset:0;z-index:3000;background:#0f0f0f;display:grid;place-items:center;pointer-events:none;clip-path:circle(0px at 50% 50%);will-change:clip-path;';
 document.body.appendChild(pre);
 
-function runCircularPreloader(name,origin,mid,done){
+function runCircularPreloader(name,origin,mid,done,alreadyCovered){
   var ox=origin&&origin.x!=null?(origin.x+'px'):'50%';
   var oy=origin&&origin.y!=null?(origin.y+'px'):'50%';
   var word=String(name||'project').toLowerCase().trim();
   var uid='pwW'+Math.floor(Math.random()*1e6);
-  pre.innerHTML='<svg class="ldr-word-svg" viewBox="0 0 640 120" width="420" height="79" style="width:min(82vw,420px);height:auto;overflow:visible">'
+  pre.innerHTML='<div style="transition:opacity .18s ease,transform .18s ease;will-change:opacity,transform"><svg class="ldr-word-svg" viewBox="0 0 640 120" width="420" height="79" style="width:min(82vw,420px);height:auto;overflow:visible">'
     +'<defs>'
       +'<text id="'+uid+'T" x="320" y="76" text-anchor="middle" font-family="\'Montserrat\', sans-serif" font-size="42" font-weight="600" letter-spacing="-0.02em">'+esc(word)+'<tspan fill="var(--primary)">.</tspan></text>'
       +'<path id="'+uid+'S" pathLength="1000" d="M -80 60 C 60 32, 120 88, 245 58 C 360 30, 410 88, 535 58 C 600 38, 650 78, 720 56"/>'
@@ -27,27 +27,35 @@ function runCircularPreloader(name,origin,mid,done){
     +'<use href="#'+uid+'T" fill="#f4ff54" mask="url(#'+uid+'M1)"/>'
     +'<use href="#'+uid+'T" fill="#3D63FF" mask="url(#'+uid+'M2)"/>'
     +'<use href="#'+uid+'T" fill="#f4ff54" mask="url(#'+uid+'M3)"/>'
-  +'</svg>';
+  +'</svg></div>';
+  var wordWrap=pre.firstChild;
   pre.style.transition='none';
-  pre.style.opacity='1';
-  pre.style.clipPath='circle(0px at '+ox+' '+oy+')';
-  void pre.offsetWidth;
-  requestAnimationFrame(function(){
-    pre.style.transition='clip-path .42s cubic-bezier(.22,1,.36,1)';
+  if(alreadyCovered){
     pre.style.clipPath='circle(150vmax at '+ox+' '+oy+')';
-  });
-  setTimeout(function(){if(mid)mid()},400);
+    document.documentElement.classList.remove('pw-direct-open');
+    if(mid)mid();
+  }else{
+    pre.style.clipPath='circle(0px at '+ox+' '+oy+')';
+    void pre.offsetWidth;
+    requestAnimationFrame(function(){
+      pre.style.transition='clip-path .36s cubic-bezier(.22,1,.36,1)';
+      pre.style.clipPath='circle(150vmax at '+ox+' '+oy+')';
+    });
+    setTimeout(function(){if(mid)mid()},340);
+  }
   setTimeout(function(){
-    pre.style.transition='opacity .28s ease';
-    pre.style.opacity='0';
-  },960);
+    if(wordWrap){wordWrap.style.opacity='0';wordWrap.style.transform='scale(.96)';}
+  },860);
+  setTimeout(function(){
+    pre.style.transition='clip-path .38s cubic-bezier(.76,0,.24,1)';
+    pre.style.clipPath='circle(0px at '+ox+' '+oy+')';
+  },1040);
   setTimeout(function(){
     pre.style.transition='none';
     pre.style.clipPath='circle(0px at '+ox+' '+oy+')';
-    pre.style.opacity='1';
     pre.innerHTML='';
     if(done)done();
-  },1260);
+  },1430);
 }
 
 function esc(s){var d=document.createElement('div');d.textContent=s==null?'':s;return d.innerHTML}
@@ -75,7 +83,7 @@ function fill(s){
   if(bodyEl)bodyEl.scrollTop=0;
 }
 
-function open(s,origin){
+function open(s,origin,alreadyCovered){
   if(busy||!PW_DATA[s])return;
   if(origin)lastOrigin=origin;
   busy=true;
@@ -90,7 +98,7 @@ function open(s,origin){
     ov.hidden=false;
     document.documentElement.style.overflow='hidden';
     ov.classList.add('is-in');
-  },function(){busy=false});
+  },function(){busy=false},alreadyCovered);
 }
 
 function close(){
@@ -181,7 +189,10 @@ try{
       if(qPanel)qBtn=document.querySelector('[data-tab-btn="'+qPanel.getAttribute('data-tab-panel')+'"]');
     }
     if(qBtn)qBtn.click();
-    open(qOpen,{x:Math.round(window.innerWidth/2),y:Math.round(window.innerHeight/2)});
+    var wx=parseInt(document.documentElement.style.getPropertyValue('--wipe-x'),10);
+    var wy=parseInt(document.documentElement.style.getPropertyValue('--wipe-y'),10);
+    var orig={x:isNaN(wx)?Math.round(window.innerWidth/2):wx,y:isNaN(wy)?Math.round(window.innerHeight/2):wy};
+    open(qOpen,orig,document.documentElement.classList.contains('pw-direct-open'));
   }
 }catch(_){}
 })();
