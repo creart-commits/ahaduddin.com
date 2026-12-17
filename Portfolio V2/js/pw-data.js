@@ -1836,5 +1836,160 @@ var PW_DATA = {
         "p": ""
       }
     ]
+  },
+  "just-ingredients-ai": {
+    "title": "Just Ingredients",
+    "tags": "AI Generation \u00b7 Amazon US",
+    "line": "Twelve approved AI-generated lifestyle, persona, and environment visuals.",
+    "meta": {
+      "format": "AI Generation",
+      "platform": "Amazon US",
+      "timeline": "Production",
+      "count": 12,
+      "about": "Approved AI-generated lifestyle, persona, and product-in-use imagery produced for Just Ingredients across supplement shakers, electrolytes, tooth powder, mouthwash, magnesium, zinc, kids nighttime, and sensitive formula.",
+      "goal": "Create studio-grade lifestyle and environment scenes in production without a traditional location shoot.",
+      "outcome": "12 approved production visuals"
+    },
+    "items": [
+      {
+        "f": "assets/work/just-ingredients-ai/01.jpg",
+        "n": "Image 01 \u00b7 Persona Shaker Sip",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/02.jpg",
+        "n": "Image 02 \u00b7 Environment Tooth Powder Cool Mint",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/03.jpg",
+        "n": "Image 03 \u00b7 In-use Scoop Into Shaker",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/04.jpg",
+        "n": "Image 04 \u00b7 Persona Shaker Pose",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/05.jpg",
+        "n": "Image 05 \u00b7 Environment Electrolyte Kitchen",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/06.jpg",
+        "n": "Image 06 \u00b7 Environment Mouth Wash",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/07.jpg",
+        "n": "Image 07 \u00b7 In-use Home Workout Mix",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/08.jpg",
+        "n": "Image 08 \u00b7 Environment Magnesium Kitchen",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/09.jpg",
+        "n": "Image 09 \u00b7 Nighttime Relax Kids",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/10.jpg",
+        "n": "Image 10 \u00b7 Zinc Lifestyle",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/11.jpg",
+        "n": "Image 11 \u00b7 Mouth Wash Mirror",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/12.jpg",
+        "n": "Image 12 \u00b7 Sensitive Persona",
+        "p": "Approved AI-generated production visual for Just Ingredients."
+      }
+    ]
+  },
+  "lodge-ai": {
+    "title": "Lodge",
+    "tags": "AI Generation \u00b7 Amazon US",
+    "line": "9 approved AI-generated lifestyle and product visuals across mixed ratios.",
+    "meta": {
+      "format": "AI Generation",
+      "platform": "Amazon US",
+      "timeline": "Production",
+      "count": 9,
+      "about": "Approved AI-generated lifestyle, kitchen, and product-in-use imagery for Lodge Cast Iron across multiple aspect ratios.",
+      "goal": "Produce authentic cast-iron cooking and environment scenes in production.",
+      "outcome": "9 approved production visuals"
+    },
+    "items": [
+      {
+        "f": "assets/work/lodge-ai/01.jpg",
+        "n": "Image 01",
+        "p": "Approved AI-generated production visual for Lodge Cast Iron.",
+        "w": 1600,
+        "h": 1288
+      },
+      {
+        "f": "assets/work/lodge-ai/02.jpg",
+        "n": "Image 02",
+        "p": "Approved AI-generated production visual for Lodge Cast Iron.",
+        "w": 1600,
+        "h": 1073
+      },
+      {
+        "f": "assets/work/lodge-ai/03.jpg",
+        "n": "Image 03",
+        "p": "Approved AI-generated production visual for Lodge Cast Iron.",
+        "w": 1600,
+        "h": 873
+      },
+      {
+        "f": "assets/work/lodge-ai/04.jpg",
+        "n": "Image 04",
+        "p": "Approved AI-generated production visual for Lodge Cast Iron.",
+        "w": 1600,
+        "h": 873
+      },
+      {
+        "f": "assets/work/lodge-ai/05.jpg",
+        "n": "Image 05",
+        "p": "Approved AI-generated production visual for Lodge Cast Iron.",
+        "w": 1600,
+        "h": 1073
+      },
+      {
+        "f": "assets/work/lodge-ai/06.jpg",
+        "n": "Image 06",
+        "p": "Approved AI-generated production visual for Lodge Cast Iron.",
+        "w": 1186,
+        "h": 1600
+      },
+      {
+        "f": "assets/work/lodge-ai/07.jpg",
+        "n": "Image 07",
+        "p": "Approved AI-generated production visual for Lodge Cast Iron.",
+        "w": 1074,
+        "h": 1600
+      },
+      {
+        "f": "assets/work/lodge-ai/08.jpg",
+        "n": "Image 08",
+        "p": "Approved AI-generated production visual for Lodge Cast Iron.",
+        "w": 1505,
+        "h": 1600
+      },
+      {
+        "f": "assets/work/lodge-ai/09.jpg",
+        "n": "Image 09",
+        "p": "Approved AI-generated production visual for Lodge Cast Iron.",
+        "w": 1600,
+        "h": 1007
+      }
+    ]
   }
 };

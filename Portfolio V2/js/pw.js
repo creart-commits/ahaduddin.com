@@ -69,10 +69,14 @@ function fill(s){
     +'<div class="pw-facts">'+fact('Format',m.format)+fact('Platform',m.platform)+fact('Timeline',m.timeline)+fact('Assets',m.count+' modules')+'</div>'
     +'<div>'+block('Overview',m.about)+block('Goal',m.goal)+block('Outcome',m.outcome)+'</div>';
   st.innerHTML='';
-  d.items.forEach(function(it){
+  d.items.forEach(function(it,idx){
     var f=document.createElement('figure');
     f.innerHTML='<div class="pw-fig"><img alt="" decoding="async"></div><figcaption><b></b><span></span></figcaption>';
-    var im=f.querySelector('img');im.src='../'+it.f;im.alt=it.n;im.classList.add('ld');
+    var fig=f.querySelector('.pw-fig');
+    if(it.w&&it.h){fig.style.aspectRatio=it.w+' / '+it.h;fig.style.minHeight='0';}
+    var im=f.querySelector('img');
+    im.loading=idx<2?'eager':'lazy';
+    im.src='../'+it.f;im.alt=it.n;im.classList.add('ld');
     f.querySelector('b').textContent=it.n;
     f.querySelector('span').textContent=it.p||'';
     st.appendChild(f);
@@ -204,7 +208,8 @@ try{
     'tab-01':'Some of my recent<br>Amazon Projects',
     'tab-02':'Some of my recent<br>AI &amp; Automation Tools',
     'tab-03':'Some of my recent<br>Branding &amp; Web Projects',
-    'tab-04':'Some of my<br>Pre-AI Archive'
+    'tab-04':'Some of my<br>Pre-AI Archive',
+    'tab-05':'Some of my recent<br>AI Generation Work'
   };
   function sync(id){if(titles[id])h.innerHTML=titles[id];}
   document.addEventListener('click',function(e){
