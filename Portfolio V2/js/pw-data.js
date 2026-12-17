@@ -725,26 +725,6 @@ var PW_DATA = {
       }
     ]
   },
-  "blamblack": {
-    "title": "Blamblack",
-    "tags": "Case Study",
-    "line": "High-contrast typography with the product dead center.",
-    "meta": {
-      "format": "Amazon / Brand System",
-      "platform": "Desktop & Mobile",
-      "count": 1,
-      "about": "High-contrast typography with the product dead center."
-    },
-    "items": [
-      {
-        "f": "assets/work/new/blamblack.jpg",
-        "n": "Blamblack A+ Showcase",
-        "p": "High-contrast typography with the product dead center.",
-        "w": 799,
-        "h": 1600
-      }
-    ]
-  },
   "copy-design": {
     "title": "Copy Design",
     "tags": "Figma plugin \u00b7 Internal tool",
