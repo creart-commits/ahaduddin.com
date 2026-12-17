@@ -1991,5 +1991,91 @@ var PW_DATA = {
         "h": 1007
       }
     ]
+  },
+  "lodge-is": {
+    "title": "Lodge Cast Iron",
+    "tags": "Image stack \u00b7 Amazon US",
+    "line": "Eight images that answer why, how and where to use it.",
+    "meta": {
+      "format": "Image stack",
+      "platform": "Amazon US",
+      "timeline": "Concept",
+      "count": 10,
+      "about": "A concept for the Lodge cast iron skillet image stack: a compliant main image, then value, performance, versatility, size, sustainability, heritage and PFAS-free panels. A lo-fi wireframe sets the emotional connector for each image before the design.",
+      "goal": "Answer every shopper objection in sequence \u2014 why it lasts, how it cooks, and where it works.",
+      "outcome": "10-panel concept & wireframe"
+    },
+    "items": [
+      {
+        "f": "assets/amazon/lodge-is/01.jpg",
+        "n": "Concept overview",
+        "p": "All eight images side by side.",
+        "w": 1600,
+        "h": 935
+      },
+      {
+        "f": "assets/amazon/lodge-is/02.jpg",
+        "n": "Content strategy wireframe",
+        "p": "Lo-fi wireframe with the emotional connector for each image.",
+        "w": 1600,
+        "h": 856
+      },
+      {
+        "f": "assets/amazon/lodge-is/03.jpg",
+        "n": "Image 1 Main image",
+        "p": "Product on a pure white background.",
+        "w": 1600,
+        "h": 1600
+      },
+      {
+        "f": "assets/amazon/lodge-is/04.jpg",
+        "n": "Image 2 Value prop",
+        "p": "Ready to use. Built for life. Why they should care, experience and purpose.",
+        "w": 1600,
+        "h": 1600
+      },
+      {
+        "f": "assets/amazon/lodge-is/05.jpg",
+        "n": "Image 3 Precision heat",
+        "p": "Precision heat, perfect sear. Superior heat retention for restaurant-quality results.",
+        "w": 1600,
+        "h": 1600
+      },
+      {
+        "f": "assets/amazon/lodge-is/06.jpg",
+        "n": "Image 4 One pan, every heat source",
+        "p": "A four-up matrix: grill, oven-safe, campfire, and gas, electric and induction stoves.",
+        "w": 1600,
+        "h": 1600
+      },
+      {
+        "f": "assets/amazon/lodge-is/07.jpg",
+        "n": "Image 5 Size and fit",
+        "p": "Dimensions shown on the product to head off size-related returns.",
+        "w": 1600,
+        "h": 1600
+      },
+      {
+        "f": "assets/amazon/lodge-is/08.jpg",
+        "n": "Image 6 Naturally non-toxic",
+        "p": "Sustainably made, seasoned with 100% natural vegetable oil.",
+        "w": 1600,
+        "h": 1600
+      },
+      {
+        "f": "assets/amazon/lodge-is/09.jpg",
+        "n": "Image 7 Made in the USA since 1896",
+        "p": "Institutional trust, anchored in the brand heritage.",
+        "w": 1600,
+        "h": 1600
+      },
+      {
+        "f": "assets/amazon/lodge-is/10.jpg",
+        "n": "Image 8 PFAS-free",
+        "p": "Naturally PFAS-free. Made to last for generations.",
+        "w": 1600,
+        "h": 1600
+      }
+    ]
   }
 };
