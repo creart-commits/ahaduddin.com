@@ -397,17 +397,10 @@ var PW_DATA = {
     "meta": {
       "format": "Amazon / Brand System",
       "platform": "Desktop & Mobile",
-      "count": 19,
+      "count": 18,
       "about": "Differentiate Alpino\u2019s high-protein peanut butter with bold macro callouts, clean flavor-variant navigation, and lifestyle-led usage moments."
     },
     "items": [
-      {
-        "f": "assets/work/new/alpino-peanut.jpg",
-        "n": "Alpino High Protein Peanut Butter A+",
-        "p": "High Protein Jaggery Peanut Butter A+ module showcase.",
-        "w": 1018,
-        "h": 1600
-      },
       {
         "f": "assets/amazon/alpino/Alpino_Store_Desktop_Full_2x.jpg",
         "n": "Full View",
