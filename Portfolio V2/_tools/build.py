@@ -526,7 +526,7 @@ def build_home():
         {hero_h1}
         <p class="v2-hero-sub">Ahad Uddin &mdash; Senior Designer &amp; Art Director. Brand systems, Amazon creative, and concept-led visual direction.</p>
         <div class="v2-hero-actions">
-          <a class="mod-btn" href="{r}work/#tab-01">Explore Work {ARROW_SVG}</a>
+          <a class="mod-btn" href="{r}work/">Explore Work {ARROW_SVG}</a>
           <a class="mod-btn-sec" href="{r}Ahad_Uddin_Art_Director_CV.pdf" download>Download CV (PDF)</a>
         </div>
         <a class="v2-ad-note" href="{r}work/#tab-01">
