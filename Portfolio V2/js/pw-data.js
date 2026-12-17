@@ -282,12 +282,12 @@ var PW_DATA = {
   "megafood": {
     "title": "MegaFood",
     "tags": "Case Study",
-    "line": "Build immediate warmth and transparency around whole-food nutrition. Farm-to-tablet storytelling and clear benefit badge...",
+    "line": "First India-led Brand Story for MegaFood, turning farm-to-tablet nutrition into clear, scannable cards.",
     "meta": {
       "format": "Amazon / Brand System",
       "platform": "Desktop & Mobile",
       "count": 9,
-      "about": "Build immediate warmth and transparency around whole-food nutrition. Farm-to-tablet storytelling and clear benefit badges turn dense supplement facts into an approachable daily ritual."
+      "about": "First India-led Brand Story for MegaFood, turning dense supplement facts and farm-to-tablet sourcing into clear, scannable cards."
     },
     "items": [
       {
@@ -340,12 +340,12 @@ var PW_DATA = {
   "nak-hair": {
     "title": "NAK Hair",
     "tags": "Case Study",
-    "line": "Elevate salon-grade haircare for Amazon\u2019s beauty aisle\u2014balancing editorial restraint with clear hair-type benefits and r...",
+    "line": "Seven-module Premium A+ for NAK Hair, pairing salon photography with clear hair-type benefits and regimen pairing.",
     "meta": {
       "format": "Amazon / Brand System",
       "platform": "Desktop & Mobile",
       "count": 8,
-      "about": "Elevate salon-grade haircare for Amazon\u2019s beauty aisle\u2014balancing editorial restraint with clear hair-type benefits and regimen pairing to lift basket size."
+      "about": "Seven-module Premium A+ for NAK Hair, pairing salon photography with clear hair-type benefits and regimen pairing."
     },
     "items": [
       {
@@ -787,7 +787,7 @@ var PW_DATA = {
       "format": "Amazon / Brand System",
       "platform": "Desktop & Mobile",
       "count": 44,
-      "about": "Selected creative modules and visual storytelling for khodoi."
+      "about": "Selected identity, packaging, and print work for khodoi."
     },
     "items": [
       {
@@ -1020,7 +1020,7 @@ var PW_DATA = {
       "format": "Amazon / Brand System",
       "platform": "Desktop & Mobile",
       "count": 68,
-      "about": "Selected creative modules and visual storytelling for antawh."
+      "about": "Selected identity, packaging, and storefront work for antawh."
     },
     "items": [
       {
@@ -1373,7 +1373,7 @@ var PW_DATA = {
       "format": "Amazon / Brand System",
       "platform": "Desktop & Mobile",
       "count": 39,
-      "about": "Selected creative modules and visual storytelling for moocnu."
+      "about": "Selected identity and storefront work for moocnu."
     },
     "items": [
       {
@@ -1795,18 +1795,18 @@ var PW_DATA = {
   "addmatrix": {
     "title": "addMatrix",
     "tags": "Case Study",
-    "line": "B2B services architecture with zero fluff and one clear next step.",
+    "line": "Agency website built around clear service pages and direct client inquiries.",
     "meta": {
-      "format": "Product / Brand System",
+      "format": "Web Design",
       "platform": "Desktop & Mobile",
       "count": 1,
-      "about": "B2B services architecture with zero fluff and one clear next step."
+      "about": "Agency website built around clear service pages and direct client inquiries."
     },
     "items": [
       {
         "f": "assets/work/new/addmatrix.jpg",
         "n": "addMatrix Showcase",
-        "p": "B2B services architecture with zero fluff and one clear next step.",
+        "p": "Agency website built around clear service pages and direct client inquiries.",
         "w": 1600,
         "h": 1555
       }
@@ -2056,14 +2056,14 @@ var PW_DATA = {
   "daawat": {
     "title": "Daawat",
     "tags": "A+ Content \u00b7 Amazon IN",
-    "line": "Rich heritage basmati storytelling and biryani kit comparison modules.",
+    "line": "Basmati range and biryani kit comparison modules.",
     "meta": {
       "format": "A+ Content",
       "platform": "Amazon IN",
       "timeline": "Production",
       "count": 1,
       "about": "Amazon A+ content designed for Daawat Basmati Rice and Biryani Kits, pairing appetite appeal with clear product tiering across Extra Long, Original, Lucknowi, and Hyderabadi kits.",
-      "goal": "Elevate shelf presence and differentiate rice grades and biryani kits at a glance.",
+      "goal": "Differentiate rice grades and biryani kits at a glance.",
       "outcome": "Full A+ module sequence"
     },
     "items": [
@@ -2079,14 +2079,14 @@ var PW_DATA = {
   "the-north-face": {
     "title": "The North Face",
     "tags": "A+ Content \u00b7 Amazon",
-    "line": "High-impact outdoor performance storytelling and technical gear modules.",
+    "line": "Technical outdoor gear modules for The North Face.",
     "meta": {
       "format": "A+ Content",
       "platform": "Amazon",
       "timeline": "Concept",
       "count": 1,
-      "about": "Amazon A+ presentation for The North Face, pairing rugged outdoor photography with clear technical callouts and modular hierarchy.",
-      "goal": "Translate alpine performance credibility into a fast-scanning Amazon detail page.",
+      "about": "Amazon A+ presentation for The North Face, pairing outdoor photography with clear technical callouts.",
+      "goal": "Put Summit Series gear specs into a fast-scanning Amazon detail page.",
       "outcome": "A+ concept presentation"
     },
     "items": [
