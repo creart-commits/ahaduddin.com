@@ -236,6 +236,7 @@ try{
   var h=document.querySelector('[data-wk-heading]');
   if(!h)return;
   var titles={
+    'tab-all':'Some of my<br>Selected Work',
     'tab-01':'Some of my recent<br>Amazon Projects',
     'tab-02':'Some of my recent<br>AI &amp; Automation Tools',
     'tab-03':'Some of my recent<br>Branding &amp; Web Projects',
