@@ -87,10 +87,20 @@ function fill(s){
   if(bodyEl)bodyEl.scrollTop=0;
 }
 
-function open(s,origin,alreadyCovered){
+var pushedOpen=false;
+function open(s,origin,alreadyCovered,fromPop){
   if(busy||!PW_DATA[s])return;
   if(origin)lastOrigin=origin;
   busy=true;
+  if(!fromPop&&history.pushState){
+    if(alreadyCovered){
+      pushedOpen=false;
+      history.replaceState({pwOpen:s},'',location.href);
+    }else{
+      pushedOpen=true;
+      history.pushState({pwOpen:s},'','?open='+encodeURIComponent(s)+(location.hash||''));
+    }
+  }
   runCircularPreloader(PW_DATA[s].title,lastOrigin,function(){
     ov.classList.remove('is-closing');
     ov.style.opacity='1';
@@ -105,8 +115,17 @@ function open(s,origin,alreadyCovered){
   },function(){busy=false},alreadyCovered);
 }
 
-function close(){
+function close(fromPop){
   if(busy||ov.hidden)return;
+  if(!fromPop&&pushedOpen){
+    pushedOpen=false;
+    history.back();
+    return;
+  }
+  if(!fromPop&&history.replaceState&&location.search.indexOf('open=')!==-1){
+    history.replaceState(null,'',location.pathname+(location.hash||''));
+  }
+  pushedOpen=false;
   busy=true;
   var cb=ov.querySelector('[data-close]');
   var cr=cb?cb.getBoundingClientRect():{left:window.innerWidth*0.1,top:30,width:60,height:36};
@@ -133,6 +152,7 @@ function go(dir){
   if(busy)return;
   var i=(ORDER.indexOf(curS)+dir+ORDER.length)%ORDER.length;
   var nextSlug=ORDER[i];
+  if(history.replaceState)history.replaceState({pwOpen:nextSlug},'','?open='+encodeURIComponent(nextSlug)+(location.hash||''));
   busy=true;
   ov.classList.remove('is-fadeup','is-fadeup-in');
   fill(nextSlug);
@@ -175,6 +195,17 @@ document.addEventListener('click',function(e){
   else if(e.target.closest('[data-next]')){e.preventDefault();e.stopPropagation();go(1);}
   else if(e.target.closest('[data-prev]')){e.preventDefault();e.stopPropagation();go(-1);}
 },true);
+
+addEventListener('popstate',function(e){
+  var stOpen=e.state&&e.state.pwOpen;
+  if(!ov.hidden&&!stOpen){
+    pushedOpen=false;
+    close(true);
+  }else if(ov.hidden&&stOpen&&PW_DATA[stOpen]){
+    pushedOpen=true;
+    open(stOpen,null,false,true);
+  }
+});
 
 addEventListener('keydown',function(e){
   if(ov.hidden)return;
