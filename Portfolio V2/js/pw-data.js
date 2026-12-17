@@ -397,10 +397,17 @@ var PW_DATA = {
     "meta": {
       "format": "Amazon / Brand System",
       "platform": "Desktop & Mobile",
-      "count": 18,
+      "count": 19,
       "about": "Differentiate Alpino\u2019s high-protein peanut butter with bold macro callouts, clean flavor-variant navigation, and lifestyle-led usage moments."
     },
     "items": [
+      {
+        "f": "assets/work/new/alpino-peanut.jpg",
+        "n": "Alpino High Protein Peanut Butter A+",
+        "p": "High Protein Jaggery Peanut Butter A+ module showcase.",
+        "w": 1018,
+        "h": 1600
+      },
       {
         "f": "assets/amazon/alpino/Alpino_Store_Desktop_Full_2x.jpg",
         "n": "Full View",
@@ -543,10 +550,17 @@ var PW_DATA = {
     "meta": {
       "format": "Amazon / Brand System",
       "platform": "Desktop & Mobile",
-      "count": 5,
+      "count": 6,
       "about": "Capture D2C skincare energy inside a structured marketplace grid\u2014highlighting active percentages, skin-concern targeting, and before/after clarity."
     },
     "items": [
+      {
+        "f": "assets/work/new/foxtale.jpg",
+        "n": "Foxtale Showcase",
+        "p": "Featured Foxtale visual presentation.",
+        "w": 1443,
+        "h": 1500
+      },
       {
         "f": "assets/amazon/foxtale/Foxtale_Store_Desktop_Full_2x.jpg",
         "n": "Full View",
@@ -690,9 +704,11 @@ var PW_DATA = {
     },
     "items": [
       {
-        "f": "assets/images/shishu.jpg",
-        "n": "Live marketplace layout",
-        "p": ""
+        "f": "assets/work/new/shishu.jpg",
+        "n": "Shishu A+ Showcase",
+        "p": "Warm, gentle baby-care aisles built for tired parents\u2014pairing soft pastel hierarchy, clear safety callouts, and calm vis...",
+        "w": 1489,
+        "h": 1600
       }
     ]
   },
@@ -708,9 +724,11 @@ var PW_DATA = {
     },
     "items": [
       {
-        "f": "assets/images/ethora.jpg",
-        "n": "Live marketplace layout",
-        "p": ""
+        "f": "assets/work/new/ethora.jpg",
+        "n": "Ethora Storefront Showcase",
+        "p": "Quiet visual breathing room in a loud marketplace.",
+        "w": 1600,
+        "h": 1585
       }
     ]
   },
@@ -726,9 +744,11 @@ var PW_DATA = {
     },
     "items": [
       {
-        "f": "assets/images/blamblack.jpg",
-        "n": "Live marketplace layout",
-        "p": ""
+        "f": "assets/work/new/blamblack.jpg",
+        "n": "Blamblack A+ Showcase",
+        "p": "High-contrast typography with the product dead center.",
+        "w": 799,
+        "h": 1600
       }
     ]
   },
@@ -1704,24 +1724,23 @@ var PW_DATA = {
     "meta": {
       "format": "Product / Brand System",
       "platform": "Desktop & Mobile",
-      "count": 3,
+      "count": 2,
       "about": "High-energy snack storefront built for fast mobile browsing."
     },
     "items": [
       {
-        "f": "assets/images/eatanytime.jpg",
-        "n": "Eat Anytime",
-        "p": ""
+        "f": "assets/work/new/eat-anytime-mockup.jpg",
+        "n": "Mockup",
+        "p": "Eat Anytime storefront & web presentation mockup.",
+        "w": 1557,
+        "h": 1600
       },
       {
-        "f": "assets/images/turet.jpg",
-        "n": "Eat Anytime",
-        "p": ""
-      },
-      {
-        "f": "assets/images/addmatrix.jpg",
-        "n": "Eat Anytime",
-        "p": ""
+        "f": "assets/work/new/eat-anytime-full.jpg",
+        "n": "Full Page",
+        "p": "Complete Eat Anytime e-commerce storefront layout.",
+        "w": 700,
+        "h": 1600
       }
     ]
   },
@@ -1732,24 +1751,23 @@ var PW_DATA = {
     "meta": {
       "format": "Product / Brand System",
       "platform": "Desktop & Mobile",
-      "count": 3,
+      "count": 2,
       "about": "Dense technical specs translated into calm, scannable blocks."
     },
     "items": [
       {
-        "f": "assets/images/electronify.jpg",
-        "n": "Electronify",
-        "p": ""
+        "f": "assets/work/new/electronify-mockup.jpg",
+        "n": "Mockup",
+        "p": "Electronify storefront & web presentation mockup.",
+        "w": 1500,
+        "h": 1600
       },
       {
-        "f": "assets/images/drygoods.jpg",
-        "n": "Electronify",
-        "p": ""
-      },
-      {
-        "f": "assets/images/foxtale.jpg",
-        "n": "Electronify",
-        "p": ""
+        "f": "assets/work/new/electronify-full.jpg",
+        "n": "Full Page",
+        "p": "Complete Electronify audio e-commerce storefront layout.",
+        "w": 644,
+        "h": 1600
       }
     ]
   },
@@ -1760,24 +1778,16 @@ var PW_DATA = {
     "meta": {
       "format": "Product / Brand System",
       "platform": "Desktop & Mobile",
-      "count": 3,
+      "count": 1,
       "about": "Expressive colour locked inside a disciplined Swiss grid."
     },
     "items": [
       {
-        "f": "assets/images/ofsign.jpg",
-        "n": "Ofsign",
-        "p": ""
-      },
-      {
-        "f": "assets/images/electronify.jpg",
-        "n": "Ofsign",
-        "p": ""
-      },
-      {
-        "f": "assets/images/drygoods.jpg",
-        "n": "Ofsign",
-        "p": ""
+        "f": "assets/work/new/ofsign.jpg",
+        "n": "Ofsign Showcase",
+        "p": "Expressive colour locked inside a disciplined Swiss grid.",
+        "w": 1600,
+        "h": 1575
       }
     ]
   },
@@ -1816,24 +1826,16 @@ var PW_DATA = {
     "meta": {
       "format": "Product / Brand System",
       "platform": "Desktop & Mobile",
-      "count": 3,
+      "count": 1,
       "about": "B2B services architecture with zero fluff and one clear next step."
     },
     "items": [
       {
-        "f": "assets/images/addmatrix.jpg",
-        "n": "addMatrix",
-        "p": ""
-      },
-      {
-        "f": "assets/images/ofsign.jpg",
-        "n": "addMatrix",
-        "p": ""
-      },
-      {
-        "f": "assets/images/electronify.jpg",
-        "n": "addMatrix",
-        "p": ""
+        "f": "assets/work/new/addmatrix.jpg",
+        "n": "addMatrix Showcase",
+        "p": "B2B services architecture with zero fluff and one clear next step.",
+        "w": 1600,
+        "h": 1555
       }
     ]
   },
@@ -2074,6 +2076,52 @@ var PW_DATA = {
         "n": "Image 8 PFAS-free",
         "p": "Naturally PFAS-free. Made to last for generations.",
         "w": 1600,
+        "h": 1600
+      }
+    ]
+  },
+  "daawat": {
+    "title": "Daawat",
+    "tags": "A+ Content \u00b7 Amazon IN",
+    "line": "Rich heritage basmati storytelling and biryani kit comparison modules.",
+    "meta": {
+      "format": "A+ Content",
+      "platform": "Amazon IN",
+      "timeline": "Production",
+      "count": 1,
+      "about": "Amazon A+ content designed for Daawat Basmati Rice and Biryani Kits, pairing appetite appeal with clear product tiering across Extra Long, Original, Lucknowi, and Hyderabadi kits.",
+      "goal": "Elevate shelf presence and differentiate rice grades and biryani kits at a glance.",
+      "outcome": "Full A+ module sequence"
+    },
+    "items": [
+      {
+        "f": "assets/work/new/daawat.jpg",
+        "n": "Daawat A+ Content",
+        "p": "Complete Amazon A+ sequence for Daawat Basmati Rice & Biryani Kits.",
+        "w": 803,
+        "h": 1600
+      }
+    ]
+  },
+  "the-north-face": {
+    "title": "The North Face",
+    "tags": "A+ Content \u00b7 Amazon",
+    "line": "High-impact outdoor performance storytelling and technical gear modules.",
+    "meta": {
+      "format": "A+ Content",
+      "platform": "Amazon",
+      "timeline": "Concept",
+      "count": 1,
+      "about": "Amazon A+ presentation for The North Face, pairing rugged outdoor photography with clear technical callouts and modular hierarchy.",
+      "goal": "Translate alpine performance credibility into a fast-scanning Amazon detail page.",
+      "outcome": "A+ concept presentation"
+    },
+    "items": [
+      {
+        "f": "assets/work/new/the-north-face.jpg",
+        "n": "The North Face A+ Showcase",
+        "p": "Complete Amazon A+ presentation for The North Face.",
+        "w": 568,
         "h": 1600
       }
     ]
