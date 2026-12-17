@@ -869,3 +869,182 @@ requestAnimationFrame(tick);
     track.getAnimations().forEach(function(a){a.playbackRate=1});
   });
 })();
+
+/* ---------- Dotted Hills, Pine Trees & Walking Deer Horizon ---------- */
+(function(){
+  var cv = document.getElementById('v2-horizon-cv');
+  if (!cv) return;
+  var ctx = cv.getContext('2d');
+  var box = cv.parentElement;
+  var W = 0, H = 0, dpr = 1;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var active = false;
+  var raf = 0;
+
+  function resize(){
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = box.clientWidth || window.innerWidth;
+    H = box.clientHeight || 150;
+    cv.width = Math.round(W * dpr);
+    cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  function hillY(layer, x){
+    var nx = x / Math.max(W, 1);
+    if (layer === 0) return H * (0.56 - 0.16 * Math.sin(nx * 3.1 - 0.3) - 0.06 * Math.cos(nx * 6.4));
+    if (layer === 1) return H * (0.64 - 0.11 * Math.sin(nx * 2.5 + 1.1) - 0.05 * Math.sin(nx * 5.2));
+    return H * (0.72 + 0.10 * Math.sin(nx * 3.3 - 0.2) + 0.03 * Math.cos(nx * 7.1));
+  }
+
+  function drawPine(x, baseY, s, alpha, isLight){
+    ctx.fillStyle = isLight ? 'rgba(20,20,22,' + alpha + ')' : 'rgba(255,255,255,' + alpha + ')';
+    var tiers = 3;
+    for (var t = 0; t < tiers; t++){
+      var ty = baseY - (t * 4.5 + 2) * s;
+      var hw = (5.8 - t * 1.4) * s;
+      var th = 5.5 * s;
+      for (var row = 0; row <= th; row += 1.8){
+        var frac = row / th;
+        var span = hw * (1 - frac);
+        for (var dx = -span; dx <= span; dx += 2){
+          ctx.fillRect(Math.round(x + dx), Math.round(ty - row), 1.4, 1.4);
+        }
+      }
+    }
+    ctx.fillRect(Math.round(x - 0.7), Math.round(baseY - 2 * s), 1.4, 2.5 * s);
+  }
+
+  var trees = [
+    { layer: 1, t: 0.05, s: 0.9 },
+    { layer: 2, t: 0.11, s: 1.05 },
+    { layer: 1, t: 0.18, s: 0.85 },
+    { layer: 1, t: 0.26, s: 1.0 },
+    { layer: 0, t: 0.35, s: 0.85 },
+    { layer: 1, t: 0.44, s: 1.0 },
+    { layer: 0, t: 0.53, s: 0.95 },
+    { layer: 1, t: 0.63, s: 1.1 },
+    { layer: 0, t: 0.72, s: 0.9 },
+    { layer: 1, t: 0.80, s: 0.95 },
+    { layer: 0, t: 0.89, s: 0.88 },
+    { layer: 1, t: 0.95, s: 1.0 }
+  ];
+
+  // Pixel-dot deer sprite (13x11 grid) with two-frame leg stride
+  var deerFrames = [
+    [
+      '         ## #',
+      '         ### ',
+      '         #   ',
+      '  #######    ',
+      ' #########   ',
+      ' #########   ',
+      '  ##   ##    ',
+      '  #     #    ',
+      ' #       #   ',
+      ' #        #  '
+    ],
+    [
+      '         ## #',
+      '         ### ',
+      '         #   ',
+      '  #######    ',
+      ' #########   ',
+      ' #########   ',
+      '  ##   ##    ',
+      '   #   #     ',
+      '   #   #     ',
+      '  #     #    '
+    ]
+  ];
+
+  function drawDeer(x, baseY, slope, frameIdx, isLight){
+    var sprite = deerFrames[frameIdx];
+    var px = 1.65;
+    ctx.save();
+    ctx.translate(x, baseY);
+    ctx.rotate(Math.atan(slope) * 0.7);
+    ctx.fillStyle = isLight ? 'rgba(15,15,17,0.92)' : 'rgba(253,249,249,0.95)';
+    var rows = sprite.length;
+    var cols = sprite[0].length;
+    for (var r = 0; r < rows; r++){
+      var line = sprite[r];
+      for (var c = 0; c < cols; c++){
+        if (line[c] === '#'){
+          ctx.fillRect((c - cols * 0.5) * px, (r - rows) * px, px - 0.25, px - 0.25);
+        }
+      }
+    }
+    ctx.restore();
+  }
+
+  var deerX = 0.78;
+  var lastTime = 0;
+
+  function render(now){
+    if (!lastTime) lastTime = now;
+    var dt = Math.min(0.05, (now - lastTime) / 1000);
+    lastTime = now;
+    if (!reduce && active){
+      deerX += dt * 0.022;
+      if (deerX > 1.06) deerX = -0.06;
+    }
+
+    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+    ctx.clearRect(0, 0, W, H);
+
+    // 3 dotted hills
+    var opacities = [0.22, 0.30, 0.42];
+    for (var l = 0; l < 3; l++){
+      ctx.fillStyle = isLight ? 'rgba(20,20,22,' + opacities[l] + ')' : 'rgba(255,255,255,' + opacities[l] + ')';
+      for (var x = 0; x < W; x += 4.5){
+        var y = hillY(l, x);
+        ctx.fillRect(x, y, 1.5, 1.5);
+      }
+    }
+
+    // Dotted pine trees
+    for (var i = 0; i < trees.length; i++){
+      var tr = trees[i];
+      var tx = tr.t * W;
+      var ty = hillY(tr.layer, tx);
+      drawPine(tx, ty, tr.s, tr.layer === 0 ? 0.24 : 0.34, isLight);
+    }
+
+    // Dashed horizon baseline
+    ctx.fillStyle = isLight ? 'rgba(0,0,0,0.12)' : 'rgba(255,255,255,0.10)';
+    for (var bx = 0; bx < W; bx += 14){
+      ctx.fillRect(bx, H - 10, 6, 1);
+    }
+
+    // Walking dotted deer on front hill
+    var dx = deerX * W;
+    var dy = hillY(2, dx);
+    var slope = (hillY(2, dx + 4) - hillY(2, dx - 4)) / 8;
+    var frameIdx = reduce ? 0 : Math.floor(now / 260) % 2;
+    drawDeer(dx, dy, slope, frameIdx, isLight);
+
+    if (active && !reduce){
+      raf = requestAnimationFrame(render);
+    }
+  }
+
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      active = entries[0].isIntersecting;
+      if (active){
+        lastTime = 0;
+        if (!raf) raf = requestAnimationFrame(function loop(t){ raf = 0; render(t); });
+      } else if (raf){
+        cancelAnimationFrame(raf);
+        raf = 0;
+      }
+    }, { threshold: 0.01 });
+    io.observe(box);
+  } else {
+    active = true;
+    requestAnimationFrame(render);
+  }
+})();
