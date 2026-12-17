@@ -187,8 +187,6 @@ img,svg{display:block;max-width:100%}
 .v2-vw-line{display:inline-flex;align-items:baseline;justify-content:center;white-space:nowrap}
 .v2-vw-ch{display:inline-block;will-change:font-variation-settings}
 .v2-vw-space{display:inline-block;width:.22em}
-.v2-vw-script{display:inline-flex;align-items:baseline;font-family:'Smooch',cursive;font-weight:400;text-transform:none;letter-spacing:.01em;font-size:1.12em;line-height:.85;padding:0 .04em}
-.v2-vw-script .v2-vw-ch{font-variation-settings:normal}
 .v2-hero-sub{margin-top:28px;max-width:48ch;font-size:15.5px;line-height:1.55;color:var(--muted)}
 .v2-hero-actions{margin-top:24px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
 .v2-portrait-wrap{position:relative;width:min(340px,78vw);aspect-ratio:1/1;margin-top:clamp(34px,4.5vw,56px);display:grid;place-items:center}
