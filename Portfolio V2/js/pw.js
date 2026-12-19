@@ -6,7 +6,7 @@ var pn=ov.querySelector('[data-ov-panel]'),bodyEl=ov.querySelector('.pw-ov__body
 
 // Circular click-origin preloader with exact multi-pass ink-stroke SVG animation
 var pre=document.createElement('div');
-pre.style.cssText='position:fixed;inset:0;z-index:3000;background:#0f0f0f;display:grid;place-items:center;pointer-events:none;clip-path:circle(0px at 50% 50%);will-change:clip-path;';
+pre.style.cssText='position:fixed;inset:0;z-index:3000;background:#161618;display:grid;place-items:center;pointer-events:none;clip-path:circle(0px at 50% 50%);will-change:clip-path;';
 document.body.appendChild(pre);
 
 function runCircularPreloader(name,origin,mid,onReveal,done,alreadyCovered){
@@ -47,12 +47,12 @@ function runCircularPreloader(name,origin,mid,onReveal,done,alreadyCovered){
     if(wordWrap){wordWrap.style.opacity='0';wordWrap.style.transform='scale(.96)';}
   },860);
   setTimeout(function(){
-    if(onReveal)onReveal();
-  },940);
-  setTimeout(function(){
     pre.style.transition='clip-path .52s cubic-bezier(.76,0,.24,1)';
     pre.style.clipPath='circle(0px at '+ox+' '+oy+')';
   },1060);
+  setTimeout(function(){
+    if(onReveal)onReveal();
+  },1260);
   setTimeout(function(){
     pre.style.transition='none';
     pre.style.clipPath='circle(0px at '+ox+' '+oy+')';
