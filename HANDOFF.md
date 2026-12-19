@@ -114,3 +114,14 @@
   - Created `Portfolio V2/work/ai-all-images/index.html` combining all 39 AI-generated images (18 new + 12 Just Ingredients + 9 Lodge) in a responsive masonry grid with lightbox zoom, added **All Images** at the top of **AI Generation** (`tab-05` in `Portfolio V2/work/index.html`), and added `ai-all-images` to `Portfolio V2/js/pw-data.js`.
 - **Verification:** Verified on `http://localhost:8088/work/#tab-05`, `http://localhost:8088/work/ai-all-images/` (39/39 images, 0 failed requests), and `http://localhost:8088/work/vital-nutrients/` (0 failed requests, WebP A+ rendered).
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Added 14 New Projects (Folders 19–32, Optimized WebP)
+- **Changed:**
+  - Converted 277.1 MB of lossless WebPs from `PortfolioData/19–32` → **17.74 MB** web-optimized lossy WebP (`quality=85`, max width `1900px`) under `Portfolio V2/assets/amazon/` and `Portfolio V2/assets/work/animals-ai/` (deduplicated identical `Animals-AI-04.webp`).
+  - Added **Animals AI** (`Portfolio V2/work/animals-ai/`) under **AI Generation** (`tab-05`) and added its 3 visuals to **All Images** (`Portfolio V2/work/ai-all-images/`, now **42 images** total).
+  - Added 12 new **Amazon & E-Com** (`tab-01`) project pages: `zyliss-image-stack`, `wilton-image-stack`, `wilton-aplus`, `wilton-brand-story`, `wahl-aplus`, `petsafe-brand-story`, `superfeet-image-stack`, `solsprings-aplus`, `gardena-aplus`, `great-lakes-wellness`, `natures-best`, and `thriveon-storefront`.
+  - Updated `Portfolio V2/work/superfeet/index.html` with the full 2-part stacked Storefront (`Part-1` + `Part-2`).
+  - Updated `Portfolio V2/work/index.html` and `Portfolio V2/js/pw-data.js`.
+- **Verification:** Verified on localhost (`http://localhost:8088/`) across `/work/#tab-05`, `/work/animals-ai/`, `/work/zyliss-image-stack/`, `/work/superfeet/`, and `/work/thriveon-storefront/` with `0` failed requests.
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
