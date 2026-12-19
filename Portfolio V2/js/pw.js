@@ -72,18 +72,43 @@ function fill(s){
     +'<div class="pw-facts">'+fact('Format',m.format)+fact('Platform',m.platform)+fact('Timeline',m.timeline)+fact('Assets',m.count+' modules')+'</div>'
     +'<div>'+block('Overview',m.about)+block('Goal',m.goal)+block('Outcome',m.outcome)+'</div>';
   st.innerHTML='';
-  d.items.forEach(function(it,idx){
+  function makeFig(it,idx){
     var f=document.createElement('figure');
     f.innerHTML='<div class="pw-fig"><img alt="" decoding="async"></div><figcaption><b></b><span></span></figcaption>';
     var fig=f.querySelector('.pw-fig');
     if(it.w&&it.h){fig.style.aspectRatio=it.w+' / '+it.h;fig.style.minHeight='0';}
     var im=f.querySelector('img');
-    im.loading=idx<2?'eager':'lazy';
+    im.loading=idx<3?'eager':'lazy';
     im.src='../'+it.f;im.alt=it.n;im.classList.add('ld');
     f.querySelector('b').textContent=it.n;
     f.querySelector('span').textContent=it.p||'';
-    st.appendChild(f);
-  });
+    return f;
+  }
+  var lay=d.layout||'';
+  if(lay==='is-2col'&&d.items.length>1){
+    st.appendChild(makeFig(d.items[0],0));
+    var h=document.createElement('div');h.className='pw-sec-lbl';h.textContent='IS Panels';st.appendChild(h);
+    var g=document.createElement('div');g.className='pw-grid-2';
+    d.items.slice(1).forEach(function(it,i){g.appendChild(makeFig(it,i+1));});
+    st.appendChild(g);
+  }else if(lay==='bs-3col'&&d.items.length>2){
+    st.appendChild(makeFig(d.items[0],0));
+    st.appendChild(makeFig(d.items[1],1));
+    var hb=document.createElement('div');hb.className='pw-sec-lbl';hb.textContent='Brand Story Cards';st.appendChild(hb);
+    var gb=document.createElement('div');gb.className='pw-grid-3';
+    d.items.slice(2).forEach(function(it,i){gb.appendChild(makeFig(it,i+2));});
+    st.appendChild(gb);
+  }else if(lay==='seamless'){
+    var gs=document.createElement('div');gs.className='pw-seamless';
+    d.items.forEach(function(it,i){gs.appendChild(makeFig(it,i));});
+    st.appendChild(gs);
+  }else if(lay==='masonry'){
+    var gm=document.createElement('div');gm.className='pw-masonry';
+    d.items.forEach(function(it,i){gm.appendChild(makeFig(it,i));});
+    st.appendChild(gm);
+  }else{
+    d.items.forEach(function(it,idx){st.appendChild(makeFig(it,idx));});
+  }
   num.textContent=String(ORDER.indexOf(s)+1).padStart(2,'0')+' / '+String(ORDER.length).padStart(2,'0');
   st.scrollTop=0;
   info.scrollTop=0;

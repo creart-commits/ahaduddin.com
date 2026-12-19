@@ -147,3 +147,12 @@
   - Updated `Portfolio V2/work/index.html` (`tab-all` **All** tab as well as `tab-01` **Amazon & E-Com**) to lead with `ThriveOn Storefront` → `Solsprings A+` → `PetSafe Brand Story` → `Zyliss Image Stack`.
 - **Verification:** Verified on `http://localhost:8088/` (`work/` All tab order, `zyliss-image-stack` left metadata + `IS Panels` + edge-to-edge 2×2 cards, `wilton-brand-story` left metadata + edge-to-edge 3×3 cards).
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Overlay Grids (`pw.js`) for Left Bar + 2×2 / 3×3 / Seamless / Masonry
+- **Changed:**
+  - `Portfolio V2/js/pw.js` (`?v=35`) & `Portfolio V2/css/style.css` (`?v=96`): Updated `fill(s)` to render `is-2col` (`IS Panels` + `.pw-grid-2`), `bs-3col` (`Brand Story Cards` + `.pw-grid-3`), `seamless` (`.pw-seamless` 0px stack), and `masonry` (`.pw-masonry`) inside the right-hand overlay stack alongside the `.pw-ov__info` left sidebar.
+  - `Portfolio V2/js/pw-data.js` (`?v=15`): Added `layout` tags to all 14 new projects, `superfeet` (2-part storefront), `ai-all-images` (42 visuals), and `animals-ai`; deduplicated `01` on `great-lakes-wellness`, `superfeet-image-stack`, `natures-best`, and `wilton-aplus`.
+  - Updated cache-bust query params in `Portfolio V2/work/index.html`.
+- **Verification:** Verified on `http://localhost:8088/work/` clicking `Zyliss Image Stack` (`?open=zyliss-image-stack`: left bar + `IS Panels` + 2-col 8 items) and `?open=wilton-brand-story` (left bar + 3-col 12 items).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
