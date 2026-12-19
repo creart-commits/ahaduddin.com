@@ -125,3 +125,15 @@
   - Updated `Portfolio V2/work/index.html` and `Portfolio V2/js/pw-data.js`.
 - **Verification:** Verified on localhost (`http://localhost:8088/`) across `/work/#tab-05`, `/work/animals-ai/`, `/work/zyliss-image-stack/`, `/work/superfeet/`, and `/work/thriveon-storefront/` with `0` failed requests.
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Layout Grids, Seamless Wilton A+, ThriveOn Storefront & Work Order
+- **Changed:**
+  - `Portfolio V2/css/style.css` (`?v=94`): Added `.v2-mod-grid--2col` (2×2 grid for Image Stacks), `.v2-mod-grid--3col` (3×3 grid for Brand Stories), and `.v2-seamless-stack` (0px-gap seamless module stack).
+  - Updated all Image Stack pages (`zyliss-image-stack`, `wilton-image-stack`, `superfeet-image-stack`, `great-lakes-wellness`, `natures-best`) to use the 2×2 grid after the single main hero/overview (removed duplicate `GLW-IS-01` from the grid).
+  - Updated `wilton-aplus` to render all 4 modules seamlessly with `0px` separation.
+  - Updated Brand Story pages (`wilton-brand-story`, `petsafe-brand-story`) to render Overview + Background at top followed by a 3×3 grid for single cards.
+  - Converted updated ThriveOn storefront image to lossless WebP in `PortfolioData/32-ThriveOn-Storefront/ThriveOn-Storefront-Desktop.webp` and web-optimized WebP in `Portfolio V2/assets/amazon/thriveon-storefront/ThriveOn-Storefront-Desktop.webp`.
+  - Reordered `Portfolio V2/work/index.html` (`tab-01`) to start with: `ThriveOn Storefront` → `Solsprings A+` → `PetSafe Brand Story` → `Zyliss Image Stack`, followed by the rest.
+- **Verification:** Verified all 6 checks on `http://localhost:8088/` (`work/#tab-01` order, `zyliss-image-stack` 2-col, `wilton-aplus` 0px seamless stack, `wilton-brand-story` 3-col, `great-lakes-wellness` 1 hero + 7 cards, `thriveon-storefront` 0 failed requests).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
