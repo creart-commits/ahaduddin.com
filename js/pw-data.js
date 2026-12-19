@@ -1624,6 +1624,34 @@ var PW_DATA = {
       }
     ]
   },
+  "amazon-variation-builder": {
+  "title": "Amazon Variation Builder",
+  "tags": "AI & Automations",
+  "line": "Intakes blank Seller Central templates and SKU lists to build upload-ready bulk listing sheets in minutes, saving hours of manual spreadsheet work.",
+  "meta": {
+    "format": "Desktop / Web Automation Tool",
+    "platform": "Seller Central Bulk Sheets",
+    "count": 3,
+    "about": "Intakes blank Amazon inventory templates, SKU lists, or raw packaging/spreadsheet files via Freeform OCR and outputs validated, upload-ready bulk listing sheets."
+  },
+  "items": [
+    {
+      "f": "assets/work/amazon-variation-builder/01-build-families.png",
+      "n": "Build Families",
+      "p": ""
+    },
+    {
+      "f": "assets/work/amazon-variation-builder/02-freeform.png",
+      "n": "Freeform OCR",
+      "p": ""
+    },
+    {
+      "f": "assets/work/amazon-variation-builder/03-assistant.png",
+      "n": "Workspace & Assistant",
+      "p": ""
+    }
+  ]
+},
   "aplus-compliance-checker": {
     "title": "A+ Compliance Checker",
     "tags": "Case Study",
