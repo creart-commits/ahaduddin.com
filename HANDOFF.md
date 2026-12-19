@@ -137,3 +137,13 @@
   - Reordered `Portfolio V2/work/index.html` (`tab-01`) to start with: `ThriveOn Storefront` → `Solsprings A+` → `PetSafe Brand Story` → `Zyliss Image Stack`, followed by the rest.
 - **Verification:** Verified all 6 checks on `http://localhost:8088/` (`work/#tab-01` order, `zyliss-image-stack` 2-col, `wilton-aplus` 0px seamless stack, `wilton-brand-story` 3-col, `great-lakes-wellness` 1 hero + 7 cards, `thriveon-storefront` 0 failed requests).
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Left Project Data Split Layout, Edge-to-Edge 2×2/3×3 Cards, IS Panels & All Tab Order
+- **Changed:**
+  - `Portfolio V2/css/style.css` (`?v=95`): Removed `.55fr` second column and `16px` padding from `.v2-mod-card` inside `.v2-mod-grid--2col` and `.v2-mod-grid--3col` so images fit edge-to-edge with zero empty right strip.
+  - Updated all 14 project pages (`zyliss-image-stack`, `wilton-image-stack`, `superfeet-image-stack`, `great-lakes-wellness`, `natures-best`, `wilton-aplus`, `wahl-aplus`, `wilton-brand-story`, `petsafe-brand-story`, `solsprings-aplus`, `gardena-aplus`, `vital-nutrients`, `thriveon-storefront`, `superfeet`) to use `.v2-case-story` with `.v2-case-sticky` project metadata on the left and visuals/grids on the right.
+  - Renamed Image Stack grid headings to **IS Panels** (and Brand Story grid headings to **Brand Story Cards**).
+  - Updated `Portfolio V2/work/index.html` (`tab-all` **All** tab as well as `tab-01` **Amazon & E-Com**) to lead with `ThriveOn Storefront` → `Solsprings A+` → `PetSafe Brand Story` → `Zyliss Image Stack`.
+- **Verification:** Verified on `http://localhost:8088/` (`work/` All tab order, `zyliss-image-stack` left metadata + `IS Panels` + edge-to-edge 2×2 cards, `wilton-brand-story` left metadata + edge-to-edge 3×3 cards).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
