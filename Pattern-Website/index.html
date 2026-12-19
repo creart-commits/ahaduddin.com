@@ -1224,23 +1224,20 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.hidden&&!gallery
 
 <script id="pattern-return-sync">
   (function () {
-    var params = new URLSearchParams(location.search);
-    var ret = params.get("return");
-    if (ret && /^https?:\/\//i.test(ret)) {
-      try { sessionStorage.setItem("patternReturnUrl", ret); } catch (_) {}
-    } else {
-      try { ret = sessionStorage.getItem("patternReturnUrl"); } catch (_) {}
-    }
-    if (!ret && document.referrer) {
+    var ret = "";
+    if (document.referrer) {
       try {
         var u = new URL(document.referrer);
         if (u.hostname === "localhost" || u.hostname === "127.0.0.1" || u.hostname.endsWith("ahaduddin.com")) {
-          if (u.pathname.indexOf("/rep/exp1") !== -1) {
-            u.searchParams.set("skipIntro", "1");
+          if (u.hostname !== location.hostname || u.port !== location.port) {
+            ret = u.origin + u.pathname;
+            try { sessionStorage.setItem("patternReturnUrl", ret); } catch (_) {}
           }
-          ret = u.href;
         }
       } catch (_) {}
+    }
+    if (!ret) {
+      try { ret = sessionStorage.getItem("patternReturnUrl") || ""; } catch (_) {}
     }
     var target = ret || "https://ahaduddin.com/";
     window.__patternBackUrl = target;
@@ -1257,7 +1254,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.hidden&&!gallery
     }
     window.addEventListener("scroll", syncCompact, { passive: true });
     syncCompact();
-
   })();
 </script>
 

@@ -3,9 +3,17 @@
 <head>
   <base href="../../">
   <script>
-    window.__exp1SkipIntro = new URLSearchParams(location.search).get("skipIntro") === "1";
-    window.__exp1DeferFirstWave = !window.__exp1SkipIntro;
-    if (window.__exp1SkipIntro) document.documentElement.classList.add("exp1-skip");
+    (function () {
+      var ref = document.referrer || "";
+      var fromPattern = /pattern\.ahaduddin\.com|localhost:8089|127\.0\.0\.1:8089/i.test(ref);
+      var hasParam = new URLSearchParams(location.search).get("skipIntro") === "1";
+      window.__exp1SkipIntro = fromPattern || hasParam;
+      window.__exp1DeferFirstWave = !window.__exp1SkipIntro;
+      if (window.__exp1SkipIntro) document.documentElement.classList.add("exp1-skip");
+      if (hasParam && history.replaceState) {
+        history.replaceState(null, "", location.pathname + location.hash);
+      }
+    })();
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -398,7 +406,7 @@
         <p class="v2-hero-sub">Eight years of Amazon storefronts, brand identities, and tools that save teams hours.</p>
         <div class="v2-hero-actions">
           <a class="mod-btn" href="work/">Explore Work <span class="mod-btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></span></a>
-          <a id="exp1HeroPill" class="exp1-hero-pill" href="https://pattern.ahaduddin.com/">
+          <a id="exp1HeroPill" class="exp1-hero-pill" href="https://pattern.ahaduddin.com/" referrerpolicy="unsafe-url">
             <img src="assets/images/ahad.jpg" alt="Ahad Uddin">
             <span>Explore Two Years at <em>Pattern</em> here</span>
           </a>
@@ -675,8 +683,7 @@
 
     const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
     const patternBase = isLocal ? "http://localhost:8089/" : "https://pattern.ahaduddin.com/";
-    const returnUrl = location.origin + location.pathname + "?skipIntro=1";
-    heroPill.href = patternBase + "?return=" + encodeURIComponent(returnUrl);
+    heroPill.href = patternBase;
 
     if (window.__exp1SkipIntro) {
       patRoot.classList.add("is-done");
@@ -750,7 +757,7 @@
       }
 
       requestAnimationFrame(frame);
-    }, 1150);
+    }, 2150);
   })();
 </script>
 
