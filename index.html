@@ -1,6 +1,19 @@
 <!doctype html>
 <html lang="en" class="no-js" data-theme="dark">
 <head>
+  <script>
+    (function () {
+      var ref = document.referrer || "";
+      var fromPattern = /pattern\.ahaduddin\.com|localhost:8089|127\.0\.0\.1:8089/i.test(ref);
+      var hasParam = new URLSearchParams(location.search).get("skipIntro") === "1";
+      window.__exp1SkipIntro = fromPattern || hasParam;
+      window.__exp1DeferFirstWave = !window.__exp1SkipIntro;
+      if (window.__exp1SkipIntro) document.documentElement.classList.add("exp1-skip");
+      if (hasParam && history.replaceState) {
+        history.replaceState(null, "", location.pathname + location.hash);
+      }
+    })();
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Ahad Uddin — Senior Designer &amp; Art Director</title>
@@ -21,28 +34,340 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400..900&family=Caveat:wght@500;600&family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@500;600&family=Smooch&display=swap">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css?v=93">
+
+
+<style id="exp1-fast-css">
+  :root {
+    --mint: #009BFF;
+    --ink: #f2f1eb;
+    --mut: #aaaead;
+    --rim: clamp(12px, 1.5vw, 22px);
+    --pad: clamp(18px, 3vw, 44px);
+    --paper: #141416;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: clip !important;
+  }
+  html.exp1-skip #pattern-root,
+  html.exp1-skip #exp1BorderRing {
+    display: none !important;
+  }
+  html.exp1-skip #main-root .v2-head {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    transform: none !important;
+  }
+  html.exp1-skip #exp1HeroPill {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+  }
+
+  /* Exact Pattern Opening Overlay (zero heavy DOM/PDF/PW_DATA) */
+  #pattern-root {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    overflow: hidden;
+    background-color: #141416;
+    background-image: radial-gradient(rgba(255,255,255,.075) 1px, transparent 1px);
+    background-size: 6px 6px;
+    color: var(--ink);
+    font-family: "Grandis", "Inter", system-ui, sans-serif;
+    clip-path: inset(0px 0px 0px 0px round 22px);
+    will-change: clip-path, opacity;
+    pointer-events: none;
+  }
+  #pattern-root.is-done {
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none !important;
+  }
+
+  #trim {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 81;
+  }
+  #trim rect {
+    fill: none;
+    stroke: var(--mint);
+    stroke-width: 2;
+    stroke-dasharray: 1000;
+    animation: exp1DrawFrame 1.05s ease-in-out both;
+  }
+  @keyframes exp1DrawFrame {
+    0%   { stroke-dashoffset: 1000; opacity: 1; }
+    75%  { stroke-dashoffset: 0; opacity: 1; }
+    100% { stroke-dashoffset: 0; opacity: 0; }
+  }
+
+  #pattern-root > nav {
+    position: fixed;
+    top: var(--rim);
+    left: var(--rim);
+    right: var(--rim);
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 7;
+    animation: exp1Unveil 0.4s 0.52s both;
+  }
+  #identity {
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 16px 0 5px;
+    border-radius: 999px;
+    border: 1.5px solid transparent;
+    background: linear-gradient(#1b1b20, #1b1b20) padding-box, linear-gradient(110deg, #5938E5 5%, #009BFF 95%) border-box;
+    color: var(--ink);
+    font-size: 15px;
+    letter-spacing: -0.03em;
+    white-space: nowrap;
+  }
+  #identity img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+    filter: grayscale(1);
+  }
+  #identity strong { font-weight: 400; }
+  #identity small {
+    font: 400 13px/1 Arial, sans-serif;
+    color: var(--mint);
+    letter-spacing: -0.015em;
+    padding-left: 10px;
+    border-left: 1px solid #514d68;
+  }
+
+  #introLink {
+    position: absolute;
+    left: 50%;
+    top: calc(var(--rim) + 60px);
+    transform: translateX(-50%);
+    width: 24px;
+    height: calc(50vh - var(--rim) - 135px);
+    min-height: 44px;
+    overflow: visible;
+    animation: exp1Unveil 0.4s 0.52s both;
+  }
+  #introLink .wire {
+    stroke: #a5a8be;
+    stroke-width: 1.6;
+    stroke-dasharray: 2 5;
+    stroke-linecap: round;
+    fill: none;
+  }
+  #introLink .pulse {
+    stroke: var(--mint);
+    stroke-width: 3;
+    fill: none;
+    stroke-dasharray: 9 391;
+    stroke-linecap: round;
+    animation: exp1Flow 2.2s linear infinite;
+  }
+  @keyframes exp1Flow {
+    from { stroke-dashoffset: 0; }
+    to   { stroke-dashoffset: -400; }
+  }
+
+  #headline {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    width: max-content;
+    white-space: nowrap;
+    font-weight: 400;
+    font-size: min(10.85vw, 18vh);
+    line-height: 1.08;
+    letter-spacing: -0.055em;
+    color: var(--ink);
+  }
+  #headline span {
+    display: block;
+    animation: exp1Settle 1.05s cubic-bezier(.22,.72,.2,1) both;
+  }
+  #headline em {
+    font-style: normal;
+    color: var(--mint);
+  }
+  @keyframes exp1Settle {
+    0%   { clip-path: inset(0 100% 0 0); opacity: .15; transform: scale(1.09); }
+    58%  { clip-path: inset(0 0% 0 0);   opacity: 1;   transform: scale(1.09); }
+    100% { clip-path: inset(0 0% 0 0);   opacity: 1;   transform: scale(1); }
+  }
+  @keyframes exp1Unveil {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+  #sub {
+    position: absolute;
+    left: 50%;
+    top: calc(50% + min(6.2vw, 10.5vh));
+    transform: translateX(-50%);
+    margin: 0;
+    white-space: nowrap;
+    font-size: clamp(15px, 1.55vw, 22px);
+    color: var(--mut);
+    letter-spacing: -0.02em;
+    animation: exp1Unveil 0.4s 0.52s both;
+  }
+
+  /* Lightweight morphing border ring + pill label */
+  #exp1BorderRing {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 82;
+    pointer-events: none;
+    border-radius: 22px;
+    border: 1px solid rgba(0, 155, 255, 0);
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    will-change: left, top, width, height, border-radius, border-color, opacity;
+  }
+  #exp1BorderRing.is-done {
+    opacity: 0;
+    visibility: hidden;
+  }
+  #exp1MorphLabel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 18px 0 10px;
+    color: #f4f4f6;
+    font-family: "Grandis", "Inter", system-ui, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    opacity: 0;
+  }
+  #exp1MorphLabel img {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  #exp1MorphLabel em,
+  .exp1-hero-pill em {
+    font-style: normal;
+    color: #009BFF;
+    font-weight: 600;
+  }
+
+  /* Final docked pill right next to Explore Work */
+  .exp1-hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px 10px 10px;
+    border-radius: 999px;
+    background:
+      linear-gradient(#1b1b1f, #1b1b1f) padding-box,
+      linear-gradient(125deg, #009BFF, rgba(255,255,255,0.24), #009BFF) border-box;
+    border: 1px solid transparent;
+    color: #f4f4f6;
+    font-family: "Grandis", "Inter", system-ui, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    text-decoration: none;
+    opacity: 0;
+    transform: scale(0.96);
+    transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+  }
+  .exp1-hero-pill img {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  .exp1-hero-pill.is-docked {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .exp1-hero-pill:hover {
+    box-shadow: 0 8px 26px rgba(0, 155, 255, 0.28);
+    transform: translateY(-1px) scale(1.02);
+  }
+
+  #main-root {
+    position: relative;
+    z-index: 5;
+    background: var(--bg, #0e0e10);
+  }
+  #main-root .v2-head {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  #main-root.is-active .v2-head {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  @media (max-width: 720px) {
+    #headline { font-size: 11vw; }
+    #identity .line { font-size: 13px; }
+    #identity small { font-size: 11px; padding-left: 6px; }
+    .exp1-hero-pill { font-size: 12.5px; padding: 8px 15px 8px 8px; }
+  }
+</style>
+
 </head>
-<body>
-  <div class="ldr" id="pl" aria-hidden="true">
-    <div class="ldr-in">
-      <svg class="ldr-mark" viewBox="0 0 220 170" width="150" height="116">
-        <defs>
-          <text id="ldrMark" x="102" y="130" text-anchor="middle" font-family="'Smooch', cursive" font-size="146">a</text>
-          <path id="ldrPen" pathLength="1000" d="M 134 52 C 106 32, 62 46, 48 84 C 36 116, 54 140, 86 134 C 114 128, 134 98, 142 56 C 132 96, 128 128, 146 132"/>
-          <mask id="ldrM0" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pen"/></mask>
-          <mask id="ldrM1" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p1"/></mask>
-          <mask id="ldrM2" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p2"/></mask>
-          <mask id="ldrM3" maskUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="210"><use href="#ldrPen" class="ldr-pass p3"/></mask>
-        </defs>
-        <use href="#ldrMark" fill="#F5F4F2" mask="url(#ldrM0)"/>
-        <use href="#ldrMark" fill="#f4ff54" mask="url(#ldrM1)"/>
-        <use href="#ldrMark" fill="#3D63FF" mask="url(#ldrM2)"/>
-        <use href="#ldrMark" fill="#f4ff54" mask="url(#ldrM3)"/>
-        <circle class="ldr-dot" cx="154" cy="124" r="8.5"/>
-      </svg>
-      <p class="ldr-t"><span>Hello, I&rsquo;m ahad<b>.</b></span></p>
+<body class="v2-dark">
+
+<div id="pattern-root">
+  <svg id="trim" aria-hidden="true"><rect x="1" y="1" width="99.85%" height="99.8%" rx="22" pathLength="1000"/></svg>
+  <nav aria-label="Profile">
+    <div id="identity">
+      <img alt="" src="assets/images/ahad.jpg">
+      <strong>Ahad Uddin</strong>
+      <small>Senior Designer at Pattern</small>
     </div>
+  </nav>
+  <svg id="introLink" viewBox="0 0 24 200" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="9" y="0" width="6" height="6" fill="#009BFF" rx="1"></rect>
+    <path class="wire" d="M12 6 L12 194"></path>
+    <path class="pulse" d="M12 6 L12 194"></path>
+    <rect x="9" y="194" width="6" height="6" fill="#009BFF" rx="1"></rect>
+  </svg>
+  <h1 id="headline"><span>2 years at <em>Pattern.</em></span></h1>
+  <p id="sub">and we are just getting started.</p>
+</div>
+<div id="exp1BorderRing" aria-hidden="true">
+  <div id="exp1MorphLabel">
+    <img src="assets/images/ahad.jpg" alt="">
+    <span>Explore Two Years at <em>Pattern</em> here</span>
   </div>
+</div>
+<div id="main-root">
+
+
+  
   <div class="v2-grain" aria-hidden="true"></div>
   <header class="v2-head" data-head>
     <div class="v2-pill-nav">
@@ -80,6 +405,10 @@
         <p class="v2-hero-sub">Eight years of Amazon storefronts, brand identities, and tools that save teams hours.</p>
         <div class="v2-hero-actions">
           <a class="mod-btn" href="work/">Explore Work <span class="mod-btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></span></a>
+          <a id="exp1HeroPill" class="exp1-hero-pill" href="https://pattern.ahaduddin.com/" referrerpolicy="unsafe-url">
+            <img src="assets/images/ahad.jpg" alt="Ahad Uddin">
+            <span>Explore Two Years at <em>Pattern</em> here</span>
+          </a>
           <a class="mod-btn-sec" href="Ahad_Uddin_Art_Director_CV.pdf" download>Download CV (PDF)</a>
         </div>
       </div>
@@ -334,5 +663,102 @@
   <script src="js/vendor/ScrollTrigger.min.js"></script>
   <script src="js/vendor/lenis.min.js"></script>
   <script src="js/main.js?v=70"></script>
+
+</div>
+
+<script id="exp1-fast-js">
+  (function () {
+    const patRoot = document.getElementById("pattern-root");
+    const ring = document.getElementById("exp1BorderRing");
+    const mainRoot = document.getElementById("main-root");
+    const headline = document.getElementById("headline");
+    const sub = document.getElementById("sub");
+    const introLink = document.getElementById("introLink");
+    const trim = document.getElementById("trim");
+    const patNav = patRoot ? patRoot.querySelector("nav") : null;
+    const morphLabel = document.getElementById("exp1MorphLabel");
+    const heroPill = document.getElementById("exp1HeroPill");
+    if (!patRoot || !ring || !mainRoot || !headline || !heroPill) return;
+
+    const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+    const patternBase = isLocal ? "http://localhost:8089/" : "https://pattern.ahaduddin.com/";
+    heroPill.href = patternBase;
+
+    if (window.__exp1SkipIntro) {
+      patRoot.classList.add("is-done");
+      ring.classList.add("is-done");
+      mainRoot.classList.add("is-active");
+      heroPill.classList.add("is-docked");
+      return;
+    }
+
+    function easeOutQuint(t) {
+      return 1 - Math.pow(1 - t, 5);
+    }
+
+    // Start morph quickly at 1.15s (right after 1.05s settle) over 580ms
+    setTimeout(() => {
+      const vw = window.innerWidth || 1280;
+      const vh = window.innerHeight || 800;
+      const duration = 580;
+      const start = performance.now();
+
+      function frame(now) {
+        const raw = Math.min(1, (now - start) / duration);
+        const e = easeOutQuint(raw);
+
+        const introOp = Math.max(0, 1 - raw / 0.30);
+        headline.style.opacity = introOp.toFixed(3);
+        if (sub) sub.style.opacity = introOp.toFixed(3);
+        if (introLink) introLink.style.opacity = introOp.toFixed(3);
+        if (trim) trim.style.opacity = introOp.toFixed(3);
+        if (patNav) patNav.style.opacity = introOp.toFixed(3);
+
+        if (morphLabel) {
+          const lblOp = raw < 0.35 ? 0 : Math.min(1, (raw - 0.35) / 0.35);
+          morphLabel.style.opacity = lblOp.toFixed(3);
+        }
+
+        const target = heroPill.getBoundingClientRect();
+        const tL = target.left;
+        const tT = target.top;
+        const tR = Math.max(0, vw - target.right);
+        const tB = Math.max(0, vh - target.bottom);
+
+        const curT = tT * e;
+        const curR = tR * e;
+        const curB = tB * e;
+        const curL = tL * e;
+        const curW = vw - curL - curR;
+        const curH = vh - curT - curB;
+        const curRad = 22 + (999 - 22) * Math.pow(e, 0.55);
+
+        patRoot.style.clipPath = `inset(${curT.toFixed(1)}px ${curR.toFixed(1)}px ${curB.toFixed(1)}px ${curL.toFixed(1)}px round ${curRad.toFixed(0)}px)`;
+        ring.style.left = `${curL.toFixed(1)}px`;
+        ring.style.top = `${curT.toFixed(1)}px`;
+        ring.style.width = `${curW.toFixed(1)}px`;
+        ring.style.height = `${curH.toFixed(1)}px`;
+        ring.style.borderRadius = `${curRad.toFixed(0)}px`;
+        ring.style.borderColor = `rgba(0, 155, 255, ${(0.55 * Math.min(1, raw * 2)).toFixed(2)})`;
+
+        if (raw >= 0.22) mainRoot.classList.add("is-active");
+
+        if (raw < 1) {
+          requestAnimationFrame(frame);
+        } else {
+          heroPill.classList.add("is-docked");
+          patRoot.classList.add("is-done");
+          ring.classList.add("is-done");
+          if (typeof window.__triggerHeroWave === "function") {
+            window.__triggerHeroWave();
+          }
+        }
+      }
+
+      requestAnimationFrame(frame);
+    }, 2150);
+  })();
+</script>
+
 </body>
 </html>
