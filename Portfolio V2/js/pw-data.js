@@ -1840,6 +1840,232 @@ var PW_DATA = {
       }
     ]
   },
+  "vital-nutrients": {
+  "title": "Vital Nutrients",
+  "tags": "A+ Content \u00b7 Amazon",
+  "line": "Clinical A+ content for Vital Nutrients pairing clean typography with clear dosage and ingredient modules.",
+  "meta": {
+    "format": "A+ Content",
+    "platform": "Amazon US",
+    "count": 1,
+    "about": "A+ content for Vital Nutrients pairing clean clinical typography, ingredient breakdowns, and comparison modules."
+  },
+  "items": [
+    {
+      "f": "assets/amazon/vital-nutrients/vital-nutrients-aplus.webp",
+      "n": "Vital Nutrients A+",
+      "p": ""
+    }
+  ]
+},
+  "ai-all-images": {
+  "title": "All AI Images",
+  "tags": "AI Generation \u00b7 All Brands",
+  "line": "All 39 approved AI-generated lifestyle, product, and studio visuals in one view.",
+  "meta": {
+    "format": "AI Generation",
+    "platform": "All Brands",
+    "count": 39,
+    "about": "Combined gallery of all 39 approved AI-generated visuals across brand campaigns."
+  },
+  "items": [
+    {
+      "f": "assets/work/ai-all/01.webp",
+      "n": "AI Studio \u00b7 01",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/02.webp",
+      "n": "AI Studio \u00b7 02",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/03.webp",
+      "n": "AI Studio \u00b7 03",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/04.webp",
+      "n": "AI Studio \u00b7 04",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/05.webp",
+      "n": "AI Studio \u00b7 05",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/06.webp",
+      "n": "AI Studio \u00b7 06",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/07.webp",
+      "n": "AI Studio \u00b7 07",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/08.webp",
+      "n": "AI Studio \u00b7 08",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/09.webp",
+      "n": "AI Studio \u00b7 09",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/10.webp",
+      "n": "AI Studio \u00b7 10",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/11.webp",
+      "n": "AI Studio \u00b7 11",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/12.webp",
+      "n": "AI Studio \u00b7 12",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/13.webp",
+      "n": "AI Studio \u00b7 13",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/14.webp",
+      "n": "AI Studio \u00b7 14",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/15.webp",
+      "n": "AI Studio \u00b7 15",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/16.webp",
+      "n": "AI Studio \u00b7 16",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/17.webp",
+      "n": "AI Studio \u00b7 17",
+      "p": ""
+    },
+    {
+      "f": "assets/work/ai-all/18.webp",
+      "n": "AI Studio \u00b7 18",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/01.jpg",
+      "n": "Just Ingredients \u00b7 01",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/02.jpg",
+      "n": "Just Ingredients \u00b7 02",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/03.jpg",
+      "n": "Just Ingredients \u00b7 03",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/04.jpg",
+      "n": "Just Ingredients \u00b7 04",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/05.jpg",
+      "n": "Just Ingredients \u00b7 05",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/06.jpg",
+      "n": "Just Ingredients \u00b7 06",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/07.jpg",
+      "n": "Just Ingredients \u00b7 07",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/08.jpg",
+      "n": "Just Ingredients \u00b7 08",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/09.jpg",
+      "n": "Just Ingredients \u00b7 09",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/10.jpg",
+      "n": "Just Ingredients \u00b7 10",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/11.jpg",
+      "n": "Just Ingredients \u00b7 11",
+      "p": ""
+    },
+    {
+      "f": "assets/work/just-ingredients-ai/12.jpg",
+      "n": "Just Ingredients \u00b7 12",
+      "p": ""
+    },
+    {
+      "f": "assets/work/lodge-ai/01.jpg",
+      "n": "Lodge \u00b7 01",
+      "p": ""
+    },
+    {
+      "f": "assets/work/lodge-ai/02.jpg",
+      "n": "Lodge \u00b7 02",
+      "p": ""
+    },
+    {
+      "f": "assets/work/lodge-ai/03.jpg",
+      "n": "Lodge \u00b7 03",
+      "p": ""
+    },
+    {
+      "f": "assets/work/lodge-ai/04.jpg",
+      "n": "Lodge \u00b7 04",
+      "p": ""
+    },
+    {
+      "f": "assets/work/lodge-ai/05.jpg",
+      "n": "Lodge \u00b7 05",
+      "p": ""
+    },
+    {
+      "f": "assets/work/lodge-ai/06.jpg",
+      "n": "Lodge \u00b7 06",
+      "p": ""
+    },
+    {
+      "f": "assets/work/lodge-ai/07.jpg",
+      "n": "Lodge \u00b7 07",
+      "p": ""
+    },
+    {
+      "f": "assets/work/lodge-ai/08.jpg",
+      "n": "Lodge \u00b7 08",
+      "p": ""
+    },
+    {
+      "f": "assets/work/lodge-ai/09.jpg",
+      "n": "Lodge \u00b7 09",
+      "p": ""
+    }
+  ]
+},
   "just-ingredients-ai": {
     "title": "Just Ingredients",
     "tags": "AI Generation \u00b7 Amazon US",

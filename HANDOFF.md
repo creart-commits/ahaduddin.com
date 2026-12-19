@@ -105,3 +105,12 @@
 - **Verification:** Localhost and `https://ahaduddin.com/` both returned `box-shadow: none` while the button was hovered. The `pattern-v1` homepage matches `Pattern-Website/index.html` by Git blob SHA; the Pattern site was not changed or retested.
 - **Pushed commits:** `main` website change `36bf859b4c75dc36b63dd1e47b101d6c8d7cb791`; `gh-pages` `25f7eb2692893c8e054d71baa793e8cf41c7b1d0`; `pattern-v1` unchanged at `2c8bb2e33f642582a382fc12f06363fd1d1c9050` (no new push). The handoff log is recorded in a subsequent main commit.
 - **Open TODOs:** Local Git metadata is read-only and the local `main` checkout has not been advanced to the GitHub connector commits; reconcile it before future Git operations. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Vital Nutrients A+ & All AI Images (WebP)
+- **Changed:**
+  - Converted `Vital Nutrients A+.png` (8.05 MB) → `Portfolio V2/assets/amazon/vital-nutrients/vital-nutrients-aplus.webp` (503 KB) and added `Portfolio V2/work/vital-nutrients/index.html` under **Amazon & E-Com** (`tab-01` in `Portfolio V2/work/index.html`) + `Portfolio V2/js/pw-data.js`.
+  - Converted 18 high-res PNGs from `PortfolioData/AI Generation Images/` (115.1 MB) → WebP (`Portfolio V2/assets/work/ai-all/01.webp`–`18.webp`, 1.62 MB total).
+  - Created `Portfolio V2/work/ai-all-images/index.html` combining all 39 AI-generated images (18 new + 12 Just Ingredients + 9 Lodge) in a responsive masonry grid with lightbox zoom, added **All Images** at the top of **AI Generation** (`tab-05` in `Portfolio V2/work/index.html`), and added `ai-all-images` to `Portfolio V2/js/pw-data.js`.
+- **Verification:** Verified on `http://localhost:8088/work/#tab-05`, `http://localhost:8088/work/ai-all-images/` (39/39 images, 0 failed requests), and `http://localhost:8088/work/vital-nutrients/` (0 failed requests, WebP A+ rendered).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
