@@ -150,71 +150,22 @@ var PW_DATA = {
     "meta": {
       "format": "Amazon / Brand System",
       "platform": "Desktop & Mobile",
-      "count": 12,
+      "count": 2,
       "about": "Simplify complex biomechanics into an intuitive visual story. Side-by-side arch-support diagrams and activity-led modules help shoppers pick the right insole without guesswork."
     },
     "items": [
       {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Full_2x.jpg",
-        "n": "Full View",
-        "p": "Complete desktop presentation."
+        "f": "assets/amazon/superfeet-storefront/Superfeet-Storefront-Part-1.webp",
+        "n": "Superfeet Storefront Part 1",
+        "p": ""
       },
       {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-01-Hero_2x.jpg",
-        "n": "Hero",
-        "p": "Opening hero banner with the Superfeet wordmark over running imagery."
-      },
-      {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-02-Navigation_2x.jpg",
-        "n": "Navigation",
-        "p": "Store nav bar: Follow, Home/Run/Hike/Work tabs, search."
-      },
-      {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-03-Banner_2x.jpg",
-        "n": "Run Pacer Elite banner",
-        "p": "Lime brand bar naming the product page: Run Pacer Elite."
-      },
-      {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-04-Intro_2x.jpg",
-        "n": "Product and headline",
-        "p": "Product tile beside a headline tile: go farther, faster and feel better."
-      },
-      {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-05-Energy-Carbitex_2x.jpg",
-        "n": "Energy on Demand and Carbitex plate",
-        "p": "Two feature tiles: energy return and the carbon fiber plate."
-      },
-      {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-06-Foam-Lift-Landing_2x.jpg",
-        "n": "SuperRev foam, lift, landing, propulsion",
-        "p": "Mosaic of foam, stronger lift, softer landing and explosive propulsion tiles."
-      },
-      {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-07-Learn-More_2x.jpg",
-        "n": "Learn more carousel",
-        "p": "Carousel: not your average insole, with supporting feature tiles."
-      },
-      {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-08-Product-Highlight_2x.jpg",
-        "n": "Single product highlight",
-        "p": "Large product highlight with gallery, price and add-to-cart."
-      },
-      {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-09-Shop-Range_2x.jpg",
-        "n": "Shop Our Range",
-        "p": "Lime divider bar introducing the range."
-      },
-      {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-10-Product-Grid-A_2x.jpg",
-        "n": "Product grid: Run Support",
-        "p": "Run Support high, medium, low arch and women's."
-      },
-      {
-        "f": "assets/amazon/superfeet/Superfeet_Home_Module-11-Product-Grid-B_2x.jpg",
-        "n": "Product grid: Run Cushion/Comfort",
-        "p": "Run Comfort and Run Cushion variants."
+        "f": "assets/amazon/superfeet-storefront/Superfeet-Storefront-Part-2.webp",
+        "n": "Superfeet Storefront Part 2",
+        "p": ""
       }
-    ]
+    ],
+    "layout": "seamless"
   },
   "gat-sport": {
     "title": "GAT Sport Nitraflex Advanced",
@@ -1625,33 +1576,33 @@ var PW_DATA = {
     ]
   },
   "amazon-variation-builder": {
-  "title": "Amazon Variation Builder",
-  "tags": "AI & Automations",
-  "line": "Intakes blank Seller Central templates and SKU lists to build upload-ready bulk listing sheets in minutes, saving hours of manual spreadsheet work.",
-  "meta": {
-    "format": "Desktop / Web Automation Tool",
-    "platform": "Seller Central Bulk Sheets",
-    "count": 3,
-    "about": "Intakes blank Amazon inventory templates, SKU lists, or raw packaging/spreadsheet files via Freeform OCR and outputs validated, upload-ready bulk listing sheets."
+    "title": "Amazon Variation Builder",
+    "tags": "AI & Automations",
+    "line": "Intakes blank Seller Central templates and SKU lists to build upload-ready bulk listing sheets in minutes, saving hours of manual spreadsheet work.",
+    "meta": {
+      "format": "Desktop / Web Automation Tool",
+      "platform": "Seller Central Bulk Sheets",
+      "count": 3,
+      "about": "Intakes blank Amazon inventory templates, SKU lists, or raw packaging/spreadsheet files via Freeform OCR and outputs validated, upload-ready bulk listing sheets."
+    },
+    "items": [
+      {
+        "f": "assets/work/amazon-variation-builder/01-build-families.png",
+        "n": "Build Families",
+        "p": ""
+      },
+      {
+        "f": "assets/work/amazon-variation-builder/02-freeform.png",
+        "n": "Freeform OCR",
+        "p": ""
+      },
+      {
+        "f": "assets/work/amazon-variation-builder/03-assistant.png",
+        "n": "Workspace & Assistant",
+        "p": ""
+      }
+    ]
   },
-  "items": [
-    {
-      "f": "assets/work/amazon-variation-builder/01-build-families.png",
-      "n": "Build Families",
-      "p": ""
-    },
-    {
-      "f": "assets/work/amazon-variation-builder/02-freeform.png",
-      "n": "Freeform OCR",
-      "p": ""
-    },
-    {
-      "f": "assets/work/amazon-variation-builder/03-assistant.png",
-      "n": "Workspace & Assistant",
-      "p": ""
-    }
-  ]
-},
   "aplus-compliance-checker": {
     "title": "A+ Compliance Checker",
     "tags": "Case Study",
@@ -1841,820 +1792,825 @@ var PW_DATA = {
     ]
   },
   "vital-nutrients": {
-  "title": "Vital Nutrients",
-  "tags": "A+ Content \u00b7 Amazon",
-  "line": "Clinical A+ content for Vital Nutrients pairing clean typography with clear dosage and ingredient modules.",
-  "meta": {
-    "format": "A+ Content",
-    "platform": "Amazon US",
-    "count": 1,
-    "about": "A+ content for Vital Nutrients pairing clean clinical typography, ingredient breakdowns, and comparison modules."
+    "title": "Vital Nutrients",
+    "tags": "A+ Content \u00b7 Amazon",
+    "line": "Clinical A+ content for Vital Nutrients pairing clean typography with clear dosage and ingredient modules.",
+    "meta": {
+      "format": "A+ Content",
+      "platform": "Amazon US",
+      "count": 1,
+      "about": "A+ content for Vital Nutrients pairing clean clinical typography, ingredient breakdowns, and comparison modules."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/vital-nutrients/vital-nutrients-aplus.webp",
+        "n": "Vital Nutrients A+",
+        "p": ""
+      }
+    ]
   },
-  "items": [
-    {
-      "f": "assets/amazon/vital-nutrients/vital-nutrients-aplus.webp",
-      "n": "Vital Nutrients A+",
-      "p": ""
-    }
-  ]
-},
   "ai-all-images": {
-  "title": "All AI Images",
-  "tags": "AI Generation \u00b7 All Brands",
-  "line": "All 39 approved AI-generated lifestyle, product, and studio visuals in one view.",
-  "meta": {
-    "format": "AI Generation",
-    "platform": "All Brands",
-    "count": 39,
-    "about": "Combined gallery of all 39 approved AI-generated visuals across brand campaigns."
+    "title": "All AI Images",
+    "tags": "AI Generation \u00b7 All Brands",
+    "line": "All 39 approved AI-generated lifestyle, product, and studio visuals in one view.",
+    "meta": {
+      "format": "AI Generation",
+      "platform": "All Brands",
+      "count": 42,
+      "about": "Combined gallery of all 39 approved AI-generated visuals across brand campaigns."
+    },
+    "items": [
+      {
+        "f": "assets/work/animals-ai/Animals-AI-01.webp",
+        "n": "Animals AI 01",
+        "p": ""
+      },
+      {
+        "f": "assets/work/animals-ai/Animals-AI-02.webp",
+        "n": "Animals AI 02",
+        "p": ""
+      },
+      {
+        "f": "assets/work/animals-ai/Animals-AI-03.webp",
+        "n": "Animals AI 03",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/01.webp",
+        "n": "AI Studio \u00b7 01",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/02.webp",
+        "n": "AI Studio \u00b7 02",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/03.webp",
+        "n": "AI Studio \u00b7 03",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/04.webp",
+        "n": "AI Studio \u00b7 04",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/05.webp",
+        "n": "AI Studio \u00b7 05",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/06.webp",
+        "n": "AI Studio \u00b7 06",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/07.webp",
+        "n": "AI Studio \u00b7 07",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/08.webp",
+        "n": "AI Studio \u00b7 08",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/09.webp",
+        "n": "AI Studio \u00b7 09",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/10.webp",
+        "n": "AI Studio \u00b7 10",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/11.webp",
+        "n": "AI Studio \u00b7 11",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/12.webp",
+        "n": "AI Studio \u00b7 12",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/13.webp",
+        "n": "AI Studio \u00b7 13",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/14.webp",
+        "n": "AI Studio \u00b7 14",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/15.webp",
+        "n": "AI Studio \u00b7 15",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/16.webp",
+        "n": "AI Studio \u00b7 16",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/17.webp",
+        "n": "AI Studio \u00b7 17",
+        "p": ""
+      },
+      {
+        "f": "assets/work/ai-all/18.webp",
+        "n": "AI Studio \u00b7 18",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/01.jpg",
+        "n": "Just Ingredients \u00b7 01",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/02.jpg",
+        "n": "Just Ingredients \u00b7 02",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/03.jpg",
+        "n": "Just Ingredients \u00b7 03",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/04.jpg",
+        "n": "Just Ingredients \u00b7 04",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/05.jpg",
+        "n": "Just Ingredients \u00b7 05",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/06.jpg",
+        "n": "Just Ingredients \u00b7 06",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/07.jpg",
+        "n": "Just Ingredients \u00b7 07",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/08.jpg",
+        "n": "Just Ingredients \u00b7 08",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/09.jpg",
+        "n": "Just Ingredients \u00b7 09",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/10.jpg",
+        "n": "Just Ingredients \u00b7 10",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/11.jpg",
+        "n": "Just Ingredients \u00b7 11",
+        "p": ""
+      },
+      {
+        "f": "assets/work/just-ingredients-ai/12.jpg",
+        "n": "Just Ingredients \u00b7 12",
+        "p": ""
+      },
+      {
+        "f": "assets/work/lodge-ai/01.jpg",
+        "n": "Lodge \u00b7 01",
+        "p": ""
+      },
+      {
+        "f": "assets/work/lodge-ai/02.jpg",
+        "n": "Lodge \u00b7 02",
+        "p": ""
+      },
+      {
+        "f": "assets/work/lodge-ai/03.jpg",
+        "n": "Lodge \u00b7 03",
+        "p": ""
+      },
+      {
+        "f": "assets/work/lodge-ai/04.jpg",
+        "n": "Lodge \u00b7 04",
+        "p": ""
+      },
+      {
+        "f": "assets/work/lodge-ai/05.jpg",
+        "n": "Lodge \u00b7 05",
+        "p": ""
+      },
+      {
+        "f": "assets/work/lodge-ai/06.jpg",
+        "n": "Lodge \u00b7 06",
+        "p": ""
+      },
+      {
+        "f": "assets/work/lodge-ai/07.jpg",
+        "n": "Lodge \u00b7 07",
+        "p": ""
+      },
+      {
+        "f": "assets/work/lodge-ai/08.jpg",
+        "n": "Lodge \u00b7 08",
+        "p": ""
+      },
+      {
+        "f": "assets/work/lodge-ai/09.jpg",
+        "n": "Lodge \u00b7 09",
+        "p": ""
+      }
+    ],
+    "layout": "masonry"
   },
-  "items": [
-    {
-      "f": "assets/work/ai-all/01.webp",
-      "n": "AI Studio \u00b7 01",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/02.webp",
-      "n": "AI Studio \u00b7 02",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/03.webp",
-      "n": "AI Studio \u00b7 03",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/04.webp",
-      "n": "AI Studio \u00b7 04",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/05.webp",
-      "n": "AI Studio \u00b7 05",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/06.webp",
-      "n": "AI Studio \u00b7 06",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/07.webp",
-      "n": "AI Studio \u00b7 07",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/08.webp",
-      "n": "AI Studio \u00b7 08",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/09.webp",
-      "n": "AI Studio \u00b7 09",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/10.webp",
-      "n": "AI Studio \u00b7 10",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/11.webp",
-      "n": "AI Studio \u00b7 11",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/12.webp",
-      "n": "AI Studio \u00b7 12",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/13.webp",
-      "n": "AI Studio \u00b7 13",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/14.webp",
-      "n": "AI Studio \u00b7 14",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/15.webp",
-      "n": "AI Studio \u00b7 15",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/16.webp",
-      "n": "AI Studio \u00b7 16",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/17.webp",
-      "n": "AI Studio \u00b7 17",
-      "p": ""
-    },
-    {
-      "f": "assets/work/ai-all/18.webp",
-      "n": "AI Studio \u00b7 18",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/01.jpg",
-      "n": "Just Ingredients \u00b7 01",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/02.jpg",
-      "n": "Just Ingredients \u00b7 02",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/03.jpg",
-      "n": "Just Ingredients \u00b7 03",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/04.jpg",
-      "n": "Just Ingredients \u00b7 04",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/05.jpg",
-      "n": "Just Ingredients \u00b7 05",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/06.jpg",
-      "n": "Just Ingredients \u00b7 06",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/07.jpg",
-      "n": "Just Ingredients \u00b7 07",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/08.jpg",
-      "n": "Just Ingredients \u00b7 08",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/09.jpg",
-      "n": "Just Ingredients \u00b7 09",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/10.jpg",
-      "n": "Just Ingredients \u00b7 10",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/11.jpg",
-      "n": "Just Ingredients \u00b7 11",
-      "p": ""
-    },
-    {
-      "f": "assets/work/just-ingredients-ai/12.jpg",
-      "n": "Just Ingredients \u00b7 12",
-      "p": ""
-    },
-    {
-      "f": "assets/work/lodge-ai/01.jpg",
-      "n": "Lodge \u00b7 01",
-      "p": ""
-    },
-    {
-      "f": "assets/work/lodge-ai/02.jpg",
-      "n": "Lodge \u00b7 02",
-      "p": ""
-    },
-    {
-      "f": "assets/work/lodge-ai/03.jpg",
-      "n": "Lodge \u00b7 03",
-      "p": ""
-    },
-    {
-      "f": "assets/work/lodge-ai/04.jpg",
-      "n": "Lodge \u00b7 04",
-      "p": ""
-    },
-    {
-      "f": "assets/work/lodge-ai/05.jpg",
-      "n": "Lodge \u00b7 05",
-      "p": ""
-    },
-    {
-      "f": "assets/work/lodge-ai/06.jpg",
-      "n": "Lodge \u00b7 06",
-      "p": ""
-    },
-    {
-      "f": "assets/work/lodge-ai/07.jpg",
-      "n": "Lodge \u00b7 07",
-      "p": ""
-    },
-    {
-      "f": "assets/work/lodge-ai/08.jpg",
-      "n": "Lodge \u00b7 08",
-      "p": ""
-    },
-    {
-      "f": "assets/work/lodge-ai/09.jpg",
-      "n": "Lodge \u00b7 09",
-      "p": ""
-    }
-  ]
-},
   "zyliss-image-stack": {
-  "title": "Zyliss Image Stack",
-  "tags": "Amazon & E-Com",
-  "line": "Eight-panel Amazon image stack and overview for Zyliss kitchen tools.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 9,
-    "about": "Eight-panel Amazon image stack and overview for Zyliss kitchen tools."
+    "title": "Zyliss Image Stack",
+    "tags": "Amazon & E-Com",
+    "line": "Eight-panel Amazon image stack and overview for Zyliss kitchen tools.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 9,
+      "about": "Eight-panel Amazon image stack and overview for Zyliss kitchen tools."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-Overview.webp",
+        "n": "Zyliss Image Stack 01",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-01.webp",
+        "n": "Zyliss Image Stack 02",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-02.webp",
+        "n": "Zyliss Image Stack 03",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-03.webp",
+        "n": "Zyliss Image Stack 04",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-04.webp",
+        "n": "Zyliss Image Stack 05",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-05.webp",
+        "n": "Zyliss Image Stack 06",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-06.webp",
+        "n": "Zyliss Image Stack 07",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-07.webp",
+        "n": "Zyliss Image Stack 08",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-08.webp",
+        "n": "Zyliss Image Stack 09",
+        "p": ""
+      }
+    ],
+    "layout": "is-2col"
   },
-  "items": [
-    {
-      "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-Overview.webp",
-      "n": "Zyliss Image Stack 01",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-01.webp",
-      "n": "Zyliss Image Stack 02",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-02.webp",
-      "n": "Zyliss Image Stack 03",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-03.webp",
-      "n": "Zyliss Image Stack 04",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-04.webp",
-      "n": "Zyliss Image Stack 05",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-05.webp",
-      "n": "Zyliss Image Stack 06",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-06.webp",
-      "n": "Zyliss Image Stack 07",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-07.webp",
-      "n": "Zyliss Image Stack 08",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/zyliss-image-stack/Zyliss-IS-08.webp",
-      "n": "Zyliss Image Stack 09",
-      "p": ""
-    }
-  ]
-},
   "wilton-image-stack": {
-  "title": "Wilton Image Stack",
-  "tags": "Amazon & E-Com",
-  "line": "Ten-panel image stack concept and overview for Wilton bakeware.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 11,
-    "about": "Ten-panel image stack concept and overview for Wilton bakeware."
+    "title": "Wilton Image Stack",
+    "tags": "Amazon & E-Com",
+    "line": "Ten-panel image stack concept and overview for Wilton bakeware.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 11,
+      "about": "Ten-panel image stack concept and overview for Wilton bakeware."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-Overview.webp",
+        "n": "Wilton Image Stack 01",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-01.webp",
+        "n": "Wilton Image Stack 02",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-02.webp",
+        "n": "Wilton Image Stack 03",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-03.webp",
+        "n": "Wilton Image Stack 04",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-04.webp",
+        "n": "Wilton Image Stack 05",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-05.webp",
+        "n": "Wilton Image Stack 06",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-06.webp",
+        "n": "Wilton Image Stack 07",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-07.webp",
+        "n": "Wilton Image Stack 08",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-08.webp",
+        "n": "Wilton Image Stack 09",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-09.webp",
+        "n": "Wilton Image Stack 10",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-image-stack/Wilton-IS-10.webp",
+        "n": "Wilton Image Stack 11",
+        "p": ""
+      }
+    ],
+    "layout": "is-2col"
   },
-  "items": [
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-Overview.webp",
-      "n": "Wilton Image Stack 01",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-01.webp",
-      "n": "Wilton Image Stack 02",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-02.webp",
-      "n": "Wilton Image Stack 03",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-03.webp",
-      "n": "Wilton Image Stack 04",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-04.webp",
-      "n": "Wilton Image Stack 05",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-05.webp",
-      "n": "Wilton Image Stack 06",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-06.webp",
-      "n": "Wilton Image Stack 07",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-07.webp",
-      "n": "Wilton Image Stack 08",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-08.webp",
-      "n": "Wilton Image Stack 09",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-09.webp",
-      "n": "Wilton Image Stack 10",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-image-stack/Wilton-IS-10.webp",
-      "n": "Wilton Image Stack 11",
-      "p": ""
-    }
-  ]
-},
   "wilton-aplus": {
-  "title": "Wilton A+",
-  "tags": "Amazon & E-Com",
-  "line": "Four-module Amazon A+ layout for Wilton.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 5,
-    "about": "Four-module Amazon A+ layout for Wilton."
+    "title": "Wilton A+",
+    "tags": "Amazon & E-Com",
+    "line": "Four-module Amazon A+ layout for Wilton.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 4,
+      "about": "Four-module Amazon A+ layout for Wilton."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/wilton-aplus/Wilton-Aplus-Module-01.webp",
+        "n": "Wilton A+ 02",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-aplus/Wilton-Aplus-Module-02.webp",
+        "n": "Wilton A+ 03",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-aplus/Wilton-Aplus-Module-03.webp",
+        "n": "Wilton A+ 04",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-aplus/Wilton-Aplus-Module-04.webp",
+        "n": "Wilton A+ 05",
+        "p": ""
+      }
+    ],
+    "layout": "seamless"
   },
-  "items": [
-    {
-      "f": "assets/amazon/wilton-aplus/Wilton-Aplus-Module-01.webp",
-      "n": "Wilton A+ 01",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-aplus/Wilton-Aplus-Module-01.webp",
-      "n": "Wilton A+ 02",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-aplus/Wilton-Aplus-Module-02.webp",
-      "n": "Wilton A+ 03",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-aplus/Wilton-Aplus-Module-03.webp",
-      "n": "Wilton A+ 04",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-aplus/Wilton-Aplus-Module-04.webp",
-      "n": "Wilton A+ 05",
-      "p": ""
-    }
-  ]
-},
   "wilton-brand-story": {
-  "title": "Wilton Brand Story",
-  "tags": "Amazon & E-Com",
-  "line": "Brand Story carousel, overview, and twelve modules for Wilton.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 14,
-    "about": "Brand Story carousel, overview, and twelve modules for Wilton."
+    "title": "Wilton Brand Story",
+    "tags": "Amazon & E-Com",
+    "line": "Brand Story carousel, overview, and twelve modules for Wilton.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 14,
+      "about": "Brand Story carousel, overview, and twelve modules for Wilton."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Overview.webp",
+        "n": "Wilton Brand Story 01",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Mockup.webp",
+        "n": "Wilton Brand Story 02",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-01.webp",
+        "n": "Wilton Brand Story 03",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-02.webp",
+        "n": "Wilton Brand Story 04",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-03.webp",
+        "n": "Wilton Brand Story 05",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-04.webp",
+        "n": "Wilton Brand Story 06",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-05.webp",
+        "n": "Wilton Brand Story 07",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-06.webp",
+        "n": "Wilton Brand Story 08",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-07.webp",
+        "n": "Wilton Brand Story 09",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-08.webp",
+        "n": "Wilton Brand Story 10",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-09.webp",
+        "n": "Wilton Brand Story 11",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-10.webp",
+        "n": "Wilton Brand Story 12",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-11.webp",
+        "n": "Wilton Brand Story 13",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-12.webp",
+        "n": "Wilton Brand Story 14",
+        "p": ""
+      }
+    ],
+    "layout": "bs-3col"
   },
-  "items": [
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Overview.webp",
-      "n": "Wilton Brand Story 01",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Mockup.webp",
-      "n": "Wilton Brand Story 02",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-01.webp",
-      "n": "Wilton Brand Story 03",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-02.webp",
-      "n": "Wilton Brand Story 04",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-03.webp",
-      "n": "Wilton Brand Story 05",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-04.webp",
-      "n": "Wilton Brand Story 06",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-05.webp",
-      "n": "Wilton Brand Story 07",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-06.webp",
-      "n": "Wilton Brand Story 08",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-07.webp",
-      "n": "Wilton Brand Story 09",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-08.webp",
-      "n": "Wilton Brand Story 10",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-09.webp",
-      "n": "Wilton Brand Story 11",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-10.webp",
-      "n": "Wilton Brand Story 12",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-11.webp",
-      "n": "Wilton Brand Story 13",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wilton-brand-story/Wilton-BS-Module-12.webp",
-      "n": "Wilton Brand Story 14",
-      "p": ""
-    }
-  ]
-},
   "wahl-aplus": {
-  "title": "Wahl A+",
-  "tags": "Amazon & E-Com",
-  "line": "Full A+ mockup and six modular feature panels for Wahl.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 7,
-    "about": "Full A+ mockup and six modular feature panels for Wahl."
+    "title": "Wahl A+",
+    "tags": "Amazon & E-Com",
+    "line": "Full A+ mockup and six modular feature panels for Wahl.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 7,
+      "about": "Full A+ mockup and six modular feature panels for Wahl."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Mockup.webp",
+        "n": "Wahl A+ 01",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-01.webp",
+        "n": "Wahl A+ 02",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-02.webp",
+        "n": "Wahl A+ 03",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-03.webp",
+        "n": "Wahl A+ 04",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-04.webp",
+        "n": "Wahl A+ 05",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-05.webp",
+        "n": "Wahl A+ 06",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-06.webp",
+        "n": "Wahl A+ 07",
+        "p": ""
+      }
+    ]
   },
-  "items": [
-    {
-      "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Mockup.webp",
-      "n": "Wahl A+ 01",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-01.webp",
-      "n": "Wahl A+ 02",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-02.webp",
-      "n": "Wahl A+ 03",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-03.webp",
-      "n": "Wahl A+ 04",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-04.webp",
-      "n": "Wahl A+ 05",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-05.webp",
-      "n": "Wahl A+ 06",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/wahl-aplus/Wahl-Aplus-Module-06.webp",
-      "n": "Wahl A+ 07",
-      "p": ""
-    }
-  ]
-},
   "petsafe-brand-story": {
-  "title": "PetSafe Brand Story",
-  "tags": "Amazon & E-Com",
-  "line": "Brand Story cards, overview, and four product mockups for PetSafe.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 6,
-    "about": "Brand Story cards, overview, and four product mockups for PetSafe."
+    "title": "PetSafe Brand Story",
+    "tags": "Amazon & E-Com",
+    "line": "Brand Story cards, overview, and four product mockups for PetSafe.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 6,
+      "about": "Brand Story cards, overview, and four product mockups for PetSafe."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Overview.webp",
+        "n": "PetSafe Brand Story 01",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Cards.webp",
+        "n": "PetSafe Brand Story 02",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Mockup-01.webp",
+        "n": "PetSafe Brand Story 03",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Mockup-02.webp",
+        "n": "PetSafe Brand Story 04",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Mockup-03.webp",
+        "n": "PetSafe Brand Story 05",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Mockup-04.webp",
+        "n": "PetSafe Brand Story 06",
+        "p": ""
+      }
+    ],
+    "layout": "bs-3col"
   },
-  "items": [
-    {
-      "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Overview.webp",
-      "n": "PetSafe Brand Story 01",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Cards.webp",
-      "n": "PetSafe Brand Story 02",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Mockup-01.webp",
-      "n": "PetSafe Brand Story 03",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Mockup-02.webp",
-      "n": "PetSafe Brand Story 04",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Mockup-03.webp",
-      "n": "PetSafe Brand Story 05",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/petsafe-brand-story/PetSafe-BS-Mockup-04.webp",
-      "n": "PetSafe Brand Story 06",
-      "p": ""
-    }
-  ]
-},
   "superfeet-image-stack": {
-  "title": "Superfeet Image Stack",
-  "tags": "Amazon & E-Com",
-  "line": "Seven-panel Amazon image stack highlighting arch support and fit for Superfeet.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 8,
-    "about": "Seven-panel Amazon image stack highlighting arch support and fit for Superfeet."
+    "title": "Superfeet Image Stack",
+    "tags": "Amazon & E-Com",
+    "line": "Seven-panel Amazon image stack highlighting arch support and fit for Superfeet.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 7,
+      "about": "Seven-panel Amazon image stack highlighting arch support and fit for Superfeet."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-01.webp",
+        "n": "Superfeet Image Stack 01",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-02.webp",
+        "n": "Superfeet Image Stack 03",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-03.webp",
+        "n": "Superfeet Image Stack 04",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-04.webp",
+        "n": "Superfeet Image Stack 05",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-05.webp",
+        "n": "Superfeet Image Stack 06",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-06.webp",
+        "n": "Superfeet Image Stack 07",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-07.webp",
+        "n": "Superfeet Image Stack 08",
+        "p": ""
+      }
+    ],
+    "layout": "is-2col"
   },
-  "items": [
-    {
-      "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-01.webp",
-      "n": "Superfeet Image Stack 01",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-01.webp",
-      "n": "Superfeet Image Stack 02",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-02.webp",
-      "n": "Superfeet Image Stack 03",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-03.webp",
-      "n": "Superfeet Image Stack 04",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-04.webp",
-      "n": "Superfeet Image Stack 05",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-05.webp",
-      "n": "Superfeet Image Stack 06",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-06.webp",
-      "n": "Superfeet Image Stack 07",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/superfeet-image-stack/Superfeet-IS-07.webp",
-      "n": "Superfeet Image Stack 08",
-      "p": ""
-    }
-  ]
-},
   "solsprings-aplus": {
-  "title": "Solsprings A+",
-  "tags": "Amazon & E-Com",
-  "line": "Full Amazon A+ layout for Solsprings.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 1,
-    "about": "Full Amazon A+ layout for Solsprings."
+    "title": "Solsprings A+",
+    "tags": "Amazon & E-Com",
+    "line": "Full Amazon A+ layout for Solsprings.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 1,
+      "about": "Full Amazon A+ layout for Solsprings."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/solsprings-aplus/Solsprings-Aplus.webp",
+        "n": "Solsprings A+ 01",
+        "p": ""
+      }
+    ]
   },
-  "items": [
-    {
-      "f": "assets/amazon/solsprings-aplus/Solsprings-Aplus.webp",
-      "n": "Solsprings A+ 01",
-      "p": ""
-    }
-  ]
-},
   "gardena-aplus": {
-  "title": "Gardena A+",
-  "tags": "Amazon & E-Com",
-  "line": "Full Amazon A+ layout for Gardena.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 1,
-    "about": "Full Amazon A+ layout for Gardena."
+    "title": "Gardena A+",
+    "tags": "Amazon & E-Com",
+    "line": "Full Amazon A+ layout for Gardena.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 1,
+      "about": "Full Amazon A+ layout for Gardena."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/gardena-aplus/Gardena-Aplus.webp",
+        "n": "Gardena A+ 01",
+        "p": ""
+      }
+    ]
   },
-  "items": [
-    {
-      "f": "assets/amazon/gardena-aplus/Gardena-Aplus.webp",
-      "n": "Gardena A+ 01",
-      "p": ""
-    }
-  ]
-},
   "great-lakes-wellness": {
-  "title": "Great Lakes Wellness",
-  "tags": "Amazon & E-Com",
-  "line": "Eight-panel Amazon image stack for Great Lakes Wellness collagen.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 9,
-    "about": "Eight-panel Amazon image stack for Great Lakes Wellness collagen."
+    "title": "Great Lakes Wellness",
+    "tags": "Amazon & E-Com",
+    "line": "Eight-panel Amazon image stack for Great Lakes Wellness collagen.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 8,
+      "about": "Eight-panel Amazon image stack for Great Lakes Wellness collagen."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/great-lakes-wellness/GLW-IS-01.webp",
+        "n": "Great Lakes Wellness 01",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/great-lakes-wellness/GLW-IS-02.webp",
+        "n": "Great Lakes Wellness 03",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/great-lakes-wellness/GLW-IS-03.webp",
+        "n": "Great Lakes Wellness 04",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/great-lakes-wellness/GLW-IS-04.webp",
+        "n": "Great Lakes Wellness 05",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/great-lakes-wellness/GLW-IS-05.webp",
+        "n": "Great Lakes Wellness 06",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/great-lakes-wellness/GLW-IS-06.webp",
+        "n": "Great Lakes Wellness 07",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/great-lakes-wellness/GLW-IS-07.webp",
+        "n": "Great Lakes Wellness 08",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/great-lakes-wellness/GLW-IS-08.webp",
+        "n": "Great Lakes Wellness 09",
+        "p": ""
+      }
+    ],
+    "layout": "is-2col"
   },
-  "items": [
-    {
-      "f": "assets/amazon/great-lakes-wellness/GLW-IS-01.webp",
-      "n": "Great Lakes Wellness 01",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/great-lakes-wellness/GLW-IS-01.webp",
-      "n": "Great Lakes Wellness 02",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/great-lakes-wellness/GLW-IS-02.webp",
-      "n": "Great Lakes Wellness 03",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/great-lakes-wellness/GLW-IS-03.webp",
-      "n": "Great Lakes Wellness 04",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/great-lakes-wellness/GLW-IS-04.webp",
-      "n": "Great Lakes Wellness 05",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/great-lakes-wellness/GLW-IS-05.webp",
-      "n": "Great Lakes Wellness 06",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/great-lakes-wellness/GLW-IS-06.webp",
-      "n": "Great Lakes Wellness 07",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/great-lakes-wellness/GLW-IS-07.webp",
-      "n": "Great Lakes Wellness 08",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/great-lakes-wellness/GLW-IS-08.webp",
-      "n": "Great Lakes Wellness 09",
-      "p": ""
-    }
-  ]
-},
   "natures-best": {
-  "title": "Nature\u2019s Best",
-  "tags": "Amazon & E-Com",
-  "line": "Eight-panel Amazon image stack for Nature\u2019s Best.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 9,
-    "about": "Eight-panel Amazon image stack for Nature\u2019s Best."
+    "title": "Nature\u2019s Best",
+    "tags": "Amazon & E-Com",
+    "line": "Eight-panel Amazon image stack for Nature\u2019s Best.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 8,
+      "about": "Eight-panel Amazon image stack for Nature\u2019s Best."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/natures-best/NaturesBest-IS-01.webp",
+        "n": "Nature\u2019s Best 01",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/natures-best/NaturesBest-IS-02.webp",
+        "n": "Nature\u2019s Best 03",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/natures-best/NaturesBest-IS-03.webp",
+        "n": "Nature\u2019s Best 04",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/natures-best/NaturesBest-IS-04.webp",
+        "n": "Nature\u2019s Best 05",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/natures-best/NaturesBest-IS-05.webp",
+        "n": "Nature\u2019s Best 06",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/natures-best/NaturesBest-IS-06.webp",
+        "n": "Nature\u2019s Best 07",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/natures-best/NaturesBest-IS-07.webp",
+        "n": "Nature\u2019s Best 08",
+        "p": ""
+      },
+      {
+        "f": "assets/amazon/natures-best/NaturesBest-IS-08.webp",
+        "n": "Nature\u2019s Best 09",
+        "p": ""
+      }
+    ],
+    "layout": "is-2col"
   },
-  "items": [
-    {
-      "f": "assets/amazon/natures-best/NaturesBest-IS-01.webp",
-      "n": "Nature\u2019s Best 01",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/natures-best/NaturesBest-IS-01.webp",
-      "n": "Nature\u2019s Best 02",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/natures-best/NaturesBest-IS-02.webp",
-      "n": "Nature\u2019s Best 03",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/natures-best/NaturesBest-IS-03.webp",
-      "n": "Nature\u2019s Best 04",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/natures-best/NaturesBest-IS-04.webp",
-      "n": "Nature\u2019s Best 05",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/natures-best/NaturesBest-IS-05.webp",
-      "n": "Nature\u2019s Best 06",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/natures-best/NaturesBest-IS-06.webp",
-      "n": "Nature\u2019s Best 07",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/natures-best/NaturesBest-IS-07.webp",
-      "n": "Nature\u2019s Best 08",
-      "p": ""
-    },
-    {
-      "f": "assets/amazon/natures-best/NaturesBest-IS-08.webp",
-      "n": "Nature\u2019s Best 09",
-      "p": ""
-    }
-  ]
-},
   "thriveon-storefront": {
-  "title": "ThriveOn Storefront",
-  "tags": "Amazon & E-Com",
-  "line": "Full Amazon storefront desktop build for ThriveOn.",
-  "meta": {
-    "format": "Amazon Creative",
-    "platform": "Amazon",
-    "count": 1,
-    "about": "Full Amazon storefront desktop build for ThriveOn."
+    "title": "ThriveOn Storefront",
+    "tags": "Amazon & E-Com",
+    "line": "Full Amazon storefront desktop build for ThriveOn.",
+    "meta": {
+      "format": "Amazon Creative",
+      "platform": "Amazon",
+      "count": 1,
+      "about": "Full Amazon storefront desktop build for ThriveOn."
+    },
+    "items": [
+      {
+        "f": "assets/amazon/thriveon-storefront/ThriveOn-Storefront-Desktop.webp",
+        "n": "ThriveOn Storefront 01",
+        "p": ""
+      }
+    ]
   },
-  "items": [
-    {
-      "f": "assets/amazon/thriveon-storefront/ThriveOn-Storefront-Desktop.webp",
-      "n": "ThriveOn Storefront 01",
-      "p": ""
-    }
-  ]
-},
   "animals-ai": {
-  "title": "Animals AI",
-  "tags": "AI Generation",
-  "line": "High-resolution AI-generated animal product and lifestyle visuals.",
-  "meta": {
-    "format": "AI Generation",
-    "platform": "Web / Amazon",
-    "count": 3,
-    "about": "Three high-resolution AI-generated animal scenes."
+    "title": "Animals AI",
+    "tags": "AI Generation",
+    "line": "High-resolution AI-generated animal product and lifestyle visuals.",
+    "meta": {
+      "format": "AI Generation",
+      "platform": "Web / Amazon",
+      "count": 3,
+      "about": "Three high-resolution AI-generated animal scenes."
+    },
+    "items": [
+      {
+        "f": "assets/work/animals-ai/Animals-AI-01.webp",
+        "n": "Animals AI 01",
+        "p": ""
+      },
+      {
+        "f": "assets/work/animals-ai/Animals-AI-02.webp",
+        "n": "Animals AI 02",
+        "p": ""
+      },
+      {
+        "f": "assets/work/animals-ai/Animals-AI-03.webp",
+        "n": "Animals AI 03",
+        "p": ""
+      }
+    ],
+    "layout": "masonry"
   },
-  "items": [
-    {
-      "f": "assets/work/animals-ai/Animals-AI-01.webp",
-      "n": "Animals AI 01",
-      "p": ""
-    },
-    {
-      "f": "assets/work/animals-ai/Animals-AI-02.webp",
-      "n": "Animals AI 02",
-      "p": ""
-    },
-    {
-      "f": "assets/work/animals-ai/Animals-AI-03.webp",
-      "n": "Animals AI 03",
-      "p": ""
-    }
-  ]
-},
   "just-ingredients-ai": {
     "title": "Just Ingredients",
     "tags": "AI Generation \u00b7 Amazon US",
