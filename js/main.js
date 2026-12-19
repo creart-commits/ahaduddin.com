@@ -452,6 +452,7 @@
           if (!letters.length || inside || document.hidden) return;
           waveT0 = performance.now(); waveX = -1e4; kickVw();
         }
+        window.__triggerHeroWave = function () { cacheVw(); waveVw(); };
         function scheduleIdle() {
           clearTimeout(idleTimer);
           idleTimer = setTimeout(function () {
@@ -462,7 +463,11 @@
         if ('IntersectionObserver' in window) {
           new IntersectionObserver(function (en) { heroVisible = en[0].isIntersecting; }, { threshold: 0.35 }).observe(hero);
         }
-        setTimeout(function () { cacheVw(); waveVw(); scheduleIdle(); }, 900);
+        setTimeout(function () {
+          cacheVw();
+          if (!window.__exp1DeferFirstWave) waveVw();
+          scheduleIdle();
+        }, 900);
       }
     }
 
@@ -1047,4 +1052,25 @@ requestAnimationFrame(tick);
     active = true;
     requestAnimationFrame(render);
   }
+})();
+
+/* Global Esc key: go back on all pages */
+(function () {
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || e.defaultPrevented || e.repeat || window.__escBacking) return;
+    var tag = (e.target && e.target.tagName) ? e.target.tagName.toUpperCase() : '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+    var lb = document.querySelector('.v2-lb.is-open, .v2-lb[aria-hidden="false"]');
+    if (lb) return; // let lightbox Escape handler close/go back cleanly
+    var pwOv = document.querySelector('.pw-ov');
+    if (pwOv && !pwOv.hidden) return; // let pw.js close project overlay cleanly
+    window.__escBacking = true;
+    setTimeout(function () { window.__escBacking = false; }, 600);
+    if (window.history.length > 1) {
+      window.history.back();
+    } else {
+      var base = document.querySelector('base');
+      window.location.href = (base && base.getAttribute('href')) ? base.getAttribute('href') : '/';
+    }
+  });
 })();
