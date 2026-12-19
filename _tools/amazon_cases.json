@@ -1,0 +1,828 @@
+[
+  {
+    "project": "nak-hair",
+    "title": "NAK Hair",
+    "type": "Premium A+ (Amazon)",
+    "platform": "Amazon US",
+    "folder": "01-NAK-Hair",
+    "hero": "NAK-Hair_Desktop_Full_2x.png",
+    "modules": [
+      {
+        "name": "Full page (desktop)",
+        "file": "NAK-Hair_Desktop_Full_2x.png",
+        "purpose": "Complete 7-module page in context for the hero view.",
+        "web_file": "amazon/nak-hair/NAK-Hair_Desktop_Full_2x.jpg"
+      },
+      {
+        "name": "A+ only (desktop)",
+        "file": "NAK-Hair_Desktop_APlus-Only_2x.png",
+        "purpose": "The 7 modules stacked without the surrounding PDP frame.",
+        "web_file": "amazon/nak-hair/NAK-Hair_Desktop_APlus-Only_2x.jpg"
+      },
+      {
+        "name": "Module 1",
+        "file": "NAK-Hair_Desktop_Module-01_2x.png",
+        "purpose": "Brand Banner (evergreen). Answers why trust, why premium, why different. Headline Professional Australian Haircare Powered by Vegan Science; subline Salon Trusted Since 2003 / Vegan / Every Hair Need; three visual trust anchors (Australian Made & Owned, Salon Trusted, Natural Vegan Complex).",
+        "web_file": "amazon/nak-hair/NAK-Hair_Desktop_Module-01_2x.jpg"
+      },
+      {
+        "name": "Module 2",
+        "file": "NAK-Hair_Desktop_Module-02_2x.png",
+        "purpose": "4-Pillar Carousel (evergreen). Salon results (peptides), vegan science that performs (kills 'is vegan weaker?'), Australian-born and salon-trusted (belonging), targeted solutions (kills hair-type mismatch).",
+        "web_file": "amazon/nak-hair/NAK-Hair_Desktop_Module-02_2x.jpg"
+      },
+      {
+        "name": "Module 3",
+        "file": "NAK-Hair_Desktop_Module-03_2x.png",
+        "purpose": "Feature & Benefit Grid (product-specific). Science deep dive: Signature Peptides, Natural Vegan Complex, botanicals, range technology. Expands the intellect layer and justifies price.",
+        "web_file": "amazon/nak-hair/NAK-Hair_Desktop_Module-03_2x.jpg"
+      },
+      {
+        "name": "Module 4",
+        "file": "NAK-Hair_Desktop_Module-04_2x.png",
+        "purpose": "Ingredient Transparency Panel (product-specific). Educational, non-salesy: coconut oil, aloe, rice, pear, vegan positioning. Removes functional and psychological risk.",
+        "web_file": "amazon/nak-hair/NAK-Hair_Desktop_Module-04_2x.jpg"
+      },
+      {
+        "name": "Module 5",
+        "file": "NAK-Hair_Desktop_Module-05_2x.png",
+        "purpose": "Salon Trust & Proof (evergreen). Endorsed by Salons Since 2003. Neutralises the authority advantage of global salon brands with a refined salon setting.",
+        "web_file": "amazon/nak-hair/NAK-Hair_Desktop_Module-05_2x.jpg"
+      },
+      {
+        "name": "Module 6",
+        "file": "NAK-Hair_Desktop_Module-06_2x.png",
+        "purpose": "Range Comparison Chart (evergreen, the critical conversion module). Hydrate / Blonde / Volume / Nourish / Dandruff / Ultimate by hair type, benefit, hero ingredient, colour-safe, vegan, best for. Cuts mismatch, drives cross-SKU discovery and cart depth.",
+        "web_file": "amazon/nak-hair/NAK-Hair_Desktop_Module-06_2x.jpg"
+      },
+      {
+        "name": "Module 7",
+        "file": "NAK-Hair_Desktop_Module-07_2x.png",
+        "purpose": "Final Reassurance CTA (evergreen). Create Your Signature Style. Professional performance, vegan integrity, Australian born. Identity closure.",
+        "web_file": "amazon/nak-hair/NAK-Hair_Desktop_Module-07_2x.jpg"
+      },
+      {
+        "name": "Mobile full page",
+        "file": "NAK-Hair_Mobile_Full_2x.png",
+        "purpose": "Mobile build of the full system; M6/M7 needed re-layout for mobile, solved via the approved Option 2.",
+        "web_file": "amazon/nak-hair/NAK-Hair_Mobile_Full_2x.jpg"
+      }
+    ],
+    "intro": "Premium A+ framework for NAK Hair, an Australian, vegan, salon-trusted haircare brand new to Amazon. One 7-module system built to scale across the full catalog (desktop + mobile). Approved by brand; 10 SKUs produced, 38 more in production.",
+    "role": "Concept design and production (Hemananda Behera's concept, Ahad on production/edits). [CONFIRM exact personal scope]",
+    "how_it_looks": "Premium, airy, editorial. NAK Nude base palette with a hero colour per range, Editorial New + Gilroy type, large expressive headlines, strong negative space, high-fashion Australian outdoor imagery, mobile-first readability, no promo tone.",
+    "why": "The brand is new to Amazon and was running D2C assets. The page had to feel more premium than Milk Shake and neutralise the authority of Redken and Wella, so it builds trust first (who, where from, why vegan still performs), then science, then ingredients, proof, range clarity and a closing CTA. Source: Asana Art Direction + Concept Design.",
+    "goal": "Establish NAK as salon-trusted, Australian-born, vegan-performance. Reduce purchase risk (is vegan weaker? will it suit my hair?), justify price, lift cart depth across SKUs.",
+    "strategy": "Anchor line: Professional Australian Haircare Powered by Vegan Science. Order: authority (M1) > performance pillars (M2) > science depth (M3) > ingredient transparency (M4) > salon proof (M5) > range comparison (M6) > identity close (M7). M1, M2, M5, M6, M7 evergreen; M3 and M4 product-specific. Psychology layers per module: Perception > Identification > Competence; Intellect + Confidence; Belonging; Identity closure. Concept review ran 4 rounds; brand lead picked layout Option 2 for M6/M7 after mobile builds of all options.",
+    "outcome": "Concept approved. 10 SKUs fully produced, QA'd and exported (6 Barber + 4 Signature Blonde), 220 files (11 desktop + 11 mobile each) ready for Amazon AU. Remaining 38 SKUs in production; Signature Senses range got a bespoke 7-module A+ (6 SKUs) with brand edits. No sales numbers recorded.",
+    "sources": "Asana: NAK Hair | NAK | A+ | Art Direction (1212685909239409); Concept Design incl. comments (1212651179905852); Production Remaining 38 SKUs (1220934922910402); Upload to Amazon (1212685908922815); Signature Senses Concept Edits (1220539484841042).",
+    "web_hero": "amazon/nak-hair/NAK-Hair_Desktop_Full_2x.jpg"
+  },
+  {
+    "project": "roh-nak-hair",
+    "title": "ROH by NAK Hair",
+    "type": "Sub-brand Premium A+ (Amazon)",
+    "platform": "Amazon US",
+    "folder": "02-ROH-by-NAK-Hair",
+    "hero": "ROH_Desktop_Full_2x.png",
+    "modules": [
+      {
+        "name": "Full page (desktop)",
+        "file": "ROH_Desktop_Full_2x.png",
+        "purpose": "Complete evergreen page for the hero view.",
+        "web_file": "amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg"
+      },
+      {
+        "name": "Module 1",
+        "file": "ROH_Desktop_Module-01_2x.png",
+        "purpose": "Brand intro. Opens with the ROH identity and scalp-microbiome promise. [CONFIRM against visual]",
+        "web_file": "amazon/roh-nak-hair/ROH_Desktop_Module-01_2x.jpg"
+      },
+      {
+        "name": "Module 2",
+        "file": "ROH_Desktop_Module-02_2x.png",
+        "purpose": "Science / Elixir positioning. [CONFIRM against visual]",
+        "web_file": "amazon/roh-nak-hair/ROH_Desktop_Module-02_2x.jpg"
+      },
+      {
+        "name": "Module 3",
+        "file": "ROH_Desktop_Module-03_2x.png",
+        "purpose": "Ingredient integrity and benefits, using icons to carry detail. [CONFIRM against visual]",
+        "web_file": "amazon/roh-nak-hair/ROH_Desktop_Module-03_2x.jpg"
+      },
+      {
+        "name": "Module 4",
+        "file": "ROH_Desktop_Module-04_2x.png",
+        "purpose": "Benefits / approach education. [CONFIRM against visual]",
+        "web_file": "amazon/roh-nak-hair/ROH_Desktop_Module-04_2x.jpg"
+      },
+      {
+        "name": "Module 5",
+        "file": "ROH_Desktop_Module-05_2x.png",
+        "purpose": "Brand values (uncomplicated expertise, inclusive science, efficacy obsessed, attainable luxury). [CONFIRM against visual]",
+        "web_file": "amazon/roh-nak-hair/ROH_Desktop_Module-05_2x.jpg"
+      },
+      {
+        "name": "Image carousel",
+        "file": "ROH_Desktop_Carousel_2x.png",
+        "purpose": "Range navigation by product, supports discovery.",
+        "web_file": "amazon/roh-nak-hair/ROH_Desktop_Carousel_2x.jpg"
+      },
+      {
+        "name": "Comparison table",
+        "file": "ROH_Desktop_Comparison-Table_2x.png",
+        "purpose": "Range comparison to help shoppers pick. NOTE: placeholder content in the Figma file.",
+        "web_file": "amazon/roh-nak-hair/ROH_Desktop_Comparison-Table_2x.jpg"
+      },
+      {
+        "name": "Mobile full page",
+        "file": "ROH_Mobile_Full_2x.png",
+        "purpose": "Mobile build of the full page.",
+        "web_file": "amazon/roh-nak-hair/ROH_Mobile_Full_2x.jpg"
+      }
+    ],
+    "intro": "Evergreen Premium A+ for ROH, the scalp-microbiome haircare sub-brand of NAK Hair. Brand-level (not product-level) layout that introduces the brand, shows ingredient integrity and benefits, and helps shoppers navigate the range.",
+    "role": "Concept and design. [CONFIRM exact personal scope]",
+    "how_it_looks": "Calm, science-meets-beauty, ROH imagery and ROH fonts. The brand is low-contrast, so layouts push readability and use icons to balance copy and design.",
+    "why": "ROH's values are uncomplicated expertise, inclusive science, efficacy-obsessed and attainable luxury, built around the 'Elixir' at the core of every formula. Competitors are Nioxin, Aveda and Wella, so the page educates on scalp-microbiome science while staying approachable. Source: Asana Art Direction.",
+    "goal": "Build brand trust, educate new customers on the scalp-first approach, and encourage product discovery across the range.",
+    "strategy": "Evergreen, brand-specific content. Focus areas: readability on a low-contrast palette, a balance of copy and design with icons wherever possible, ROH identity reinforced throughout. Amazon scrapes A+ for SEO, so the concept should use live-text modules (ideally 1 product-specific and 1 evergreen).",
+    "outcome": "Concept approved for the ROH sub-brand; ROH range onboarded to Amazon and eBay AU (12 ASINs). The comparison table in the design file is still placeholder content. No sales numbers recorded.",
+    "sources": "Asana: ROH | A+ | Art Direction (1210425305624443); NAK Hair | ROH | A+ | Art Direction (1210015230682637); ROH SF Concept edits (1210015231098867). Module-by-module purpose lines marked [CONFIRM] are inferred from layout, not from a brief.",
+    "web_hero": "amazon/roh-nak-hair/ROH_Desktop_Full_2x.jpg"
+  },
+  {
+    "project": "superfeet",
+    "title": "Superfeet",
+    "type": "Storefront rebrand (Amazon)",
+    "platform": "Amazon US",
+    "folder": "03-Superfeet",
+    "hero": "Superfeet_Home_Full_2x.png",
+    "modules": [
+      {
+        "name": "Full page",
+        "file": "Superfeet_Home_Full_2x.png",
+        "purpose": "Whole Run Pacer Elite storefront page (V2), exported at 2x from Figma. Excludes Amazon UI chrome.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Full_2x.jpg"
+      },
+      {
+        "name": "Hero",
+        "file": "Superfeet_Home_Module-01-Hero_2x.png",
+        "purpose": "Opening hero banner with the Superfeet wordmark over running imagery.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-01-Hero_2x.jpg"
+      },
+      {
+        "name": "Navigation",
+        "file": "Superfeet_Home_Module-02-Navigation_2x.png",
+        "purpose": "Store nav bar: Follow, Home/Run/Hike/Work tabs, search.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-02-Navigation_2x.jpg"
+      },
+      {
+        "name": "Run Pacer Elite banner",
+        "file": "Superfeet_Home_Module-03-Banner_2x.png",
+        "purpose": "Lime brand bar naming the product page: Run Pacer Elite.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-03-Banner_2x.jpg"
+      },
+      {
+        "name": "Product and headline",
+        "file": "Superfeet_Home_Module-04-Intro_2x.png",
+        "purpose": "Product tile beside a headline tile: go farther, faster and feel better.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-04-Intro_2x.jpg"
+      },
+      {
+        "name": "Energy on Demand and Carbitex plate",
+        "file": "Superfeet_Home_Module-05-Energy-Carbitex_2x.png",
+        "purpose": "Two feature tiles: energy return and the carbon fiber plate.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-05-Energy-Carbitex_2x.jpg"
+      },
+      {
+        "name": "SuperRev foam, lift, landing, propulsion",
+        "file": "Superfeet_Home_Module-06-Foam-Lift-Landing_2x.png",
+        "purpose": "Mosaic of foam, stronger lift, softer landing and explosive propulsion tiles.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-06-Foam-Lift-Landing_2x.jpg"
+      },
+      {
+        "name": "Learn more carousel",
+        "file": "Superfeet_Home_Module-07-Learn-More_2x.png",
+        "purpose": "Carousel: not your average insole, with supporting feature tiles.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-07-Learn-More_2x.jpg"
+      },
+      {
+        "name": "Single product highlight",
+        "file": "Superfeet_Home_Module-08-Product-Highlight_2x.png",
+        "purpose": "Large product highlight with gallery, price and add-to-cart.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-08-Product-Highlight_2x.jpg"
+      },
+      {
+        "name": "Shop Our Range",
+        "file": "Superfeet_Home_Module-09-Shop-Range_2x.png",
+        "purpose": "Lime divider bar introducing the range.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-09-Shop-Range_2x.jpg"
+      },
+      {
+        "name": "Product grid: Run Support",
+        "file": "Superfeet_Home_Module-10-Product-Grid-A_2x.png",
+        "purpose": "Run Support high, medium, low arch and women's.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-10-Product-Grid-A_2x.jpg"
+      },
+      {
+        "name": "Product grid: Run Cushion/Comfort",
+        "file": "Superfeet_Home_Module-11-Product-Grid-B_2x.png",
+        "purpose": "Run Comfort and Run Cushion variants.",
+        "web_file": "amazon/superfeet/Superfeet_Home_Module-11-Product-Grid-B_2x.jpg"
+      }
+    ],
+    "intro": "Rebrand of the Superfeet Amazon storefront (home page plus Run, Hike, Work and other sub-pages). The approved US storefront was later cloned for the UK/EU (8 markets, translated).",
+    "role": "Design. [CONFIRM exact personal scope]",
+    "how_it_looks": "Brand-led storefront home built from large hero and feature banners, product module blocks and category sections at 6000px wide. Product modules in the file use dummy content.",
+    "why": "Superfeet asked for a more cohesive storefront. After brand review, every sub-page took one of two layouts, Complex (Run, Hike) or Simple (All-Purpose, Winter, Casual, Sports), so the system stays consistent and scalable. Source: Asana Edit Clarification Meeting.",
+    "goal": "Present the range by use case (Run, Hike, Work, etc.), keep the US look consistent, and reuse the system for the UK/EU stores.",
+    "strategy": "Home approved first, then sub-pages by template. Amazon module limits shaped the work: a three-image module could not hold three same-size squares, so Run, Hike and Work moved to four blocks. EU: one Figma file, translated tabs for UK, DE, IT, ES, FR, NL, PL, SE. A 'Storefront 2.0' refresh was requested by the brand.",
+    "outcome": "US storefront uploaded to Amazon on June 5 and live; post-upload fixes done. EU/UK storefront built and exported for 8 markets, 12 desktop + 12 mobile pages each. No sales numbers recorded.",
+    "sources": "Asana: Superfeet | SF | Edit Clarification Meeting (1213535357803657); Edits for upload (1216806357216997); Superfeet EU | SF (1216733061039719) and subtasks; Storefront | Image Stacks (1216464677569296). Missing exports: 02 Navigation (1808:23341), 14 and 17 Product Grids (1808:23400, 1808:23403). No full-page image (page exceeds Figma export size cap).",
+    "web_hero": "amazon/superfeet/Superfeet_Home_Full_2x.jpg"
+  },
+  {
+    "project": "fill-rite",
+    "title": "Fill-Rite",
+    "type": "Amazon Storefront",
+    "platform": "Amazon US",
+    "folder": "04-Fill-Rite",
+    "hero": "Fill-Rite_Home_Desktop_Full_2x.png",
+    "modules": [
+      {
+        "name": "Full page (desktop)",
+        "file": "Fill-Rite_Home_Desktop_Full_2x.png",
+        "purpose": "Complete home page.",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg"
+      },
+      {
+        "name": "Full page (mobile)",
+        "file": "Fill-Rite_Home_Mobile_Full_2x.png",
+        "purpose": "Mobile build.",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Mobile_Full_2x.jpg"
+      },
+      {
+        "name": "01 Brand header",
+        "file": "Fill-Rite_Home_Module-01_2x.png",
+        "purpose": "Brand identity and navigation anchor (existing main banner kept).",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Module-01_2x.jpg"
+      },
+      {
+        "name": "02 Follow banner",
+        "file": "Fill-Rite_Home_Module-02_2x.png",
+        "purpose": "Prompts shoppers to follow the store.",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Module-02_2x.jpg"
+      },
+      {
+        "name": "03 Hero",
+        "file": "Fill-Rite_Home_Module-03_2x.png",
+        "purpose": "Hero video frame that sells the brand promise.",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Module-03_2x.jpg"
+      },
+      {
+        "name": "04 Category tiles",
+        "file": "Fill-Rite_Home_Module-04-Category-Tiles_2x.png",
+        "purpose": "Entry tiles into each product category.",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Module-04-Category-Tiles_2x.jpg"
+      },
+      {
+        "name": "05 H-Series",
+        "file": "Fill-Rite_Home_Module-05-H-Series_2x.png",
+        "purpose": "Sub-nav banner for the H-Series pumps.",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Module-05-H-Series_2x.jpg"
+      },
+      {
+        "name": "06 NX25 Series",
+        "file": "Fill-Rite_Home_Module-06-NX25-Series_2x.png",
+        "purpose": "Sub-nav banner for the NX25 series.",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Module-06-NX25-Series_2x.jpg"
+      },
+      {
+        "name": "07 FR700 Series",
+        "file": "Fill-Rite_Home_Module-07-FR700-Series_2x.png",
+        "purpose": "Sub-nav banner for the FR700 series.",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Module-07-FR700-Series_2x.jpg"
+      },
+      {
+        "name": "08 FR300 Series",
+        "file": "Fill-Rite_Home_Module-08-FR300-Series_2x.png",
+        "purpose": "Sub-nav banner for the FR300 series.",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Module-08-FR300-Series_2x.jpg"
+      },
+      {
+        "name": "09 Follow banner",
+        "file": "Fill-Rite_Home_Module-09_2x.png",
+        "purpose": "Shop-all bar before the grid.",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Module-09_2x.jpg"
+      },
+      {
+        "name": "10 Product grid",
+        "file": "Fill-Rite_Home_Module-10-Product-Grid_2x.png",
+        "purpose": "Product grid (placeholder boxes in file).",
+        "web_file": "amazon/fill-rite/Fill-Rite_Home_Module-10-Product-Grid_2x.jpg"
+      }
+    ],
+    "intro": "New Amazon storefront for Fill-Rite fuel transfer pumps. Home page plus a sub-nav banner for each product series.",
+    "role": "Design. [CONFIRM exact personal scope]",
+    "how_it_looks": "Industrial, product-led. Brand header, hero video frame, category tiles, then one banner per series (H-Series, NX25, FR700, FR300) and a product grid.",
+    "why": "The brand had few assets, so the design fills a provided wireframe and uses sub-nav banners to separate each product type in the range. Source: Asana Art Direction.",
+    "goal": "Give pump buyers a clear way into each series and a professional brand home on Amazon.",
+    "strategy": "Keep the brand's main banner at the top, fill the wireframe content, then create a header banner for each sub-page so each product type has its own entry point.",
+    "outcome": "Storefront delivered. Later the brand relationship ended (inventory removal and liquidation orders, 2026), so this is a portfolio piece. Product grid in the file uses placeholders.",
+    "sources": "Asana: Fill-Rite, Storefront | Art direction (1209184908691365).",
+    "web_hero": "amazon/fill-rite/Fill-Rite_Home_Desktop_Full_2x.jpg"
+  },
+  {
+    "project": "megafood",
+    "title": "MegaFood",
+    "type": "Brand Story, Concept B",
+    "platform": "Amazon US",
+    "folder": "05-MegaFood",
+    "hero": "MegaFood_V2_Desktop-Mockup_2x.png",
+    "modules": [
+      {
+        "name": "Desktop mockup",
+        "file": "MegaFood_V2_Desktop-Mockup_2x.png",
+        "purpose": "Brand Story as it appears on the page.",
+        "web_file": "amazon/megafood/MegaFood_V2_Desktop-Mockup_2x.jpg"
+      },
+      {
+        "name": "All cards overview",
+        "file": "MegaFood_V2_Page2_Modules-Overview_2x.png",
+        "purpose": "All cards in order.",
+        "web_file": "amazon/megafood/MegaFood_V2_Page2_Modules-Overview_2x.jpg"
+      },
+      {
+        "name": "Card 1",
+        "file": "MegaFood_V2_Module-1_2x.png",
+        "purpose": "Opening brand card. [CONFIRM content]",
+        "web_file": "amazon/megafood/MegaFood_V2_Module-1_2x.jpg"
+      },
+      {
+        "name": "Card 2",
+        "file": "MegaFood_V2_Module-2_2x.png",
+        "purpose": "[CONFIRM content]",
+        "web_file": "amazon/megafood/MegaFood_V2_Module-2_2x.jpg"
+      },
+      {
+        "name": "Card 3",
+        "file": "MegaFood_V2_Module-3_2x.png",
+        "purpose": "[CONFIRM content]",
+        "web_file": "amazon/megafood/MegaFood_V2_Module-3_2x.jpg"
+      },
+      {
+        "name": "Card 4",
+        "file": "MegaFood_V2_Module-4_2x.png",
+        "purpose": "[CONFIRM content]",
+        "web_file": "amazon/megafood/MegaFood_V2_Module-4_2x.jpg"
+      },
+      {
+        "name": "Card 5",
+        "file": "MegaFood_V2_Module-5_2x.png",
+        "purpose": "[CONFIRM content]",
+        "web_file": "amazon/megafood/MegaFood_V2_Module-5_2x.jpg"
+      },
+      {
+        "name": "Card 6",
+        "file": "MegaFood_V2_Module-6_2x.png",
+        "purpose": "[CONFIRM content]",
+        "web_file": "amazon/megafood/MegaFood_V2_Module-6_2x.jpg"
+      },
+      {
+        "name": "Card 7",
+        "file": "MegaFood_V2_Module-7_2x.png",
+        "purpose": "[CONFIRM content]",
+        "web_file": "amazon/megafood/MegaFood_V2_Module-7_2x.jpg"
+      },
+      {
+        "name": "Card 9",
+        "file": "MegaFood_V2_Module-9_2x.png",
+        "purpose": "[CONFIRM content]",
+        "web_file": "amazon/megafood/MegaFood_V2_Module-9_2x.jpg"
+      }
+    ],
+    "intro": "Brand Story for MegaFood's refreshed brand, built as a scrollable set of cards for Amazon.",
+    "role": "Design. [CONFIRM exact personal scope]",
+    "how_it_looks": "Warm, simple and credible. Cards mirror the approved Shoppable Collections designs; one version uses a colour background, the other a warm lifestyle image.",
+    "why": "Shoppable Collections was still in beta and not visible to all shoppers, so the Brand Story makes sure every Amazon customer sees the new branding. Source: Asana Concept/Production.",
+    "goal": "Roll the new MegaFood branding across all Amazon customer experiences with high fidelity and no new concepts.",
+    "strategy": "Format adaptation, not a redesign. Copy and hierarchy carried straight over. V1 mirrors the colour background. V2 adds one intentional change: a lifestyle image as the main background, since Brand Story supports image backgrounds. [CONFIRM which version is 'Concept B' (assumed V2 here)].",
+    "outcome": "Approved Brand Story delivered, then resized to Walmart 16:9 Brand Highlights as a pilot.",
+    "sources": "Asana: MegaFood | Brand Story | Concept/Production (1212984097738071); Walmart Resize Art Direction (1217871193387623).",
+    "web_hero": "amazon/megafood/MegaFood_V2_Desktop-Mockup_2x.jpg"
+  },
+  {
+    "project": "eltamd",
+    "title": "EltaMD",
+    "type": "Walmart A+",
+    "platform": "Walmart",
+    "folder": "06-EltaMD",
+    "hero": "EltaMD_Walmart-APlus_Desktop-Mockup_2x.png",
+    "modules": [
+      {
+        "name": "Desktop mockup",
+        "file": "EltaMD_Walmart-APlus_Desktop-Mockup_2x.png",
+        "purpose": "All six modules stacked in the Walmart page view.",
+        "web_file": "amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg"
+      },
+      {
+        "name": "M1 Brand messaging",
+        "file": "EltaMD_Module_M1-Brand-Messaging_2x.png",
+        "purpose": "Opens with the dermatologist in clinic and the #1 Dermatologist Recommended claim.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M1-Brand-Messaging_2x.jpg"
+      },
+      {
+        "name": "M2 Key ingredients",
+        "file": "EltaMD_Module_M2-Key-Ingredients_2x.png",
+        "purpose": "Four key ingredients (Zinc Oxide and Octinoxate, Vitamin E, 5% Niacinamide, Iron Oxide) and what each does.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M2-Key-Ingredients_2x.jpg"
+      },
+      {
+        "name": "M3 How to use",
+        "file": "EltaMD_Module_M3-How-to-Use_2x.png",
+        "purpose": "Two-step application: pump into hand, apply to face and neck 15 minutes before sun.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M3-How-to-Use_2x.jpg"
+      },
+      {
+        "name": "M4 Product specs",
+        "file": "EltaMD_Module_M4-Product-Specs_2x.png",
+        "purpose": "Four trust icons: fragrance-free, paraben-free, noncomedogenic, dermatologically tested.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M4-Product-Specs_2x.jpg"
+      },
+      {
+        "name": "M5 Product benefits",
+        "file": "EltaMD_Module_M5-Product-Benefits_2x.png",
+        "purpose": "Suited for sensitive and acne-prone skin; lightweight, invisible on skin.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M5-Product-Benefits_2x.jpg"
+      },
+      {
+        "name": "M6 Proven results",
+        "file": "EltaMD_Module_M6-Proven-Results_2x.png",
+        "purpose": "Clinical proof point: +40% skin texture improvement in a 12-week study.",
+        "web_file": "amazon/eltamd/EltaMD_Module_M6-Proven-Results_2x.jpg"
+      }
+    ],
+    "intro": "Walmart A+ ('About the Brand') for EltaMD, the dermatologist-trusted skincare brand. Template system reused for new SKUs.",
+    "role": "Design. [CONFIRM exact personal scope]",
+    "how_it_looks": "Clean, clinical, soft skincare palette. Six module types in a repeatable template with brand and stock ingredient imagery.",
+    "why": "The template keeps all SKUs consistent, matches EltaMD's visual language (colour, type, tone, spacing) and avoids AI-generated images; stock is allowed for ingredients only.",
+    "goal": "Explain what each product does, how to use it and why to trust it, within Walmart's compliance rules.",
+    "strategy": "Build once, apply to SKUs. Module order: brand message > key ingredients > how to use > benefits > specs > proven results. Reused for 3 new SKUs (Body Cream, Hand Cream, Moisture Seal). The Walmart template also served as a reference for other brands.",
+    "outcome": "Template applied to new SKUs for a July 2026 launch. [CONFIRM] The static ads part of this project has not been located.",
+    "sources": "Asana: EltaMD | IS + A+, New Products | A+ | Production (1216405780424602); Metagenics WM A+ (references EltaMD file). Module purpose lines are inferred from module names.",
+    "web_hero": "amazon/eltamd/EltaMD_Walmart-APlus_Desktop-Mockup_2x.jpg"
+  },
+  {
+    "project": "gat-sport",
+    "title": "GAT Sport Nitraflex Advanced",
+    "type": "Amazon Image Stack",
+    "platform": "Amazon",
+    "folder": "09-GAT-Sport",
+    "hero": "GAT_ImageStack_Overview_White.png",
+    "modules": [
+      {
+        "name": "Overview on white",
+        "file": "GAT_ImageStack_Overview_White.png",
+        "purpose": "All nine panels in one view on a white backdrop.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_Overview_White.jpg"
+      },
+      {
+        "name": "Wireframe overview",
+        "file": "GAT_Wireframe_Overview_2x.png",
+        "purpose": "Lo-fi wireframe of the stack with the data note behind each panel.",
+        "web_file": "amazon/gat-sport/GAT_Wireframe_Overview_2x.jpg"
+      },
+      {
+        "name": "01 Hero",
+        "file": "GAT_ImageStack_01-Hero_2x.png",
+        "purpose": "Clean white-background product hero.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_01-Hero_2x.jpg"
+      },
+      {
+        "name": "02 Clean energy + pumps",
+        "file": "GAT_ImageStack_02-Clean-Energy-Pumps_2x.png",
+        "purpose": "Value proposition: 325mg clean energy, clinically dosed pumps, three benefits.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_02-Clean-Energy-Pumps_2x.jpg"
+      },
+      {
+        "name": "03 Tested for quality",
+        "file": "GAT_ImageStack_03-Tested-For-Quality_2x.png",
+        "purpose": "Trust: third-party tested, clinically dosed, cGMP manufactured.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_03-Tested-For-Quality_2x.jpg"
+      },
+      {
+        "name": "04 Explosive energy, laser focus",
+        "file": "GAT_ImageStack_04-Explosive-Energy-Laser-Focus_2x.png",
+        "purpose": "Outcome: gym performance scene.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_04-Explosive-Energy-Laser-Focus_2x.jpg"
+      },
+      {
+        "name": "05 Clinically dosed",
+        "file": "GAT_ImageStack_05-Clinically-Dosed_2x.png",
+        "purpose": "Mechanism: caffeine > energy, beta-alanine > endurance, Nitrosigine > pumps, electrolytes > hydration.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_05-Clinically-Dosed_2x.jpg"
+      },
+      {
+        "name": "06 Why Nitraflex stands apart",
+        "file": "GAT_ImageStack_06-Why-Nitraflex-Stands-Apart_2x.png",
+        "purpose": "Differentiation table against others.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_06-Why-Nitraflex-Stands-Apart_2x.jpg"
+      },
+      {
+        "name": "07 How to use",
+        "file": "GAT_ImageStack_07-How-To-Use_2x.png",
+        "purpose": "Objection handling: start with half a scoop, adjust water, shake 10-15 seconds.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_07-How-To-Use_2x.jpg"
+      },
+      {
+        "name": "08 Supplement facts",
+        "file": "GAT_ImageStack_08-Supplement-Facts_2x.png",
+        "purpose": "Rebuilt supplement facts panel.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_08-Supplement-Facts_2x.jpg"
+      },
+      {
+        "name": "09 For serious training",
+        "file": "GAT_ImageStack_09-For-Serious-Training_2x.png",
+        "purpose": "Brand identity: 25+ years, legacy badging.",
+        "web_file": "amazon/gat-sport/GAT_ImageStack_09-For-Serious-Training_2x.jpg"
+      }
+    ],
+    "intro": "Nine-panel Amazon image stack for GAT Sport Nitraflex Advanced pre-workout (Version 1), built from the conversion audit.",
+    "role": "Design. [CONFIRM exact personal scope]",
+    "strategy": "Panels follow the audit wireframe: hero, value proposition, trust, mechanism, objection handling (how to use), differentiation, outcome, supplement facts, brand identity. Each panel is tied to a data point (caffeine = 72% revenue driver, beta-alanine = 79% category sales driver, taste and solubility = top complaints, banned-substance tested = high-impact attribute).",
+    "outcome": "[CONFIRM]",
+    "sources": "Figma files only. Module purposes inferred from layer names and copy.",
+    "web_hero": "amazon/gat-sport/GAT_ImageStack_Overview_White.jpg"
+  },
+  {
+    "project": "keeps",
+    "title": "Keeps",
+    "type": "Premium A+",
+    "platform": "Amazon",
+    "folder": "10-Keeps",
+    "hero": "Keeps_Premium-APlus_Desktop-Mockup_2x.png",
+    "modules": [
+      {
+        "name": "Desktop mockup",
+        "file": "Keeps_Premium-APlus_Desktop-Mockup_2x.png",
+        "purpose": "All five modules stacked in the Amazon page view.",
+        "web_file": "amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg"
+      },
+      {
+        "name": "M1 Brand message",
+        "file": "Keeps_Module_M1_2x.png",
+        "purpose": "Do something about it. Physician-backed hair regrowth intro.",
+        "web_file": "amazon/keeps/Keeps_Module_M1_2x.jpg"
+      },
+      {
+        "name": "M2 Thinning hair",
+        "file": "Keeps_Module_M2_2x.png",
+        "purpose": "Four proof points on physician-backed, clinically studied, honest timelines and daily routine, with press logos.",
+        "web_file": "amazon/keeps/Keeps_Module_M2_2x.jpg"
+      },
+      {
+        "name": "M3 Real results",
+        "file": "Keeps_Module_M3_2x.png",
+        "purpose": "Before and after scalp photos after 4 to 6 months of use.",
+        "web_file": "amazon/keeps/Keeps_Module_M3_2x.jpg"
+      },
+      {
+        "name": "M4 Product explainer",
+        "file": "Keeps_Module_M4_2x.png",
+        "purpose": "What it is, how it works, who it is for, with Minoxidil Solution 5% copy.",
+        "web_file": "amazon/keeps/Keeps_Module_M4_2x.jpg"
+      },
+      {
+        "name": "M5 What to expect",
+        "file": "Keeps_Module_M5_2x.png",
+        "purpose": "Four-stage timeline: weeks 1-6, month 2-3, month 4-6, month 6+.",
+        "web_file": "amazon/keeps/Keeps_Module_M5_2x.jpg"
+      }
+    ],
+    "intro": "Premium A+ concept for Keeps (hair regrowth, Minoxidil) across five modular sections.",
+    "role": "Design. [CONFIRM exact personal scope]",
+    "strategy": "Physician-backed, honest-timeline messaging. Module order: brand message, thinning hair proof points, real results, product explainer, what to expect.",
+    "outcome": "[CONFIRM]",
+    "sources": "Figma files only. Module purposes inferred from layer names and copy.",
+    "web_hero": "amazon/keeps/Keeps_Premium-APlus_Desktop-Mockup_2x.jpg"
+  },
+  {
+    "project": "goodyear",
+    "title": "Goodyear",
+    "type": "Premium A+",
+    "platform": "Amazon",
+    "folder": "11-Goodyear",
+    "hero": "Goodyear_Premium-APlus_Desktop-Mockup_2x.png",
+    "modules": [
+      {
+        "name": "Desktop mockup",
+        "file": "Goodyear_Premium-APlus_Desktop-Mockup_2x.png",
+        "purpose": "All five modules stacked in the Amazon page view.",
+        "web_file": "amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg"
+      },
+      {
+        "name": "M1",
+        "file": "Goodyear_Module_M1_2x.png",
+        "purpose": "Premium full-image module 1. [CONFIRM purpose]",
+        "web_file": "amazon/goodyear/Goodyear_Module_M1_2x.jpg"
+      },
+      {
+        "name": "M2",
+        "file": "Goodyear_Module_M2_2x.png",
+        "purpose": "Premium full-image module 2. [CONFIRM purpose]",
+        "web_file": "amazon/goodyear/Goodyear_Module_M2_2x.jpg"
+      },
+      {
+        "name": "M3",
+        "file": "Goodyear_Module_M3_2x.png",
+        "purpose": "Premium full-image module 3. [CONFIRM purpose]",
+        "web_file": "amazon/goodyear/Goodyear_Module_M3_2x.jpg"
+      },
+      {
+        "name": "M4",
+        "file": "Goodyear_Module_M4_2x.png",
+        "purpose": "Premium full-image module 4. [CONFIRM purpose]",
+        "web_file": "amazon/goodyear/Goodyear_Module_M4_2x.jpg"
+      },
+      {
+        "name": "M5",
+        "file": "Goodyear_Module_M5_2x.png",
+        "purpose": "Premium full-image module 5. [CONFIRM purpose]",
+        "web_file": "amazon/goodyear/Goodyear_Module_M5_2x.jpg"
+      }
+    ],
+    "intro": "Premium A+ for Goodyear built from full-image premium modules.",
+    "role": "Design. [CONFIRM exact personal scope]",
+    "strategy": "Five full-width image modules in a desktop mockup.",
+    "outcome": "[CONFIRM]",
+    "sources": "Figma files only. Module purposes inferred from layer names and copy.",
+    "web_hero": "amazon/goodyear/Goodyear_Premium-APlus_Desktop-Mockup_2x.jpg"
+  },
+  {
+    "project": "alpino",
+    "title": "Alpino",
+    "type": "Storefront and Premium A+ (Amazon)",
+    "platform": "Amazon India",
+    "folder": "12-Alpino",
+    "hero": "Alpino_Store_Desktop_Full_2x.png",
+    "modules": [
+      {
+        "name": "Storefront full page",
+        "file": "Alpino_Store_Desktop_Full_2x.png",
+        "purpose": "Whole storefront home, sections stitched to one width.",
+        "web_file": "amazon/alpino/Alpino_Store_Desktop_Full_2x.jpg"
+      },
+      {
+        "name": "Premium A+ full",
+        "file": "Alpino_Premium-APlus_Desktop-Mockup_2x.png",
+        "purpose": "All 8 A+ modules stacked.",
+        "web_file": "amazon/alpino/Alpino_Premium-APlus_Desktop-Mockup_2x.jpg"
+      },
+      {
+        "name": "Banner, nav and Oats header",
+        "file": "Alpino_Store_Module-01_2x.png",
+        "purpose": "Brand banner, store nav and OATS section header.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-01_2x.jpg"
+      },
+      {
+        "name": "Super Oats hero",
+        "file": "Alpino_Store_Module-02_2x.png",
+        "purpose": "Super Oats hero banner.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-02_2x.jpg"
+      },
+      {
+        "name": "Oats tiles",
+        "file": "Alpino_Store_Module-03_2x.png",
+        "purpose": "Four flavour tiles: Chocolate, Honey, Overnight, Unsweetened.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-03_2x.jpg"
+      },
+      {
+        "name": "Peanut Butter header",
+        "file": "Alpino_Store_Module-04_2x.png",
+        "purpose": "PEANUT BUTTER section header.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-04_2x.jpg"
+      },
+      {
+        "name": "Peanut Butter hero",
+        "file": "Alpino_Store_Module-05_2x.png",
+        "purpose": "Peanut butter range hero banner.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-05_2x.jpg"
+      },
+      {
+        "name": "Peanut Butter tiles and Muesli header",
+        "file": "Alpino_Store_Module-06_2x.png",
+        "purpose": "Natural and Dark Chocolate peanut butter tiles, then MUESLI header.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-06_2x.jpg"
+      },
+      {
+        "name": "Super Muesli hero",
+        "file": "Alpino_Store_Module-07_2x.png",
+        "purpose": "Super Muesli hero banner.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-07_2x.jpg"
+      },
+      {
+        "name": "Muesli tiles and Peanut Protein header",
+        "file": "Alpino_Store_Module-08_2x.png",
+        "purpose": "Four Super Muesli flavour tiles, then PEANUT PROTEIN header.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-08_2x.jpg"
+      },
+      {
+        "name": "Peanut Protein banner",
+        "file": "Alpino_Store_Module-09_2x.png",
+        "purpose": "Supernatural Peanut Protein banner.",
+        "web_file": "amazon/alpino/Alpino_Store_Module-09_2x.jpg"
+      },
+      {
+        "name": "A+ Module 1",
+        "file": "Alpino_APlus_Module_M1_2x.png",
+        "purpose": "Opening brand banner: Oats ne meri zindagi badal di.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M1_2x.jpg"
+      },
+      {
+        "name": "A+ Module 2",
+        "file": "Alpino_APlus_Module_M2_2x.png",
+        "purpose": "Masala Oats and Super Oats range.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M2_2x.jpg"
+      },
+      {
+        "name": "A+ Module 3",
+        "file": "Alpino_APlus_Module_M3_2x.png",
+        "purpose": "Comparison table: Alpino vs other brand.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M3_2x.jpg"
+      },
+      {
+        "name": "A+ Module 4",
+        "file": "Alpino_APlus_Module_M4_2x.png",
+        "purpose": "Transformed 35,00,000+ mornings, social proof.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M4_2x.jpg"
+      },
+      {
+        "name": "A+ Module 5",
+        "file": "Alpino_APlus_Module_M5_2x.png",
+        "purpose": "What's inside every bowl: ingredients.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M5_2x.jpg"
+      },
+      {
+        "name": "A+ Module 6",
+        "file": "Alpino_APlus_Module_M6_2x.png",
+        "purpose": "100% Australian oats, powdered jaggery, nuts and seeds.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M6_2x.jpg"
+      },
+      {
+        "name": "A+ Module 7",
+        "file": "Alpino_APlus_Module_M7_2x.png",
+        "purpose": "27G protein, usage steps and dark chocolate taste.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M7_2x.jpg"
+      },
+      {
+        "name": "A+ Module 8",
+        "file": "Alpino_APlus_Module_M8_2x.png",
+        "purpose": "High Protein Dark Chocolate Oats closing banner.",
+        "web_file": "amazon/alpino/Alpino_APlus_Module_M8_2x.jpg"
+      }
+    ],
+    "web_hero": "amazon/alpino/Alpino_Store_Desktop_Full_2x.jpg"
+  },
+  {
+    "project": "foxtale",
+    "title": "Foxtale",
+    "type": "Storefront (Amazon)",
+    "platform": "Amazon India",
+    "folder": "13-Foxtale",
+    "hero": "Foxtale_Store_Desktop_Full_2x.png",
+    "modules": [
+      {
+        "name": "Storefront full page",
+        "file": "Foxtale_Store_Desktop_Full_2x.png",
+        "purpose": "Whole storefront home, sections stitched to one width.",
+        "web_file": "amazon/foxtale/Foxtale_Store_Desktop_Full_2x.jpg"
+      },
+      {
+        "name": "Logo and nav",
+        "file": "Foxtale_Store_Module-01_2x.png",
+        "purpose": "Foxtale logo with tagline and store navigation.",
+        "web_file": "amazon/foxtale/Foxtale_Store_Module-01_2x.jpg"
+      },
+      {
+        "name": "Hero grid",
+        "file": "Foxtale_Store_Module-02_2x.png",
+        "purpose": "Hero banner grid: campaign, serum and product tiles.",
+        "web_file": "amazon/foxtale/Foxtale_Store_Module-02_2x.jpg"
+      },
+      {
+        "name": "Best-sellers",
+        "file": "Foxtale_Store_Module-03_2x.png",
+        "purpose": "BEST-SELLERS header with four product tiles.",
+        "web_file": "amazon/foxtale/Foxtale_Store_Module-03_2x.jpg"
+      },
+      {
+        "name": "Shop by concern",
+        "file": "Foxtale_Store_Module-04_2x.png",
+        "purpose": "SHOP BY CONCERN header with four concern tiles.",
+        "web_file": "amazon/foxtale/Foxtale_Store_Module-04_2x.jpg"
+      }
+    ],
+    "web_hero": "amazon/foxtale/Foxtale_Store_Desktop_Full_2x.jpg"
+  }
+]
