@@ -69,3 +69,39 @@
   - Updated `Pattern-Website/index.html` with `Esc to Main Site` (`13px Arial`, `#009BFF`) collapsing to `40×40` `×` on scroll, `Scroll to explore ↓`, `scrollTo(0, 0)` on load, and `.browsing` navbar layout.
   - Added **Amazon Variation Builder** (`work/amazon-variation-builder/`, `assets/work/amazon-variation-builder/`, `work/index.html` TAB 02, `js/pw-data.js`).
 - **Open TODOs:** None.
+
+### 2026-12-19 — Handoff reviewed
+- **Changed:** Appended this session entry to `HANDOFF.md`; no website behavior changed.
+- **Verification:** Read the handoff and checked Git status; localhost and live testing were not applicable.
+- **Pushed commits:** None (`main`, `gh-pages`, and `pattern-v1` were not pushed).
+- **Open TODOs:** Await the requested portfolio task. `Portfolio V3/` was already untracked when this session began.
+
+### 2026-12-19 — Local preview attempt
+- **Changed:** Updated `HANDOFF.md` only; no website behavior changed.
+- **Verification:** Starting the `Portfolio V2` server on port 8088 failed with `PermissionError: Operation not permitted`; localhost preview was not verified.
+- **Pushed commits:** None (`main`, `gh-pages`, and `pattern-v1`).
+- **Open TODOs:** Start the local server outside the restricted execution environment to preview the portfolio. Ignore `Portfolio V3/` per user instruction.
+
+### 2026-12-20 — Pattern button hover
+- **Changed:** `Portfolio V2/index.html` removes the blue hover shadow from the “Explore Two Years at Pattern here” button while retaining its hover movement.
+- **Verification:** Reloaded `http://localhost:8088/` and hovered the button; computed `box-shadow` was `none`. Live verification not applicable.
+- **Pushed commits:** None (`main`, `gh-pages`, and `pattern-v1`).
+- **Open TODOs:** None for this change; ignore `Portfolio V3/` per user instruction.
+
+### 2026-12-20 — Live deployment requested
+- **Changed:** Updated `HANDOFF.md`; the previously tested Pattern button hover change remains in `Portfolio V2/index.html`.
+- **Verification:** Local hover was verified in the preceding entry. `git status` shows the two intended modified files; `git remote -v` returned no configured remote in this environment. Live deployment was not verified.
+- **Pushed commits:** None (`main`, `gh-pages`, and `pattern-v1`); Git metadata is read-only and no GitHub connector or approval link is available in this session.
+- **Open TODOs:** Deploy the tested change to all three branches from an environment with Git write access and the documented GitHub remote. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — GitHub access check
+- **Changed:** Updated `HANDOFF.md` only; the tested hover change remains local.
+- **Verification:** GitHub connector read the `main`, `gh-pages`, and `pattern-v1` homepage files; a requested `main` update returned HTTP 403, resource not accessible by integration. No live changes were made.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** User must grant the GitHub app repository write access, then deploy and verify all branches. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Pattern hover change deployed
+- **Changed:** `Portfolio V2/index.html` and the `gh-pages` root `index.html` remove the Pattern button's hover glow while keeping its hover movement; `HANDOFF.md` records this work.
+- **Verification:** Localhost and `https://ahaduddin.com/` both returned `box-shadow: none` while the button was hovered. The `pattern-v1` homepage matches `Pattern-Website/index.html` by Git blob SHA; the Pattern site was not changed or retested.
+- **Pushed commits:** `main` website change `36bf859b4c75dc36b63dd1e47b101d6c8d7cb791`; `gh-pages` `25f7eb2692893c8e054d71baa793e8cf41c7b1d0`; `pattern-v1` unchanged at `2c8bb2e33f642582a382fc12f06363fd1d1c9050` (no new push). The handoff log is recorded in a subsequent main commit.
+- **Open TODOs:** Local Git metadata is read-only and the local `main` checkout has not been advanced to the GitHub connector commits; reconcile it before future Git operations. Ignore `Portfolio V3/`.
