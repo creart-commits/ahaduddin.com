@@ -175,3 +175,10 @@
   - Updated `wilton-aplus` in `Portfolio V2/js/pw-data.js` (`?v=17` in `Portfolio V2/work/index.html`) and `Portfolio V2/work/wilton-aplus/index.html` to render the single stitched `Wilton-Aplus-Full.webp`.
 - **Verification:** Verified on `http://localhost:8088/work/?open=wilton-aplus` and `http://localhost:8088/work/wilton-aplus/` (`1900×4700`).
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Great Lakes Wellness Panel 09 Thumbnail & Top-5 Placement
+- **Changed:**
+  - Updated `great-lakes-wellness` card thumbnail to `assets/amazon/great-lakes-wellness/GLW-IS-08.webp` (panel `09`, centered) and placed `Great Lakes Wellness` at **#5** in `Portfolio V2/work/index.html` (`tab-all` and `tab-01`), `Portfolio V2/index.html`, and `Portfolio V2/rep/exp1/index.html`.
+- **Verification:** Verified on `http://localhost:8088/` across `/`, `/work/` (`All`), and `/work/#tab-01` (`Amazon & E-Com`).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
