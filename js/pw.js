@@ -80,6 +80,8 @@ function fill(s){
     var im=f.querySelector('img');
     im.loading=idx<3?'eager':'lazy';
     im.src='../'+it.f;im.alt=it.n;im.classList.add('ld');
+    im.setAttribute('data-zoomable','');
+    im.setAttribute('data-zoom-cap',(d.title||'')+(it.n?' · '+it.n:''));
     f.querySelector('b').textContent=it.n;
     f.querySelector('span').textContent=it.p||'';
     return f;
@@ -213,7 +215,7 @@ document.addEventListener('click',function(e){
   var a=e.target.closest('a.v2-proj[href*="../work/"]');
   if(a&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){
     var m=a.getAttribute('href').match(/\.\.\/work\/([a-z0-9-]+)\//);
-    if(m&&PW_DATA[m[1]]){
+    if(m&&m[1]!=='ai-all-images'&&PW_DATA[m[1]]){
       e.preventDefault();
       e.stopPropagation();
       e.stopImmediatePropagation();
