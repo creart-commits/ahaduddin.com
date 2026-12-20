@@ -364,3 +364,9 @@
 - **Verification:** User explicitly requested direct publishing without localhost preview. Inline scripts parsed with Node; all Pattern image-stack and brand-story projects have grid layouts; thumbnail files exist; the Pattern `#trim` SVG remains unchanged. Live checks pending; no performance benchmark performed.
 - **Pushed commits:** Pending; previous heads main a88f03dba1162d8cfe22c47910c908a97cda6067, gh-pages e3529e6f13e9caf5cf5a80168918fdc48d35b012, pattern-v1 fb2335dc0de04933f60363ab1f5ef302f6a52fe7.
 - **Open TODOs:** Publish and verify all three branches, including actual transition and intro reveal on desktop/mobile. Archive gate remains a client-side convenience; local Git metadata is stale. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Thumbnail and transition deployment
+- **Changed:** Published the NAK Hair and Wahl thumbnails, Pattern project grids, expanded pill transition and intro clipping correction described in the preceding entry.
+- **Verification:** Node parsed all modified inline scripts and the Pattern hairline SVG is unchanged. Localhost testing was skipped at the user's explicit request. Immediately after pushing, the live Pattern site still served the previous thumbnail URLs, so propagation and visual verification of the new release are outstanding.
+- **Pushed commits:** `main` fcb387b0f259039f956b7e01f3e7bf25b6f0cfc9; `gh-pages` 2893a0309e78b18efae28621b579ba400414de89; `pattern-v1` 08f04b883431ca4bc7646e04e64e2f8630bbc845.
+- **Open TODOs:** Check live propagation, test transition and grids, including on mobile; archive gate is convenience-only; local Git checkout is stale. Ignore `Portfolio V3/`.
