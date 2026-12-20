@@ -50,6 +50,12 @@
     padding: 0;
     overflow-x: clip !important;
   }
+  html.pattern-loading, html.pattern-loading body {
+    overflow: hidden !important;
+    height: 100%;
+    overscroll-behavior: none;
+    touch-action: none;
+  }
   html.exp1-skip #pattern-root,
   html.exp1-skip #exp1BorderRing {
     display: none !important;
@@ -410,7 +416,7 @@
         <p class="v2-hero-sub">Eight years of Amazon storefronts, brand identities, and tools that save teams hours.</p>
         <div class="v2-hero-actions">
           <a class="mod-btn" href="work/">Explore Work <span class="mod-btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></span></a>
-          <a id="exp1HeroPill" class="exp1-hero-pill" href="https://pattern.ahaduddin.com/" referrerpolicy="unsafe-url">
+          <a id="exp1HeroPill" class="exp1-hero-pill" href="/ahaduddin.com/pattern/" referrerpolicy="unsafe-url">
             <img src="assets/images/ahad.jpg" alt="Ahad Uddin">
             <span>Explore Two Years at <em>Pattern</em> here</span>
           </a>
@@ -704,6 +710,7 @@
 <script id="exp1-fast-js">
   (function () {
     const patRoot = document.getElementById("pattern-root");
+    document.documentElement.classList.add("pattern-loading");
     const ring = document.getElementById("exp1BorderRing");
     const mainRoot = document.getElementById("main-root");
     const headline = document.getElementById("headline");
@@ -740,6 +747,7 @@
 
     if (window.__exp1SkipIntro) {
       patRoot.classList.add("is-done");
+      document.documentElement.classList.remove("pattern-loading");
       ring.classList.add("is-done");
       mainRoot.classList.add("is-active");
       heroPill.classList.add("is-docked");
@@ -802,6 +810,7 @@
         } else {
           heroPill.classList.add("is-docked");
           patRoot.classList.add("is-done");
+          document.documentElement.classList.remove("pattern-loading");
           ring.classList.add("is-done");
           if (typeof window.__triggerHeroWave === "function") {
             window.__triggerHeroWave();
