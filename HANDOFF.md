@@ -25,7 +25,7 @@
 - [Portfolio V2/work/index.html](file:///Users/ahaduddin/Documents/Ahad/Pine/Portfolio/Portfolio%20V2/work/index.html) — Work index with tabs (`All`, `Amazon & E-Com`, `AI & Automations`, `Branding & Web Design`, `Pre AI`, `AI Generation`).
 - `Portfolio V2/work/<slug>/index.html` — Individual case study pages (e.g., `amazon-variation-builder/`, `aplus-compliance-checker/`, `alpino/`, etc.).
 - [Portfolio V2/about/index.html](file:///Users/ahaduddin/Documents/Ahad/Pine/Portfolio/Portfolio%20V2/about/index.html), [Portfolio V2/contact/index.html](file:///Users/ahaduddin/Documents/Ahad/Pine/Portfolio/Portfolio%20V2/contact/index.html), [Portfolio V2/404.html](file:///Users/ahaduddin/Documents/Ahad/Pine/Portfolio/Portfolio%20V2/404.html).
-- [Portfolio V2/rep/index.html](file:///Users/ahaduddin/Documents/Ahad/Pine/Portfolio/Portfolio%20V2/rep/index.html) — Password-gated (`123`) archives & experiments (`rep/v2/` = Pattern V1 archive, `rep/exp1/` = Experiment 1 staging).
+- [Portfolio V2/rep/index.html](file:///Users/ahaduddin/Documents/Ahad/Pine/Portfolio/Portfolio%20V2/rep/index.html) — Password-gated archives & experiments (`rep/v2/` = Pattern V1 archive, `rep/exp1/` = Experiment 1 staging).
 - `Portfolio V2/assets/` — Images, logos (`assets/logos/`), case study screenshots (`assets/work/<slug>/`), and fonts.
 
 ### Pattern Microsite (`Pattern-Website/`)
@@ -334,3 +334,21 @@
 - **Verification:** Localhost:8089 served the gallery with 26 cards and correct category counts; ThriveOn opened and Zyliss displayed its two-column image stack with loaded artwork. Inline scripts compiled and referenced project files exist. Localhost:8088 was tested in the preceding entries.
 - **Pushed commits:** Deployment pending; prior heads main `60f76f4d166a9acfac5640730595d04b38797acb`, gh-pages `8d70cbb5a3a1406543c14a0e293653345e23f53f`, pattern-v1 `2c8bb2e33f642582a382fc12f06363fd1d1c9050`.
 - **Open TODOs:** Publish and verify all three branches; reconcile stale local Git metadata; Ethora still needs its authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Pattern gallery and portfolio deployment
+- **Changed:** Published the Pattern gallery updates and pending Portfolio V2 thumbnails, animation, and loading changes documented above. `Portfolio V2/rep/index.html` was excluded from both branch updates after automatic review rejected its upload because it contains a hard-coded archive password; its cache-version-only local modification remains unpushed.
+- **Verification:** Local checks are documented in the preceding entry. All three GitHub branch updates succeeded; live propagation remains to be checked.
+- **Pushed commits:** `main` `d8f69d91043d3664fe6ad1ba9ce0b486f5d3d3ce`; `gh-pages` `2326cc366a2afe3294ee3651738ccf90e0ed463c`; `pattern-v1` `462bf7268b2d7b94b6850329dfa57afac043ce80`. This log will be recorded in a subsequent main commit.
+- **Open TODOs:** Verify live propagation; archive page cache reference remains unsynced due to the rejected upload; reconcile stale local Git metadata. Ethora still needs its authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Deployment follow-up
+- **Changed:** `HANDOFF.md` only since the site commits above.
+- **Verification:** Immediately after the pushes, the live Pattern site still served the previous 13-card gallery, so Cloudflare propagation was not yet confirmed. Localhost:8089 served 26 cards.
+- **Pushed commits:** Site commits are listed in the previous entry. Uploading this updated handoff was rejected by automatic review because the document contains an archive password, so this final log is local only.
+- **Open TODOs:** Recheck live deployment propagation; resolve the blocked handoff and archive-page updates without exposing a password; local Git metadata remains stale. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Asset loading cleanup
+- **Changed:** `Pattern-Website/index.html` moves 21 inline WebP images and the methodology PDF to `Pattern-Website/artwork/embedded/` without re-encoding, adds lazy loading to below-fold preview thumbnails, and removes a duplicate animation condition. `Portfolio V2/index.html` and `Portfolio V2/rep/exp1/index.html` defer logo loading. Removed the archive password value from this handoff; the user chose to keep the existing client-side archive gate as a convenience, not security.
+- **Verification:** Pattern HTML reduced from 626,411 to 145,139 bytes; localhost:8089 displayed 26 gallery cards without completed broken images and served the PDF (HTTP 200). All five inline scripts parsed; `#trim` markup remained unchanged. On localhost:8088 all 60 logo elements were marked for lazy loading. No throttled-network or frame-rate benchmark was performed.
+- **Pushed commits:** Pending. Previous site heads were `main` d8f69d91043d3664fe6ad1ba9ce0b486f5d3d3ce, `gh-pages` 2326cc366a2afe3294ee3651738ccf90e0ed463c, `pattern-v1` 462bf7268b2d7b94b6850329dfa57afac043ce80.
+- **Open TODOs:** Publish and verify the changes; the archive page itself remains excluded from deployment because its client-side password triggered automatic review. Local Git metadata is stale. Ignore `Portfolio V3/`.
