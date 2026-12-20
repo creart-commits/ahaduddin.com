@@ -395,3 +395,4 @@
 ### 2026-12-21 — Experiment 2 kept dormant
 - The REP Experiment 2 scroll-rail prototype remains local under `Portfolio V2/rep/exp2/` and is not linked from the active REP page or deployed.
 - Production remains on the approved main/gh-pages/pattern-v1 releases; no experimental North Face carousel changes are included.
+- Experiment 2 was subsequently published only inside REP → Currently Working On on main, commit `a64bb4b`; it is not linked from the main portfolio or Pattern navigation.
