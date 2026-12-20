@@ -65,6 +65,10 @@
     transform: scale(1) !important;
   }
 
+
+  .pattern-transition { position: fixed; inset: 0; z-index: 10000; pointer-events: none; background: #141416 radial-gradient(rgba(255,255,255,.075) 1px, transparent 1px) 0 0 / 6px 6px; clip-path: inset(var(--pt-top) var(--pt-right) var(--pt-bottom) var(--pt-left) round 999px); transition: clip-path 650ms cubic-bezier(.22,1,.36,1); will-change: clip-path; }
+  .pattern-transition.is-open { clip-path: inset(0 0 0 0 round 22px); }
+
   /* Exact Pattern Opening Overlay (zero heavy DOM/PDF/PW_DATA) */
   #pattern-root {
     position: fixed;
@@ -204,9 +208,9 @@
     color: var(--mint);
   }
   @keyframes exp1Settle {
-    0%   { clip-path: inset(0 100% 0 0); opacity: .15; transform: scale(1.09); }
-    58%  { clip-path: inset(0 0% 0 0);   opacity: 1;   transform: scale(1.09); }
-    100% { clip-path: inset(0 0% 0 0);   opacity: 1;   transform: scale(1); }
+    0%   { clip-path: inset(-.25em 100% -.25em -.08em); opacity: .15; transform: scale(1.09); }
+    58%  { clip-path: inset(-.25em -.08em -.25em -.08em);   opacity: 1;   transform: scale(1.09); }
+    100% { clip-path: inset(-.25em -.08em -.25em -.08em);   opacity: 1;   transform: scale(1); }
   }
   @keyframes exp1Unveil {
     from { opacity: 0; }
@@ -716,6 +720,24 @@
     const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
     const patternBase = isLocal ? "http://localhost:8089/" : "https://pattern.ahaduddin.com/";
     heroPill.href = patternBase;
+    // Expand the destination surface from the pill before navigating.
+    heroPill.addEventListener("click", function (event) {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      event.preventDefault();
+      const r = heroPill.getBoundingClientRect();
+      const cover = document.createElement("div");
+      cover.className = "pattern-transition";
+      cover.setAttribute("aria-hidden", "true");
+      cover.style.setProperty("--pt-top", Math.max(0, r.top) + "px");
+      cover.style.setProperty("--pt-left", Math.max(0, r.left) + "px");
+      cover.style.setProperty("--pt-right", Math.max(0, innerWidth - r.right) + "px");
+      cover.style.setProperty("--pt-bottom", Math.max(0, innerHeight - r.bottom) + "px");
+      document.body.appendChild(cover);
+      requestAnimationFrame(function () { requestAnimationFrame(function () { cover.classList.add("is-open"); }); });
+      setTimeout(function () { location.assign(heroPill.href); }, 650);
+    });
+    window.addEventListener("pageshow", function (event) { if (event.persisted) document.querySelectorAll(".pattern-transition").forEach(function (el) { el.remove(); }); });
+
 
     if (window.__exp1SkipIntro) {
       patRoot.classList.add("is-done");
