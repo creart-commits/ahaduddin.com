@@ -352,3 +352,9 @@
 - **Verification:** Pattern HTML reduced from 626,411 to 145,139 bytes; localhost:8089 displayed 26 gallery cards without completed broken images and served the PDF (HTTP 200). All five inline scripts parsed; `#trim` markup remained unchanged. On localhost:8088 all 60 logo elements were marked for lazy loading. No throttled-network or frame-rate benchmark was performed.
 - **Pushed commits:** Pending. Previous site heads were `main` d8f69d91043d3664fe6ad1ba9ce0b486f5d3d3ce, `gh-pages` 2326cc366a2afe3294ee3651738ccf90e0ed463c, `pattern-v1` 462bf7268b2d7b94b6850329dfa57afac043ce80.
 - **Open TODOs:** Publish and verify the changes; the archive page itself remains excluded from deployment because its client-side password triggered automatic review. Local Git metadata is stale. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Asset optimization deployment
+- **Changed:** Published the asset loading cleanup recorded above; removed the archive password value from this document while retaining the existing convenience gate per user instruction.
+- **Verification:** Localhost:8088 and :8089 checks passed as described above. The live Pattern site now shows 26 gallery cards, confirming the previous gallery deployment; immediately after this push it still served the older embedded PDF, so the latest asset optimization had not yet propagated. No benchmark was performed.
+- **Pushed commits:** `main` 7913f92c1dd72424a20926837f22e51b25f1f625; `gh-pages` e3529e6f13e9caf5cf5a80168918fdc48d35b012; `pattern-v1` fb2335dc0de04933f60363ab1f5ef302f6a52fe7.
+- **Open TODOs:** Recheck live asset propagation; the archive gate is client-side and is not security. Automatic review previously rejected uploading its changed page because of its hard-coded password; the gate page was not altered or redeployed. Local Git checkout remains stale; ignore `Portfolio V3/`.
