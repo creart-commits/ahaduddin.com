@@ -244,3 +244,93 @@
 - **Verification:** Rechecked `https://ahaduddin.com/work/#tab-05` after propagation: the All AI Images card is visible and zero stray Pre AI cards are visible. The live slider was verified in the preceding entry.
 - **Pushed commits:** No additional site commits; see prior entry for `main` and `gh-pages`. `pattern-v1` remains `2c8bb2e33f642582a382fc12f06363fd1d1c9050`. Handoff recorded in a subsequent main commit.
 - **Open TODOs:** Ethora needs its authentic logo; reconcile local Git checkout before future Git operations. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Accent slashes on project cards
+- **Changed:** `Portfolio V2/css/style.css` adds an accent-colored `// ` before `.v2-proj-t` project card headings; updated stylesheet cache versions to `v=99` across HTML files that reference it. Project descriptions remain unchanged.
+- **Verification:** On localhost:8088/work/, the ThriveOn card rendered the `// ` prefix in `#f4ff54` and retained its description; the shared rule covers project card headings across the site. Live verification not applicable.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** Deploy when requested; Ethora still needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Refined project card slashes
+- **Changed:** `Portfolio V2/css/style.css` reduces the accent slashes to 72% of the project title size, aligns them to the text baseline and adds spacing before the name; HTML stylesheet cache references were bumped to `v=100`.
+- **Verification:** On localhost:8088/work/ the browser reports a 14.4px slash against a 20px title, baseline alignment, a 6.48px gap, and the accent color. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** Deploy card styling when requested; Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Larger, centered card slashes
+- **Changed:** `Portfolio V2/css/style.css` increases project title slashes to 85% and vertically centers them; bumped stylesheet references to `v=101` across HTML files.
+- **Verification:** Reloaded localhost:8088/work/; computed slash size is 17px alongside the 20px title, with `vertical-align: middle` and accent color. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** Deploy card styling when requested; Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Optical alignment of project slashes
+- **Changed:** `Portfolio V2/css/style.css` shifts project-title slashes upward by 0.16em to align them visually with the name; stylesheet references bumped to `v=102`.
+- **Verification:** Reloaded localhost:8088/work/ and confirmed the 17px slashes receive an upward 2.72px transform. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** User to review optical alignment locally; deploy when requested. Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Project title reveal animation
+- **Changed:** `Portfolio V2/js/main.js` progressively reveals project-card titles as they enter the viewport; `Portfolio V2/css/style.css` animates each accent slash in sequence followed by a clipped name reveal, preserving descriptions and an accessible static fallback for reduced motion. HTML asset references bumped to `style.css?v=103` and `main.js?v=72`.
+- **Verification:** `node --check` passed. On localhost:8088/work/, observed slashes transition sequentially and the title reveal fully on scroll, checked tab switching, and confirmed subtext remains. Homepage initialized all nine title animations. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** Review animation locally and deploy when requested. Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Thumbnail and title reveal timing
+- **Changed:** `Portfolio V2/js/main.js` waits for the page preloader to finish before observing cards, then reveals cards as they enter view. `Portfolio V2/css/style.css` adds a left-to-right thumbnail reveal and begins the sequential slashes and title midway through it. Updated cache references to `style.css?v=104` and `main.js?v=73`.
+- **Verification:** `node --check` passed. On localhost:8088/work/, confirmed the first card remains unrevealed while `ldr-on` is active and starts after it clears; switching to AI & Automations triggered the thumbnail reveal and title sequence. Reduced-motion fallback retained. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** User to review on localhost; deploy when requested. Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Faster card reveal easing
+- **Changed:** `Portfolio V2/css/style.css` shortens thumbnail and title animations and uses a quicker ease-out curve; slash timing remains staggered and follows the thumbnail. Bumped stylesheet references to `v=105`.
+- **Verification:** Reloaded localhost:8088/work/ and confirmed the browser uses a 0.62s thumbnail reveal with cubic-bezier(0.16,1,0.3,1), followed by a 0.48s name reveal. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** User to review on localhost; deploy when requested. Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Downward slash entrance
+- **Changed:** `Portfolio V2/css/style.css` makes each project-title slash enter from above; stylesheet references bumped to `v=106`.
+- **Verification:** Reloaded localhost:8088/work/ and confirmed the initial slash transform is 6px upward before the staggered transition. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** User to review locally and deploy when requested. Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Top-down slash mask
+- **Changed:** `Portfolio V2/css/style.css` replaces the slashes' downward movement with a top-to-bottom clipping reveal, retaining their stagger and title animation; bumped stylesheet references to `v=107`.
+- **Verification:** On localhost:8088/work/ confirmed the slashes begin fully clipped from the bottom and transition using `clip-path`. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** Review locally and deploy when requested; Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Updated project thumbnails
+- **Changed:** Added 19 original 3200×2200 lossless WebPs to `Portfolio V2/assets/thumbnails/` and updated matching project cards on the homepage, Work tabs, staging homepage, and related-project sections in eight case-study pages. User selected `Nature-s-Best-THB.webp` for Nature's Best; the alternate `Natures-Best-IS-THB.webp` was not used because there is one matching project card.
+- **Verification:** Localhost:8088/work/ rendered the first six new thumbnails; all 66 thumbnail references resolve to local files, with 19 updated cards in the All tab. Original WebPs total about 90 MB; individual files are approximately 1.5–7.5 MB, which may slow image loading. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** User to review locally; consider web optimization if desired, then deploy when requested. Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Adjusted animated slash alignment
+- **Changed:** `Portfolio V2/css/style.css` removes the previous upward offset from both static and animated slashes, bringing them down relative to the project names; stylesheet references bumped to `v=108`.
+- **Verification:** Reloaded localhost:8088/work/ and visually inspected project cards after their reveal. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** User to review alignment and thumbnails locally before deployment. Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Site thumbnail performance and refreshed exports
+- **Changed:** Generated 1600×1100 JPEG website copies from the supplied 3200×2200 lossless WebPs, updated 19 thumbnail references across the site, and removed the temporary lossless site copies; originals remain in `/Users/ahaduddin/Documents/Ahad/PortfolioData/Thumbnails/`. Reprocessed the seven updated GAT, Superfeet (2), MegaFood, Wilton (2), and Gardena exports under new `-v2.jpg` filenames. `Portfolio V2/css/style.css` removes permanent `will-change` from every project image; bumped CSS references to `v=109`.
+- **Verification:** All 66 thumbnail references resolve. On localhost:8088/work/ the first six optimized images loaded at 1600px; a project overlay opened successfully. Re-exported GAT thumbnail loaded and the other refreshed assets are referenced with lazy loading. Thumbnail set reduced from approximately 90 MB to 6.9 MB. JPEG is lossy and resized, so original lossless quality remains in PortfolioData rather than in the web copies. No formal frame-rate benchmark or live test was performed.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** User to review performance and refreshed thumbnails locally, then deploy when requested. Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Loading and animation review
+- **Changed:** `HANDOFF.md` only; no site behavior changed.
+- **Verification:** Reviewed the preloader timing, lazy image loading, Lenis settings, and project-card animation timing. The preloader ends on its animation or a 2.2-second fallback rather than waiting for image decoding; card reveals deliberately start afterward. No frame-rate, network, or device benchmark was performed.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** Diagnose measured performance and adjust preload/animation timing if requested. Existing local thumbnail and animation changes remain unpushed; Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Work page loading and motion optimization
+- **Changed:** `Portfolio V2/work/index.html`, `Portfolio V2/js/main.js`, and `Portfolio V2/css/style.css`: the Work preloader now prioritizes and decodes the selected tab's first three thumbnails before exiting, with a bounded wait; card reveals start after it clears. Shortened card/title timing and increased Lenis interpolation to make scrolling respond sooner. Asset references bumped to `style.css?v=110` and `main.js?v=74` across HTML files.
+- **Verification:** `node --check` passed. On localhost:8088/work/, first three images were eager/high priority and loaded while the preloader waited; loader cleared and cards revealed afterward. Direct `#tab-05` selected and prioritized the AI thumbnail. No throttled-network or frame-rate benchmark performed. Live not tested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** User to assess responsiveness locally and deploy when requested. Ethora needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Pattern project gallery update
+- **Changed:** `Pattern-Website/index.html` and `artwork/portfolio/`, `artwork/thumbnails/` add the confirmed Pattern projects, updated thumbnails and artwork, matching project counts, and two-/three-column project layouts. Existing Superfeet, GAT and MegaFood artwork were refreshed. Main portfolio thumbnail and motion updates from previous entries remain included for deployment. Pattern report metrics and the `#trim` SVG were preserved.
+- **Verification:** Localhost:8089 served the gallery with 26 cards and correct category counts; ThriveOn opened and Zyliss displayed its two-column image stack with loaded artwork. Inline scripts compiled and referenced project files exist. Localhost:8088 was tested in the preceding entries.
+- **Pushed commits:** Deployment pending; prior heads main `60f76f4d166a9acfac5640730595d04b38797acb`, gh-pages `8d70cbb5a3a1406543c14a0e293653345e23f53f`, pattern-v1 `2c8bb2e33f642582a382fc12f06363fd1d1c9050`.
+- **Open TODOs:** Publish and verify all three branches; reconcile stale local Git metadata; Ethora still needs its authentic logo. Ignore `Portfolio V3/`.
