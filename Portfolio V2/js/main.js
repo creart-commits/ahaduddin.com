@@ -677,106 +677,64 @@
     });
   });
 
-  /* ---------- Smooth Tapered Ink Ribbon Cursor ---------- */
-  var cur = $('[data-cursor-el]'), curDot = $('[data-cursor-dot]'), canvas = $('[data-cursor-canvas]');
-  if (cur && curDot && canvas && hasGsap && fine && window.innerWidth > 800) {
-    doc.classList.add('cursor-on');
-    var ctx = canvas.getContext('2d');
-    var dpr = Math.min(window.devicePixelRatio || 1, 2);
-    var cw = window.innerWidth, ch = window.innerHeight;
-    function resizeCanvas() {
-      cw = window.innerWidth; ch = window.innerHeight;
-      canvas.width = Math.round(cw * dpr); canvas.height = Math.round(ch * dpr);
-      canvas.style.width = cw + 'px'; canvas.style.height = ch + 'px';
-      if (ctx) ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  // Keep the arrow tip and the idle star on the same click point.
+  var cur = document.querySelector('[data-cursor-el]');
+  if (cur) {
+    document.body.appendChild(cur);
+    var idleTimer, foundTimer, lastMove = 0;
+    var axes = [{}, {}];
+    function trackWiggle(value, axis, now) {
+      if (now - lastMove > 250 || !axis.turns) {
+        axis.edge = value;
+        axis.direction = 0;
+        axis.turns = [];
+        return false;
+      }
+      var delta = value - axis.edge;
+      if (delta * axis.direction > 0) axis.edge = value;
+      else if (Math.abs(delta) >= 12) {
+        if (axis.direction) axis.turns.push(now);
+        axis.direction = Math.sign(delta);
+        axis.edge = value;
+        axis.turns = axis.turns.filter(function (time) { return now - time <= 750; });
+      }
+      return axis.turns.length >= 4;
     }
-    resizeCanvas();
-    window.addEventListener('resize', resizeCanvas, { passive: true });
-
-    var isLight = function () { return doc.dataset.theme === 'light'; };
-    var targetX = -100, targetY = -100, headX = -100, headY = -100;
-    var curInit = false, points = [], MAX_LIFE = 310, rafId = null;
-
-    function clearCanvas() {
-      if (!ctx) return;
-      ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.restore();
+    function hidePointer() {
+      clearTimeout(idleTimer);
+      clearTimeout(foundTimer);
+      cur.classList.remove('is-found', 'is-idle');
+      axes = [{}, {}];
+      doc.classList.remove('cursor-on');
     }
-
-    function renderTrail() {
+    window.addEventListener('pointermove', function (event) {
+      if (event.pointerType !== 'mouse' || event.target.closest('input,textarea,select,[contenteditable],iframe')) return hidePointer();
+      cur.style.transform = 'translate3d(' + event.clientX + 'px,' + event.clientY + 'px,0)';
+      doc.classList.add('cursor-on');
+      cur.classList.remove('is-idle');
       var now = performance.now();
-      headX += (targetX - headX) * 0.52;
-      headY += (targetY - headY) * 0.52;
-      gsap.set(curDot, { x: headX, y: headY });
-
-      var last = points[points.length - 1];
-      if (!last || Math.hypot(headX - last.x, headY - last.y) > 0.6) {
-        points.push({ x: headX, y: headY, t: now });
-        if (points.length > 52) points.shift();
+      if (!cur.classList.contains('is-found') &&
+          (trackWiggle(event.clientX, axes[0], now) || trackWiggle(event.clientY, axes[1], now))) {
+        cur.classList.add('is-found');
+        axes = [{}, {}];
+        foundTimer = setTimeout(function () { cur.classList.remove('is-found'); }, 1100);
       }
-      while (points.length && (now - points[0].t > MAX_LIFE)) points.shift();
-
-      clearCanvas();
-      var len = points.length;
-      if (len >= 3 && ctx) {
-        ctx.lineCap = 'round';
-        ctx.lineJoin = 'round';
-        var rgb = isLight() ? '15, 15, 15' : '244, 255, 84';
-        var bands = 8;
-        for (var b = 0; b < bands; b++) {
-          var t = b / (bands - 1);
-          var startIdx = Math.min(len - 2, Math.floor(t * (len - 2) * 0.88));
-          var w = 1.0 + Math.pow(t, 1.3) * 3.8;
-          var a = (isLight() ? 0.07 : 0.09) + t * (isLight() ? 0.06 : 0.08);
-          ctx.beginPath();
-          ctx.moveTo(points[startIdx].x, points[startIdx].y);
-          for (var i = startIdx + 1; i < len - 1; i++) {
-            var mx = (points[i].x + points[i + 1].x) * 0.5;
-            var my = (points[i].y + points[i + 1].y) * 0.5;
-            ctx.quadraticCurveTo(points[i].x, points[i].y, mx, my);
-          }
-          ctx.lineTo(points[len - 1].x, points[len - 1].y);
-          ctx.strokeStyle = 'rgba(' + rgb + ', ' + a.toFixed(3) + ')';
-          ctx.lineWidth = w;
-          ctx.stroke();
-        }
-      }
-
-      var settled = Math.hypot(targetX - headX, targetY - headY) < 0.25 && points.length <= 1;
-      if (!settled) {
-        rafId = requestAnimationFrame(renderTrail);
-      } else {
-        clearCanvas();
-        rafId = null;
-      }
-    }
-
-    function purgeTrail() {
-      points = [];
-      if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
-      clearCanvas();
-    }
-    window.addEventListener('pointermove', function (e) {
-      targetX = e.clientX; targetY = e.clientY;
-      if (!curInit) {
-        headX = targetX; headY = targetY;
-        gsap.set(curDot, { x: headX, y: headY });
-        curInit = true;
-      }
-      cur.classList.remove('is-out'); cur.classList.add('is-active');
-      if (!rafId) rafId = requestAnimationFrame(renderTrail);
+      lastMove = now;
+      cur.classList.toggle('flip-x', event.clientX > innerWidth - 110);
+      cur.classList.toggle('flip-y', event.clientY > innerHeight - 36);
+      clearTimeout(idleTimer);
+      idleTimer = setTimeout(function () { cur.classList.add('is-idle'); },
+        cur.classList.contains('is-found') ? 1500 : 900);
     }, { passive: true });
-    document.addEventListener('pointerdown', function () { cur.classList.add('is-down'); });
-    document.addEventListener('pointerup', function () { cur.classList.remove('is-down'); });
-    document.addEventListener('pointerover', function (e) {
-      cur.classList.toggle('is-hover', !!e.target.closest('a, button, summary, .v2-vib, .v2-proj'));
-    });
-    document.addEventListener('pointerleave', function () { cur.classList.add('is-out'); purgeTrail(); });
-    window.addEventListener('blur', purgeTrail);
+    document.addEventListener('pointerleave', hidePointer);
+    window.addEventListener('blur', hidePointer);
+    window.addEventListener('pagehide', hidePointer);
   }
 
   window.addEventListener('load', function () { if (window.ScrollTrigger) ScrollTrigger.refresh(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (window.ScrollTrigger) ScrollTrigger.refresh(); });
 })();
+
 
 (function(){'use strict';
 var doc=document.documentElement;

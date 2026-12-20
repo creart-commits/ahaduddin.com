@@ -561,17 +561,39 @@ img,svg{display:block;max-width:100%}
 .v2-foot-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--faint)}
 
 /* ---------- Smooth Trailing Ink Cursor ---------- */
-.v2-cursor-canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9998;transform:translate3d(0,0,0);display:none}
-.v2-cursor{position:fixed;left:0;top:0;width:0;height:0;z-index:9999;pointer-events:none;opacity:0;transition:opacity .2s ease;display:none}
-.v2-cursor.is-active{opacity:1}
-.v2-cursor.is-out{opacity:0!important}
-.v2-cursor-dot{position:absolute;left:0;top:0;width:8px;height:8px;border-radius:50%;background:var(--text);transform:translate(-50%,-50%);pointer-events:none;transition:transform .16s var(--ease),background-color .2s}
-.v2-cursor.is-hover .v2-cursor-dot{transform:translate(-50%,-50%) scale(1.85);background:var(--accent-text)}
-.v2-cursor.is-down .v2-cursor-dot{transform:translate(-50%,-50%) scale(.6)}
-@media (hover:hover) and (pointer:fine) and (min-width:801px){
-  .cursor-on .v2-cursor,.cursor-on .v2-cursor-canvas{display:block}
+.v2-cursor-canvas,.v2-cursor,.v2-cursor-dot{display:none}
+@media (pointer:fine) and (forced-colors:none){
   html.cursor-on,html.cursor-on *{cursor:none!important}
-  html.cursor-on input,html.cursor-on textarea,html.cursor-on select{cursor:text!important}
+  html.cursor-on .v2-cursor{
+    display:block;position:fixed;top:0;left:0;pointer-events:none;z-index:2147483647;
+    width:20px;height:23px;margin:-1px 0 0 -1px;animation:cursorHue 9s linear infinite;
+  }
+  .v2-cursor::before{
+    content:"";position:absolute;inset:0;background:url("../assets/glass-pointer.svg") center/contain no-repeat;
+    transform-origin:1px 1px;filter:drop-shadow(0 1px 1px #38164866);
+    transition:opacity .16s,transform .16s;
+  }
+  html.cursor-on .v2-cursor-dot{
+    display:block;position:absolute;left:-7px;top:-7px;width:16px;height:16px;
+    clip-path:path("M8 0 Q9 7 16 8 Q9 9 8 16 Q7 9 0 8 Q7 7 8 0Z");
+    background:linear-gradient(145deg,#fff3ff,#ffa7ef 48%,#ad88ff);
+    transform:scale(0);transition:transform .16s;
+  }
+  .v2-cursor.is-idle::before{opacity:0;transform:scale(.4) translate(-50%,-50%)}
+  html.cursor-on .is-idle .v2-cursor-dot{transform:scale(1)}
+  .v2-cursor.is-found::before{transform:scale(1.45)}
+  .v2-cursor::after{
+    content:"I am here";position:absolute;left:32px;top:7px;white-space:nowrap;
+    font:500 11px/1.2 Inter,system-ui,sans-serif;letter-spacing:-.02em;
+    padding:4px 9px;border-radius:99px;color:#17151c;background:#faf8ff;
+    box-shadow:0 1px 6px #0003;opacity:0;transform:translateY(3px);
+    transition:opacity .15s,transform .15s;
+  }
+  .v2-cursor.is-found::after{opacity:1;transform:none}
+  .v2-cursor.flip-x::after{left:auto;right:30px}
+  .v2-cursor.flip-y::after{top:-26px}
+  @keyframes cursorHue{to{filter:hue-rotate(360deg)}}
+  @media(prefers-reduced-motion:reduce){html.cursor-on .v2-cursor{animation:none}.v2-cursor::before,.v2-cursor::after,.v2-cursor-dot{transition:none!important}}
 }
 
 /* ---------- CV Impact Strip & Peer Quote ---------- */
