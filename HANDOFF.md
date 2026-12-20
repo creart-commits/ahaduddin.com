@@ -182,3 +182,12 @@
   - Updated `great-lakes-wellness` card thumbnail to `assets/amazon/great-lakes-wellness/GLW-IS-08.webp` (panel `09`, centered) and placed `Great Lakes Wellness` at **#5** in `Portfolio V2/work/index.html` (`tab-all` and `tab-01`), `Portfolio V2/index.html`, and `Portfolio V2/rep/exp1/index.html`.
 - **Verification:** Verified on `http://localhost:8088/` across `/`, `/work/` (`All`), and `/work/#tab-01` (`Amazon & E-Com`).
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Stitched Superfeet Storefront & Updated Thumbnail
+- **Changed:**
+  - Stitched `Superfeet-Storefront-Part-1.webp` and `Part-2.webp` (`1900×3752` each) into `Portfolio V2/assets/amazon/superfeet-storefront/Superfeet-Storefront-Full.webp` (`1900×7504`).
+  - Saved the user-provided Run Pacer Elite thumbnail as `Portfolio V2/assets/amazon/superfeet-storefront/Superfeet-Storefront-Thumbnail.webp` and updated `Superfeet` card thumbnails in `Portfolio V2/index.html`, `Portfolio V2/rep/exp1/index.html`, and `Portfolio V2/work/index.html` (`?v=18` on `pw-data.js`).
+  - Updated `superfeet` in `Portfolio V2/js/pw-data.js` and `Portfolio V2/work/superfeet/index.html` to render the single stitched `Superfeet-Storefront-Full.webp`.
+- **Verification:** Verified on `http://localhost:8088/?skipIntro=1`, `http://localhost:8088/work/?open=superfeet`, and `http://localhost:8088/work/superfeet/` (`1900×7504`).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
