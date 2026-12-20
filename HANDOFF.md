@@ -220,3 +220,21 @@
 - **Verification:** On localhost:8088 both logo instances loaded (232 × 52 source SVG). The live homepage still served the old logo when checked immediately after pushing, so deployment propagation remains to be verified. Project thumbnail frames use a responsive 16:11 aspect ratio and `object-fit: cover`.
 - **Pushed commits:** `main` site commits `079ef9421153d12d287a0f9a8a254c2309bdc7d2`, `bc0693321bc68a0c19afa974b2a5b00a42a5c69d`, `f3098bc23bd18802f35e6b459e22533c2acad232`; `gh-pages` site commits `29ee3a5b983e371d9eadd451082a29b1a5ddd4ae`, `c59fa17bb15eded9d705be966d1891b7e86ad91d`, `05e3c50d1e80fafef238ebbff9b0afcf8384b28e`; `pattern-v1` unchanged at `2c8bb2e33f642582a382fc12f06363fd1d1c9050`. Handoff recorded in a subsequent main commit.
 - **Open TODOs:** Verify the updated logo on the live homepage after deployment; Ethora still needs an authentic logo. Local Git metadata is read-only, so the local checkout must be reconciled with connector commits before future Git operations. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Seamless brand slider
+- **Changed:** `Portfolio V2/index.html` and `Portfolio V2/rep/exp1/index.html` now repeat all 30 logos, add the missing final gap, and adjust the animation duration to 45 seconds to maintain a similar scroll speed.
+- **Verification:** Localhost:8088 showed 60 loaded logos with matching halves; measured repeat offset exactly matched half the track width (5876.453px at a 1280px viewport). Live verification not applicable; no deployment requested.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`).
+- **Open TODOs:** Deploy if requested. Ethora still needs its authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — AI Generation tab repair
+- **Changed:** `Portfolio V2/work/index.html`: removed an incomplete duplicate of Pre AI cards left outside the tab panels, which appeared on all tabs and disrupted the AI Generation layout.
+- **Verification:** On localhost:8088, AI Generation shows its All AI Images card without stray Pre AI content; switching to Pre AI shows its own cards, and opening All AI Images reaches the 42-image gallery. The seamless logo slider change from the previous entry remains local.
+- **Pushed commits:** None (`main`, `gh-pages`, `pattern-v1`). Live verification not applicable.
+- **Open TODOs:** Deploy both local fixes when requested; Ethora still needs an authentic logo. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Slider and AI tab fixes pushed
+- **Changed:** Deployed complete looping logo track and removal of stray Pre AI markup in `Portfolio V2/index.html`, `Portfolio V2/rep/exp1/index.html`, and `Portfolio V2/work/index.html`, with matching `gh-pages` files.
+- **Verification:** Both fixes were tested on localhost in preceding entries. Live homepage serves 60 logos in identical halves; repeat offset matches half the track width, and the Solspring SVG is present. The live AI tab still served the older markup during the immediate post-push check; verify again after deployment propagation.
+- **Pushed commits:** `main`: `871e41f4c25690d1414a6a8733aceae944820edc`, `fc8e30f76a5d000b90c70ff34f960f6d9155c8c2`, `e10c3abf252ab77ce86ef232d3f599647443f667`; `gh-pages`: `00ba2dc2eb3aef67e19345232b704034856de23c`, `ea831b4e8f16e11d25e90f1967eae64925305bf5`, `8d70cbb5a3a1406543c14a0e293653345e23f53f`; `pattern-v1` unchanged at `2c8bb2e33f642582a382fc12f06363fd1d1c9050`. Handoff recorded in a subsequent main commit.
+- **Open TODOs:** Confirm the AI tab live after propagation; Ethora needs its authentic logo. Local Git checkout has not been advanced to connector commits because Git metadata is read-only. Ignore `Portfolio V3/`.
