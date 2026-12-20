@@ -200,3 +200,11 @@
   - Lowered `.v2-proj-grid` 2-column breakpoint in `Portfolio V2/css/style.css` (`?v=98`) from `1040px` to `860px` so the 3×3 grid holds on standard laptop/split viewports.
 - **Verification:** Verified on `http://localhost:8088/?skipIntro=1` (all 30 brand logos HTTP 200; 9 homepage cards in 3×3 layout).
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Real Brand SVG/PNG Logos in Homepage Slider
+- **Changed:**
+  - Replaced plain-text SVGs with real official vector SVGs / transparent RGBA PNGs for: `thriveon.png` (`trythriveon.com`), `great-lakes-wellness.svg` (`greatlakeswellness.com`), `petsafe.svg` (`petsafe.com`, opaque yellow pill stripped), `zyliss.png` (`us.zyliss.com`, red pill stripped to transparent RGBA), `wilton.svg`, `wahl.svg`, `gardena.svg` (opaque white backgrounds & fixed square dimensions stripped), `natures-best.svg` (`naturesbest.co.uk`), and `vital-nutrients.svg` (`vitalnutrients.co`). Kept clean monochrome SVG wordmarks for `solsprings.svg` and `ethora.svg` (no standalone public SVG/PNG available).
+  - Updated `Portfolio V2/index.html` and `Portfolio V2/rep/exp1/index.html` to reference `thriveon.png` and `zyliss.png`.
+- **Verification:** Verified on `http://localhost:8088/?skipIntro=1` (all 11 logos HTTP 200, transparent backgrounds, crisp white rendering on dark background with zero solid boxes).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
