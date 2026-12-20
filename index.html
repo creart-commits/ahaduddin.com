@@ -716,7 +716,8 @@
     if (!patRoot || !ring || !mainRoot || !headline || !heroPill) return;
 
     const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
-    const patternBase = isLocal ? "http://localhost:8089/" : "https://pattern.ahaduddin.com/";
+    const isGitHubPages = location.hostname === "creart-commits.github.io";
+    const patternBase = isLocal ? "http://localhost:8089/" : (isGitHubPages ? "/ahaduddin.com/pattern/" : "https://pattern.ahaduddin.com/");
     heroPill.href = patternBase;
     // Expand the destination surface from the pill before navigating.
     heroPill.addEventListener("click", function (event) {
