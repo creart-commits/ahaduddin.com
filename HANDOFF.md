@@ -156,3 +156,14 @@
   - Updated cache-bust query params in `Portfolio V2/work/index.html`.
 - **Verification:** Verified on `http://localhost:8088/work/` clicking `Zyliss Image Stack` (`?open=zyliss-image-stack`: left bar + `IS Panels` + 2-col 8 items) and `?open=wilton-brand-story` (left bar + 3-col 12 items).
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Clean Brand Names, All Tab Sequence, Homepage Amazon Grid, Standalone All AI Images & Padded Lightbox
+- **Changed:**
+  - `Portfolio V2/js/pw-data.js` (`?v=16`) & standalone `Portfolio V2/work/*/index.html`: Stripped project-type suffixes (`Storefront`, `A+`, `Brand Story`, `Image Stack`, `AI`) from card/page titles and `#ldrWord` preloaders so titles show pure brand names, while displaying exact project types (`Amazon Storefront`, `Amazon A+ Content`, `Amazon Brand Story`, `Amazon Image Stack`) inside `.v2-eyebrow`.
+  - `Portfolio V2/work/index.html`: Rebuilt `tab-all` (`All`) to include all `Amazon & E-Com`, `Branding & Web Design`, and `Pre AI` projects (45 total, excluding `AI & Automations` and `AI Generation`), led strictly by `ThriveOn` → `Solsprings` → `Goodyear` → `EltaMD` → `ROH by NAK Hair` → `The North Face` → `Foxtale` → `GAT Sport` → `Aravi Organics` → `addMatrix` → `Eat Anytime` → `Zyliss` → `PetSafe`. Reduced `tab-05` (`AI Generation`) to only `All AI Images`.
+  - `Portfolio V2/js/pw.js` (`?v=36`), `Portfolio V2/work/ai-all-images/index.html`: Bypassed `pw.js` overlay for `ai-all-images` so clicking `All AI Images` opens `/work/ai-all-images/` directly with no sidebar, centered headline & subtext, and a 42-image responsive multi-column grid.
+  - `Portfolio V2/index.html` & `Portfolio V2/rep/exp1/index.html`: Updated `"Some of my recent Amazon Projects"` to 7 cards in sequence: `ThriveOn` → `Goodyear` → `EltaMD` → `The North Face` → `ROH by NAK Hair` → `Superfeet` → `GAT Sport`.
+  - `Portfolio V2/css/style.css` (`?v=97`) & `Portfolio V2/js/main.js` (`?v=71`): Updated `.v2-lb` lightbox (`z-index: 5000`, `clamp(28px, 4.5vw, 56px)` padding on all sides, capture-phase `Escape` handler so `Esc` closes only the lightbox before `pw.js` overlay/global back) and added `data-zoomable` to all `pw.js` overlay images.
+- **Verification:** Verified on `http://localhost:8088/` across `/`, `/work/` (`All` tab, `Solsprings` overlay + lightbox + double-`Esc`, `AI Generation` tab), and `/work/ai-all-images/` (centered header, no sidebar, 42 images, padded lightbox + `Esc`).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.

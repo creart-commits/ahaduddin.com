@@ -278,10 +278,10 @@
     lbImg.addEventListener('click', function () { lbStage.classList.toggle('is-zoomed'); });
     document.addEventListener('keydown', function (e) {
       if (lb.hidden) return;
-      if (e.key === 'Escape') closeLb();
+      if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); closeLb(); }
       else if (e.key === 'ArrowLeft') showLb(lbIdx - 1);
       else if (e.key === 'ArrowRight') showLb(lbIdx + 1);
-    });
+    }, true);
   }
 
   /* ---------- Work Page Category Filter ---------- */
