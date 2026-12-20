@@ -208,3 +208,15 @@
   - Updated `Portfolio V2/index.html` and `Portfolio V2/rep/exp1/index.html` to reference `thriveon.png` and `zyliss.png`.
 - **Verification:** Verified on `http://localhost:8088/?skipIntro=1` (all 11 logos HTTP 200, transparent backgrounds, crisp white rendering on dark background with zero solid boxes).
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Logo slider handover check
+- **Changed:** `HANDOFF.md` only; no site files or behavior changed in this session.
+- **Verification:** Local `http://localhost:8088/` and live `https://ahaduddin.com/` loaded the logo slider without broken image elements. Checked GitHub branch heads and the project artwork. The Solsprings and Ethora SVGs are still generic text placeholders; the project artwork spells the former brand `Solspring` (singular). Ethora's official site was unavailable during the check.
+- **Pushed commits:** None in this session. Existing branch heads: `main` `c59885aeda3d59faa268c0707c0796f0ed12d22e`, `gh-pages` `d4d6cd4b5963329b423df363102088b753154bea`, `pattern-v1` `2c8bb2e33f642582a382fc12f06363fd1d1c9050`.
+- **Open TODOs:** Replace the two generic text placeholders with verified genuine logos, test on localhost, and deploy the changes. Ignore `Portfolio V3/`.
+
+### 2026-12-20 — Supplied Solspring logo
+- **Changed:** Added user-supplied `Portfolio V2/assets/logos/solspring-official.svg` and updated references in `Portfolio V2/index.html` and `Portfolio V2/rep/exp1/index.html`; homepage alt text now reads Solspring.
+- **Verification:** On localhost:8088 both logo instances loaded (232 × 52 source SVG). The live homepage still served the old logo when checked immediately after pushing, so deployment propagation remains to be verified. Project thumbnail frames use a responsive 16:11 aspect ratio and `object-fit: cover`.
+- **Pushed commits:** `main` site commits `079ef9421153d12d287a0f9a8a254c2309bdc7d2`, `bc0693321bc68a0c19afa974b2a5b00a42a5c69d`, `f3098bc23bd18802f35e6b459e22533c2acad232`; `gh-pages` site commits `29ee3a5b983e371d9eadd451082a29b1a5ddd4ae`, `c59fa17bb15eded9d705be966d1891b7e86ad91d`, `05e3c50d1e80fafef238ebbff9b0afcf8384b28e`; `pattern-v1` unchanged at `2c8bb2e33f642582a382fc12f06363fd1d1c9050`. Handoff recorded in a subsequent main commit.
+- **Open TODOs:** Verify the updated logo on the live homepage after deployment; Ethora still needs an authentic logo. Local Git metadata is read-only, so the local checkout must be reconciled with connector commits before future Git operations. Ignore `Portfolio V3/`.
