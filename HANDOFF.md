@@ -191,3 +191,12 @@
   - Updated `superfeet` in `Portfolio V2/js/pw-data.js` and `Portfolio V2/work/superfeet/index.html` to render the single stitched `Superfeet-Storefront-Full.webp`.
 - **Verification:** Verified on `http://localhost:8088/?skipIntro=1`, `http://localhost:8088/work/?open=superfeet`, and `http://localhost:8088/work/superfeet/` (`1900×7504`).
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Brand Logo Slider Update & 3×3 Homepage Recent Projects Block
+- **Changed:**
+  - Added 11 new monochrome SVG brand logos in `Portfolio V2/assets/logos/` (`thriveon.svg`, `solsprings.svg`, `great-lakes-wellness.svg`, `petsafe.svg`, `zyliss.svg`, `wilton.svg`, `wahl.svg`, `gardena.svg`, `natures-best.svg`, `vital-nutrients.svg`, `ethora.svg`) and added them to `.v2-brands-track` on `Portfolio V2/index.html` and `Portfolio V2/rep/exp1/index.html`.
+  - Added `Ethora` (`work/?open=ethora`) as the 9th card in `"Some of my recent Amazon Projects"` alongside `Great Lakes Wellness` (#5) to form a 3×3 grid.
+  - Lowered `.v2-proj-grid` 2-column breakpoint in `Portfolio V2/css/style.css` (`?v=98`) from `1040px` to `860px` so the 3×3 grid holds on standard laptop/split viewports.
+- **Verification:** Verified on `http://localhost:8088/?skipIntro=1` (all 30 brand logos HTTP 200; 9 homepage cards in 3×3 layout).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
