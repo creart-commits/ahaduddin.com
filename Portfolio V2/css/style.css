@@ -756,3 +756,6 @@ img,svg{display:block;max-width:100%}
 .v2-about-h{margin:0!important}
 .v2-about-copy{max-width:none!important}
 .v2-pill-name{font-family:'Smooch',cursive!important;font-size:28px!important;font-weight:400!important;letter-spacing:0!important;text-transform:lowercase!important;line-height:1!important;padding-top:2px!important}
+
+/* perf: defer offscreen project cards */
+.v2-proj{content-visibility:auto;contain-intrinsic-size:420px 360px}
