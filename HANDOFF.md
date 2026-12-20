@@ -167,3 +167,11 @@
   - `Portfolio V2/css/style.css` (`?v=97`) & `Portfolio V2/js/main.js` (`?v=71`): Updated `.v2-lb` lightbox (`z-index: 5000`, `clamp(28px, 4.5vw, 56px)` padding on all sides, capture-phase `Escape` handler so `Esc` closes only the lightbox before `pw.js` overlay/global back) and added `data-zoomable` to all `pw.js` overlay images.
 - **Verification:** Verified on `http://localhost:8088/` across `/`, `/work/` (`All` tab, `Solsprings` overlay + lightbox + double-`Esc`, `AI Generation` tab), and `/work/ai-all-images/` (centered header, no sidebar, 42 images, padded lightbox + `Esc`).
 - **Open TODOs:** None. Ignore `Portfolio V3/`.
+
+
+### 2026-12-20 — Stitched Wilton A+ into Single Tall Image
+- **Changed:**
+  - Stitched `Wilton-Aplus-Module-01.webp` through `04.webp` (`1900×1175` each) into `Portfolio V2/assets/amazon/wilton-aplus/Wilton-Aplus-Full.webp` (`1900×4700`).
+  - Updated `wilton-aplus` in `Portfolio V2/js/pw-data.js` (`?v=17` in `Portfolio V2/work/index.html`) and `Portfolio V2/work/wilton-aplus/index.html` to render the single stitched `Wilton-Aplus-Full.webp`.
+- **Verification:** Verified on `http://localhost:8088/work/?open=wilton-aplus` and `http://localhost:8088/work/wilton-aplus/` (`1900×4700`).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
