@@ -132,6 +132,8 @@ img,svg{display:block;max-width:100%}
 @keyframes ldrCircleOut{to{clip-path:circle(0px at var(--wipe-x,50%) var(--wipe-y,50%));visibility:hidden}}
 @keyframes ldrFadeOut{to{opacity:0;transform:scale(.96)}}
 .ldr-circle.ldr-on .ldr{clip-path:circle(var(--wipe-r,150vmax) at var(--wipe-x,50%) var(--wipe-y,50%));animation:ldrCircleOut .44s cubic-bezier(.76,0,.24,1) 1.16s forwards}
+.ldr-on.ldr-waiting .ldr{animation:none}
+.ldr-on.ldr-ready .ldr{animation-delay:0s}
 .ldr-circle.ldr-on .ldr-in{animation:ldrFadeOut .22s var(--ease) .94s forwards}
 .pw-direct-open body::after{content:"";position:fixed;inset:0;z-index:2999;background:#0f0f0f}
 .v2-wipe{position:fixed;inset:0;z-index:200;background:#0f0f0f;pointer-events:none;clip-path:circle(0px at var(--wipe-x,50%) var(--wipe-y,50%));transition:clip-path .44s cubic-bezier(.76,0,.24,1)}
@@ -219,12 +221,23 @@ img,svg{display:block;max-width:100%}
 @media (max-width:640px){.v2-proj-grid{grid-template-columns:1fr}}
 .v2-proj{display:flex;flex-direction:column;gap:14px}
 .v2-proj-img{position:relative;aspect-ratio:16/11;border-radius:14px;overflow:hidden;background:var(--bg-2);border:1px solid var(--border)}
-.v2-proj-img img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease;will-change:transform}
+.v2-proj-img img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
 .v2-proj-over{position:absolute;left:16px;bottom:16px;padding:8px 14px;border-radius:100px;background:var(--primary);color:var(--primary-ink);font-size:12.5px;font-weight:600;letter-spacing:-.01em;opacity:0;transform:scale(.9);transition:opacity .3s ease,transform .3s ease;pointer-events:none;box-shadow:0 12px 28px -8px rgba(0,0,0,.6)}
 .v2-proj:hover .v2-proj-img img{transform:scale(1.1);transition:transform .7s ease}
 .v2-proj:hover .v2-proj-over{opacity:1;transform:scale(1);transition:opacity .7s ease,transform .7s ease}
 .v2-proj-meta-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:var(--faint)}
 .v2-proj-t{font-size:20px;font-weight:500;letter-spacing:-.015em;color:var(--text)}
+.v2-proj-t::before{content:"//";display:inline-block;margin-right:.4em;font-size:.85em;vertical-align:middle;color:var(--primary)}
+.v2-proj-t.has-title-reveal::before{content:none}
+.v2-title-slashes{display:inline-block;margin-right:.4em;font-size:.85em;vertical-align:middle;color:var(--primary)}
+.v2-proj.has-card-reveal .v2-proj-img{clip-path:inset(0 100% 0 0);transition:clip-path .5s cubic-bezier(.16,1,.3,1)}
+.v2-proj.has-card-reveal.is-card-visible .v2-proj-img{clip-path:inset(0)}
+.v2-title-slash{display:inline-block;clip-path:inset(0 0 100% 0);transition:clip-path .2s cubic-bezier(.33,0,.2,1) .2s}
+.v2-title-slash + .v2-title-slash{transition-delay:.27s}
+.v2-title-name{display:inline-block;max-width:100%;vertical-align:middle;clip-path:inset(0 100% 0 0);transform:translateX(-10px);transition:clip-path .4s cubic-bezier(.16,1,.3,1) .33s,transform .4s cubic-bezier(.16,1,.3,1) .33s}
+.v2-proj-t.is-title-visible .v2-title-slash{clip-path:inset(0)}
+.v2-proj-t.is-title-visible .v2-title-name{clip-path:inset(0);transform:translateX(0)}
+@media (prefers-reduced-motion:reduce){.v2-proj.has-card-reveal .v2-proj-img{clip-path:none;transition:none}.v2-title-slash{clip-path:none;transition:none}.v2-title-name{clip-path:none;transform:none;transition:none}}
 .v2-proj-d{margin-top:4px;font-size:14px;font-weight:300;line-height:1.55;color:var(--muted)}
 
 /* ---------- Checkerboard 3x2 Bento Grid ---------- */

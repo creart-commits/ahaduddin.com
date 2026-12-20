@@ -5,12 +5,34 @@
   var plEl = document.getElementById('pl');
   function plDone() {
     if (!doc.classList.contains('ldr-on')) return;
-    doc.classList.remove('ldr-on', 'ldr-circle');
+    doc.classList.remove('ldr-on', 'ldr-circle', 'ldr-waiting', 'ldr-ready');
     window.dispatchEvent(new Event('pl:done'));
   }
   if (plEl && doc.classList.contains('ldr-on')) {
     plEl.addEventListener('animationend', function (e) { if (e.target === plEl) plDone(); });
-    setTimeout(plDone, 2200);
+    if (doc.classList.contains('ldr-waiting')) {
+      var panelId = location.hash.slice(1) || 'tab-all';
+      var panel = document.querySelector('[data-tab-panel="' + (['tab-all', 'tab-01', 'tab-02', 'tab-03', 'tab-04', 'tab-05'].indexOf(panelId) >= 0 ? panelId : 'tab-all') + '"]');
+      var images = panel ? Array.prototype.slice.call(panel.querySelectorAll('.v2-proj-img img'), 0, 3) : [];
+      var minimumReady = false, imagesReady = !images.length, released = false;
+      function releaseLoader(force) {
+        if (released || (!force && (!minimumReady || !imagesReady))) return;
+        released = true;
+        doc.classList.remove('ldr-waiting');
+        doc.classList.add('ldr-ready');
+      }
+      images.forEach(function (image) { image.loading = 'eager'; image.fetchPriority = 'high'; });
+      Promise.all(images.map(function (image) {
+        if (image.decode) return image.decode().catch(function () {});
+        if (image.complete) return Promise.resolve();
+        return new Promise(function (resolve) { image.addEventListener('load', resolve, {once:true}); image.addEventListener('error', resolve, {once:true}); });
+      })).then(function () { imagesReady = true; releaseLoader(false); });
+      setTimeout(function () { minimumReady = true; releaseLoader(false); }, 1050);
+      setTimeout(function () { releaseLoader(true); }, 2000);
+      setTimeout(plDone, 2600);
+    } else {
+      setTimeout(plDone, 2200);
+    }
   }
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var wipeEl = null;
@@ -80,7 +102,7 @@
   var hasGsap = typeof window.gsap !== 'undefined';
   if (hasGsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
   if (hasGsap && typeof window.Lenis !== 'undefined') {
-    lenis = new window.Lenis({ lerp: 0.12, duration: 1.1, smoothWheel: true });
+    lenis = new window.Lenis({ lerp: 0.17, duration: 1.1, smoothWheel: true });
     if (window.ScrollTrigger) lenis.on('scroll', ScrollTrigger.update);
     gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
     gsap.ticker.lagSmoothing(0);
@@ -1073,4 +1095,51 @@ requestAnimationFrame(tick);
       window.location.href = (base && base.getAttribute('href')) ? base.getAttribute('href') : '/';
     }
   });
+})();
+
+/* Reveal project thumbnails, then titles, as cards enter the viewport. */
+(function () {
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var titles = document.querySelectorAll('.v2-proj-t');
+  if (!titles.length) return;
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-card-visible');
+      var title = entry.target.querySelector('.v2-proj-t');
+      if (title) title.classList.add('is-title-visible');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.1 });
+  titles.forEach(function (title) {
+    var slashes = document.createElement('span');
+    var first = document.createElement('span');
+    var second = document.createElement('span');
+    var name = document.createElement('span');
+    slashes.className = 'v2-title-slashes';
+    slashes.setAttribute('aria-hidden', 'true');
+    first.className = second.className = 'v2-title-slash';
+    first.textContent = second.textContent = '/';
+    slashes.appendChild(first);
+    slashes.appendChild(second);
+    name.className = 'v2-title-name';
+    while (title.firstChild) name.appendChild(title.firstChild);
+    title.appendChild(slashes);
+    title.appendChild(name);
+    title.classList.add('has-title-reveal');
+    var card = title.closest('.v2-proj');
+    if (card && card.querySelector('.v2-proj-img')) card.classList.add('has-card-reveal');
+  });
+  var started = false;
+  function startReveals() {
+    if (started) return;
+    started = true;
+    document.querySelectorAll('.v2-proj.has-card-reveal').forEach(function (card) { observer.observe(card); });
+  }
+  if (document.documentElement.classList.contains('ldr-on')) {
+    window.addEventListener('pl:done', startReveals, { once: true });
+    setTimeout(startReveals, 3000);
+  } else {
+    startReveals();
+  }
 })();
