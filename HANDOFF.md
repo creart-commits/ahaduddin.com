@@ -391,3 +391,7 @@
 - Portfolio CSS v111 and JS v75 use assets/glass-pointer.svg, a four-point idle star and a temporary “I am here” pill after four quick reversals. Keep GitHub Pages’ internal Pattern route. Both Pattern sites remain unchanged.
 - Tested localhost ports 8093 and 8091 before pushing. Both local and public homepages stayed at scrollY 0 under wheel and End input, then scrolled normally after reveal. Both live SVGs matched local. Wiggle triggered on both live sites. Idle star verified locally, live idle recheck inconclusive. Physical touch untested.
 - Local main retains experimental pencil SVGs and a Pattern index edit outside this deployment. GitHub Pages worktree clean.
+
+### 2026-12-21 — Experiment 2 kept dormant
+- The REP Experiment 2 scroll-rail prototype remains local under `Portfolio V2/rep/exp2/` and is not linked from the active REP page or deployed.
+- Production remains on the approved main/gh-pages/pattern-v1 releases; no experimental North Face carousel changes are included.
