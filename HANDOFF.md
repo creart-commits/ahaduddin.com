@@ -407,3 +407,4 @@
 - Corrected the brand marks: local OpenAI, Claude, X for Grok, Amazon, and Pattern SVGs are now used in the toolbox/experience sections. Main `08a0592`; gh-pages `260bb6c`.
 - Fixed broken toolbox rendering: removed invalid Amazon asset, styled Amazon Seller Central as a stable wordmark tile, applied Claude brand color, constrained the grid to prevent horizontal overflow, and synced both sites. Main `11a3025`; gh-pages `1bb9ce6`. Local preview: `http://localhost:4173/about/`.
 - Published the grouped addMatrix career tree with total tenure labels and centered role slashes. Main `2c61022`; gh-pages `5ffb2f6`. Pattern had no corresponding About-page change.
+- Corrected live social/link previews to use the homepage hero portrait instead of the Goodyear project image. Main `38f011c`; gh-pages `37b673a`.
