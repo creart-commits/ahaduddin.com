@@ -1245,7 +1245,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.hidden&&!gallery
     if (!ret) {
       try { ret = sessionStorage.getItem("patternReturnUrl") || ""; } catch (_) {}
     }
-    var target = ret || (location.hostname === "creart-commits.github.io" ? "/ahaduddin.com/" : "https://ahaduddin.com/");
+    var isGithubPattern = location.hostname === "creart-commits.github.io" || location.pathname.indexOf("/ahaduddin.com/pattern/") === 0;
+    var target = isGithubPattern ? "/ahaduddin.com/" : (ret || "https://ahaduddin.com/");
     window.__patternBackUrl = target;
     var btn = document.getElementById("backToMain");
     if (btn) btn.href = target;
@@ -1272,7 +1273,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.hidden&&!gallery
     var ov = document.querySelector(".pw-ov");
     var gal = document.getElementById("allWork");
     if ((prof && !prof.hidden) || (ov && !ov.hidden) || (gal && !gal.hidden)) return;
-    if (window.history.length > 1) {
+    if (location.hostname === "creart-commits.github.io" || location.pathname.indexOf("/ahaduddin.com/pattern/") === 0) {
+      window.location.href = "/ahaduddin.com/";
+    } else if (window.history.length > 1) {
       window.history.back();
     } else {
       window.location.href = window.__patternBackUrl || (location.hostname === "creart-commits.github.io" ? "/ahaduddin.com/" : "https://ahaduddin.com/");
