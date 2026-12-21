@@ -57,6 +57,11 @@
 
 ## 4. Handoff Log
 
+### 2026-12-21 — Main-site client testimonials
+- Added four client testimonials and linked Framer-hosted photographs to the main homepage, in both `Portfolio V2/index.html` and GitHub Pages `index.html`. Pattern peer testimonials remain separate.
+- Source: `https://ahaduddin.framer.website/`. Original quotes preserved, including Rishit's inconsistent pronoun; user should review attribution, photos and wording.
+- Local preview: `http://localhost:4182/`; visual browser testing unavailable. Main and gh-pages deployments requested; check branch history for commit IDs and live propagation.
+
 ### 2026-12-21 — Pattern testimonial refinements
 - Added Swastika and Hemananda Behera, softened carousel edges, added subtle revolving perspective and lighter testimonial text. Carousel pauses on hover and can be dragged; blue hover stroke draws from opposite sides.
 - Local preview: `http://localhost:4183/#testimonials`; carousel script syntax checked. Browser-based visual verification was unavailable.
