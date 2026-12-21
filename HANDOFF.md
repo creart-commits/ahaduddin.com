@@ -57,6 +57,11 @@
 
 ## 4. Handoff Log
 
+### 2026-12-22 — Inverting main-site cursor
+- Replaced the main-site glass pointer and idle star with solid white shapes using `mix-blend-mode:difference` to invert against page content. The wiggle label and existing cursor interactions remain.
+- Updated the homepage stylesheet query to `v=112` in main and gh-pages. Local preview: `http://localhost:4182/`; visual browser testing was unavailable. Other pages may have independent stylesheet version references and may need a hard refresh.
+- Main and gh-pages deployments requested; Pattern site unchanged. See Git history for commit IDs and verify live propagation after deployment.
+
 ### 2026-12-22 — Main-site client cards and cursor
 - Refined homepage client testimonial cards to landscape proportions, smaller text, circular photo frames, and a two-sided hover outline. Added translucent glass cursor styling and a thinner pointer rim.
 - Local preview: `http://localhost:4182/`. Changes are in `Portfolio V2/index.html`, `css/style.css`, and `assets/glass-pointer.svg`, mirrored to gh-pages. Browser visual verification remains outstanding; users may need a hard refresh due to cached assets.
