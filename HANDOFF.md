@@ -406,3 +406,4 @@
 - Reworked Tech Toolbox into a two-column icon grid with Adobe Creative Cloud, Figma/Framer, ChatGPT, Claude, Grok, Amazon Seller Central, Notion, and web/backend handoff. Experience rows now use clean logo/tenure columns. Main `324115f`; gh-pages `51cda5d`. Local preview: `http://localhost:4173/about/`.
 - Corrected the brand marks: local OpenAI, Claude, X for Grok, Amazon, and Pattern SVGs are now used in the toolbox/experience sections. Main `08a0592`; gh-pages `260bb6c`.
 - Fixed broken toolbox rendering: removed invalid Amazon asset, styled Amazon Seller Central as a stable wordmark tile, applied Claude brand color, constrained the grid to prevent horizontal overflow, and synced both sites. Main `11a3025`; gh-pages `1bb9ce6`. Local preview: `http://localhost:4173/about/`.
+- Published the grouped addMatrix career tree with total tenure labels and centered role slashes. Main `2c61022`; gh-pages `5ffb2f6`. Pattern had no corresponding About-page change.
