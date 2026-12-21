@@ -401,3 +401,4 @@
 - 2026-12-21 — Editorial cleanup across all three sites: removed Outcome, Timeline, and Assets from project panels; retained only Format, Platform, Role, and Tools; removed internal batch references and sanitized copy for standalone context. Main `853e8f5`; gh-pages `67d295a`; Pattern `bd211ba`.
 - Cache-busted `pw-data.js` to v19 after deployment so browsers load the cleaned case-study copy: main `8cd451d`, gh-pages `2a8e5dd`.
 - Added a cleaner About-page Tech Toolbox covering Adobe Creative Cloud, Figma/Framer, ChatGPT/Claude/Grok, image-generation workflows, Amazon Seller Central, HTML/CSS/JavaScript, Git, and backend coordination. Rewrote the Lodge narrative to be self-contained. Main `71cd6c4`; gh-pages `0a848ff`.
+- Added public Simple Icons CDN marks for Adobe, Figma, OpenAI, and Amazon, plus Pattern/addMatrix employer marks and aligned experience rows. Main `9a72716`; gh-pages `86ab572`.
