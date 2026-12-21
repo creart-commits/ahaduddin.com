@@ -398,3 +398,4 @@
 - Experiment 2 was subsequently published only inside REP → Currently Working On on main, commit `a64bb4b`; it is not linked from the main portfolio or Pattern navigation.
 - GitHub Pages was synced afterward so REP Experiment 2 is also available at `/rep/exp2/`; gh-pages commit `674af93`.
 - 2026-12-21 — Synced authored case-study metadata from `PortfolioData/Case-Studies/` into the main portfolio, GitHub Pages, and Pattern. Left project panels now expose category, platform, role, tools, overview, problem, strategy, work performed, and outcome. Main commit `e1ad94a`; gh-pages commit `6fdabc9`; Pattern commit `b6ee4d2` pushed to `pattern-v1`.
+- 2026-12-21 — Editorial cleanup across all three sites: removed Outcome, Timeline, and Assets from project panels; retained only Format, Platform, Role, and Tools; removed internal batch references and sanitized copy for standalone context. Main `853e8f5`; gh-pages `67d295a`; Pattern `bd211ba`.
