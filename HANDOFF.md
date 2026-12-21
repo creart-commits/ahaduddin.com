@@ -57,6 +57,11 @@
 
 ## 4. Handoff Log
 
+### 2026-12-21 — Client feedback carousel
+- Corrected Rishit's quote to “his UX design finesse” and changed the main homepage testimonials into a looping, draggable carousel using the site's accent; hover pauses it and reduced motion disables autoplay.
+- Four Framer-hosted image URLs returned HTTP 200; carousel JavaScript syntax checked. Visual browser and Cloudflare custom-domain verification unavailable in this environment. Local preview: `http://localhost:4182/`.
+- Main and gh-pages deployments requested; see Git history for commit IDs.
+
 ### 2026-12-21 — Main-site client testimonials
 - Added four client testimonials and linked Framer-hosted photographs to the main homepage, in both `Portfolio V2/index.html` and GitHub Pages `index.html`. Pattern peer testimonials remain separate.
 - Source: `https://ahaduddin.framer.website/`. Original quotes preserved, including Rishit's inconsistent pronoun; user should review attribution, photos and wording.
