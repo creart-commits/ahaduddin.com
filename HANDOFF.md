@@ -57,6 +57,11 @@
 
 ## 4. Handoff Log
 
+### 2026-12-21 — Pattern testimonial refinements
+- Added Swastika and Hemananda Behera, softened carousel edges, added subtle revolving perspective and lighter testimonial text. Carousel pauses on hover and can be dragged; blue hover stroke draws from opposite sides.
+- Local preview: `http://localhost:4183/#testimonials`; carousel script syntax checked. Browser-based visual verification was unavailable.
+- Deploy updates to `main`, `gh-pages`, and `pattern-v1`; retain GitHub-specific close/Escape navigation. See branch history for commit IDs.
+
 ### 2026-12-21 — Pattern testimonials and neural styling
 - Added a compact, horizontally moving testimonial carousel before Selected Work, with a two-sided blue hover outline; hovering pauses movement and mouse dragging is supported. Adjusted the large-number dots and neural pulses to resemble the supplied reference, retaining the sticky scroll interaction.
 - Local preview: `http://localhost:4183/`; carousel JavaScript syntax checked. Browser-based motion and hover verification remains outstanding.
