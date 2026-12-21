@@ -402,3 +402,4 @@
 - Cache-busted `pw-data.js` to v19 after deployment so browsers load the cleaned case-study copy: main `8cd451d`, gh-pages `2a8e5dd`.
 - Added a cleaner About-page Tech Toolbox covering Adobe Creative Cloud, Figma/Framer, ChatGPT/Claude/Grok, image-generation workflows, Amazon Seller Central, HTML/CSS/JavaScript, Git, and backend coordination. Rewrote the Lodge narrative to be self-contained. Main `71cd6c4`; gh-pages `0a848ff`.
 - Added public Simple Icons CDN marks for Adobe, Figma, OpenAI, and Amazon, plus Pattern/addMatrix employer marks and aligned experience rows. Main `9a72716`; gh-pages `86ab572`.
+- Rebuilt the About-page Tech Toolbox into reference-style stacked cards and moved tool icons to local SVG assets for reliable rendering. Main `b3584f2`; gh-pages `d48cd5f`. Local preview: `http://localhost:4173/about/`.
