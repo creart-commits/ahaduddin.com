@@ -57,6 +57,11 @@
 
 ## 4. Handoff Log
 
+### 2026-12-22 — Main-site client cards and cursor
+- Refined homepage client testimonial cards to landscape proportions, smaller text, circular photo frames, and a two-sided hover outline. Added translucent glass cursor styling and a thinner pointer rim.
+- Local preview: `http://localhost:4182/`. Changes are in `Portfolio V2/index.html`, `css/style.css`, and `assets/glass-pointer.svg`, mirrored to gh-pages. Browser visual verification remains outstanding; users may need a hard refresh due to cached assets.
+- Main and gh-pages deployments requested; Pattern site remains unchanged. See branch history for commit IDs.
+
 ### 2026-12-21 — Client feedback carousel
 - Corrected Rishit's quote to “his UX design finesse” and changed the main homepage testimonials into a looping, draggable carousel using the site's accent; hover pauses it and reduced motion disables autoplay.
 - Four Framer-hosted image URLs returned HTTP 200; carousel JavaScript syntax checked. Visual browser and Cloudflare custom-domain verification unavailable in this environment. Local preview: `http://localhost:4182/`.
