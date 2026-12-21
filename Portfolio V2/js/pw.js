@@ -69,8 +69,8 @@ function titleHTML(t){var w=t.split(' ');if(w.length>1){var l=w.pop();return esc
 function fill(s){
   var d=PW_DATA[s],m=d.meta||{};curS=s;
   info.innerHTML='<span class="v2-eyebrow">'+esc(d.tags)+'</span><h2>'+titleHTML(d.title)+'</h2><p class="pw-ov__lead">'+esc(d.line)+'</p>'
-    +'<div class="pw-facts">'+fact('Format',m.format)+fact('Platform',m.platform)+fact('Role',m.role)+fact('Tools',m.tools)+fact('Timeline',m.timeline)+fact('Assets',m.count+' modules')+'</div>'
-    +'<div>'+block('Overview',m.about)+block('Problem',m.problem)+block('Strategy',m.strategy)+block('What I did',m.whatDid)+block('Outcome',m.outcome)+'</div>';
+    +'<div class="pw-facts">'+fact('Format',m.format)+fact('Platform',m.platform)+fact('Role',m.role)+fact('Tools',m.tools)+'</div>'
+    +'<div>'+block('Overview',m.about)+block('Problem',m.problem)+block('Strategy',m.strategy)+block('What I did',m.whatDid)+'</div>';
   st.innerHTML='';
   function makeFig(it,idx){
     var f=document.createElement('figure');
