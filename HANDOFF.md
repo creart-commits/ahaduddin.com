@@ -404,3 +404,4 @@
 - Added public Simple Icons CDN marks for Adobe, Figma, OpenAI, and Amazon, plus Pattern/addMatrix employer marks and aligned experience rows. Main `9a72716`; gh-pages `86ab572`.
 - Rebuilt the About-page Tech Toolbox into reference-style stacked cards and moved tool icons to local SVG assets for reliable rendering. Main `b3584f2`; gh-pages `d48cd5f`. Local preview: `http://localhost:4173/about/`.
 - Reworked Tech Toolbox into a two-column icon grid with Adobe Creative Cloud, Figma/Framer, ChatGPT, Claude, Grok, Amazon Seller Central, Notion, and web/backend handoff. Experience rows now use clean logo/tenure columns. Main `324115f`; gh-pages `51cda5d`. Local preview: `http://localhost:4173/about/`.
+- Corrected the brand marks: local OpenAI, Claude, X for Grok, Amazon, and Pattern SVGs are now used in the toolbox/experience sections. Main `08a0592`; gh-pages `260bb6c`.
