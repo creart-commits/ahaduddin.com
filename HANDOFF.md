@@ -57,6 +57,16 @@
 
 ## 4. Handoff Log
 
+### 2026-12-21 — Pattern testimonials and neural styling
+- Added a compact, horizontally moving testimonial carousel before Selected Work, with a two-sided blue hover outline; hovering pauses movement and mouse dragging is supported. Adjusted the large-number dots and neural pulses to resemble the supplied reference, retaining the sticky scroll interaction.
+- Local preview: `http://localhost:4183/`; carousel JavaScript syntax checked. Browser-based motion and hover verification remains outstanding.
+- Deployment copies: `main` Pattern-Website, `pattern-v1`, and GitHub Pages `pattern/`; GitHub's Pattern return routing must stay on GitHub. See Git history for deployment commits.
+
+### 2026-12-21 — GitHub Pattern return routing
+- Changed GitHub Pages `pattern/index.html` so its close link and Escape return to `/ahaduddin.com/`, ignoring personal-domain referrers, stored return URLs, and external browser history.
+- Verified locally at `http://localhost:4181/ahaduddin.com/pattern/`: close and Escape returned to the local GitHub-style homepage. GitHub Pages commit `6ebf8b1` pushed; live deployment propagation still needs verification.
+- The main repository's `Pattern-Website/index.html` has a pre-existing uncommitted sync with the separate Pattern deployment; preserve it. No Cloudflare or Pattern branch deployment was made.
+
 ### 2026-12-19 — Current State (Clean & Live)
 - **Commits:**
   - `main`: `52cac72` (also includes `d072650` promoting `exp1` to `Portfolio V2/index.html`, `57ce9d8` clean referrer URLs & `2.15s` intro hold, `980d0ca` `2px` `#trim` fix)
