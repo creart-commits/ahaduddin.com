@@ -68,9 +68,19 @@ function titleHTML(t){var w=t.split(' ');if(w.length>1){var l=w.pop();return esc
 
 function fill(s){
   var d=PW_DATA[s],m=d.meta||{};curS=s;
-  info.innerHTML='<span class="v2-eyebrow">'+esc(d.tags)+'</span><h2>'+titleHTML(d.title)+'</h2><p class="pw-ov__lead">'+esc(d.line)+'</p>'
-    +'<div class="pw-facts">'+fact('Format',m.format)+fact('Platform',m.platform)+fact('Role',m.role)+fact('Tools',m.tools)+'</div>'
+  var detailsHTML='<div class="pw-facts">'+fact('Format',m.format)+fact('Platform',m.platform)+fact('Role',m.role)+fact('Tools',m.tools)+'</div>'
     +'<div>'+block('Overview',m.about)+block('Problem',m.problem)+block('Strategy',m.strategy)+block('What I did',m.whatDid)+'</div>';
+  info.innerHTML='<span class="v2-eyebrow">'+esc(d.tags)+'</span><h2>'+titleHTML(d.title)+'</h2><p class="pw-ov__lead">'+esc(d.line)+'</p>'
+    +'<button type="button" class="pw-details-toggle" data-pw-toggle aria-expanded="false"><span>See all project details</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></button>'
+    +'<div class="pw-details" data-pw-details><div class="pw-details-inner">'+detailsHTML+'</div></div>';
+  info.classList.remove('is-details-open');
+  var tog=info.querySelector('[data-pw-toggle]');
+  if(tog){
+    tog.addEventListener('click',function(){
+      var open=info.classList.toggle('is-details-open');
+      tog.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
   st.innerHTML='';
   function makeFig(it,idx){
     var f=document.createElement('figure');

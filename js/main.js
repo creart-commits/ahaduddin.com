@@ -1151,3 +1151,28 @@ requestAnimationFrame(tick);
     startReveals();
   }
 })();
+
+/* Mobile collapsible project details on standalone case-study pages */
+(function () {
+  document.querySelectorAll('.v2-case-sticky').forEach(function (aside) {
+    var details = aside.querySelector(':scope > div');
+    if (!details || aside.querySelector('.v2-case-details-toggle')) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'v2-case-details';
+    var inner = document.createElement('div');
+    inner.className = 'v2-case-details-inner';
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'v2-case-details-toggle';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<span>See all project details</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>';
+    aside.insertBefore(btn, details);
+    aside.insertBefore(wrap, details);
+    inner.appendChild(details);
+    wrap.appendChild(inner);
+    btn.addEventListener('click', function () {
+      var open = aside.classList.toggle('is-details-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
