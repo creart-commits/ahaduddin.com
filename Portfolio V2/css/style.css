@@ -889,21 +889,14 @@ html.v2-theme-transition::view-transition-new(root){animation:v2-theme-page-reve
   .v2-expertise-node:active .v2-expertise-disc{scale:.93}
 }
 
-/* Mobile navigation stays within thumb reach and above the safe area. */
+/* Mobile navigation sits at the top above the safe area. */
 @media (max-width:780px){
-  .v2-head{top:auto;bottom:max(12px,env(safe-area-inset-bottom));padding-inline:12px}
-  .v2-head.is-hidden{transform:none}
-  .v2-drawer{top:0;bottom:0;padding:calc(24px + env(safe-area-inset-top)) var(--pad) calc(100px + env(safe-area-inset-bottom));overflow-y:auto;border-top:0}
-  .v2-foot{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+  .v2-head{top:max(12px,env(safe-area-inset-top));padding-inline:12px}
+  .v2-drawer{top:calc(70px + env(safe-area-inset-top));padding-bottom:calc(32px + env(safe-area-inset-bottom));overflow-y:auto}
   .v2-case-sticky,.v2-contact-sticky{position:static}
   .v2-lb{padding:max(14px,env(safe-area-inset-top)) 14px max(18px,env(safe-area-inset-bottom))}
   .v2-lb-bar{flex-direction:column;align-items:stretch;gap:10px;padding-bottom:12px}
   .v2-lb-cap{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
   .v2-lb-btns{justify-content:center;flex-wrap:wrap;gap:6px}
   .v2-lb-btn{padding:6px 12px;font-size:12px;white-space:nowrap}
-}
-
-/* Give the on-screen keyboard and text fields the full mobile viewport. */
-@media (max-width:780px) and (pointer:coarse){
-  body:has(input:not([type="checkbox"]):not([type="radio"]):focus,textarea:focus) .v2-head{transform:translateY(calc(100% + 32px))!important;pointer-events:none}
 }

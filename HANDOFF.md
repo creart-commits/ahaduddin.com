@@ -524,3 +524,4 @@
 - Published the grouped addMatrix career tree with total tenure labels and centered role slashes. Main `2c61022`; gh-pages `5ffb2f6`. Pattern had no corresponding About-page change.
 - Corrected live social/link previews to use the homepage hero portrait instead of the Goodyear project image. Main `38f011c`; gh-pages `37b673a`.
 - Removed the About-page “Brands Worked With” section. Main `4c935e6`; gh-pages `c2fb1cf`.
+- 2026-12-22 — Moved mobile navbar (`.v2-head`) back to the top (`top:max(12px,env(safe-area-inset-top))`), positioned `.v2-drawer` below it (`top:calc(70px + env(safe-area-inset-top))`), removed bottom-bar footer padding and coarse-pointer focus-hide, and bumped `style.css?v=132` across all 51 HTML files + `expertise.css?v=4` in `rep/expertise/index.html`.

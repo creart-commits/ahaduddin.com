@@ -13,16 +13,16 @@
   - `gh-pages`: `bf79c42` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
   - `pattern-v1`: `b40701f` — Cloudflare Pages (`https://pattern.ahaduddin.com/`, serves `Pattern-Website/` at root)
 - **Current Asset Cache Versions (51 HTML files = 50 non-REP pages + `rep/expertise/index.html`):**
-  - `style.css?v=131`
+  - `style.css?v=132`
   - `main.js?v=83`
   - `pw.js?v=36`
   - `pw-data.js?v=19`
-  - `expertise.css?v=3` & `expertise.js?v=2` (used only in `rep/expertise/index.html`)
+  - `expertise.css?v=4` & `expertise.js?v=2` (used only in `rep/expertise/index.html`)
 - **Active Feature State:**
   - **Homepage (`Portfolio V2/index.html`):** `2.15s` Pattern intro → `580ms` morph into `#exp1HeroPill` (`Explore Two Years at Pattern here`) next to `Explore Work` → triggers first hero wiggle (`window.__triggerHeroWave`) → 30-brand logo marquee → **3×3** Recent Amazon Projects grid (9 cards) → looping client testimonials → Selected Work rows → 4-item `.v2-acc-sec` accordion → Footer.
   - **Oval Expertise Block:** Hidden from main homepage; lives at `Portfolio V2/rep/expertise/index.html` (**REP → Currently working on → Expertise Block**).
   - **Day/Night Theme Toggle:** Layered SVG Sun (core + 8 staggered rays) & Moon (crescent + 2 twinkling stars) in `.v2-pill-theme`, triggering a feathered 760ms `document.startViewTransition` (`[data-theme="light"]` warm curd-white canvas + charcoal/orange-gradient accents).
-  - **Mobile (`<= 780px`):** `.v2-head` navbar is fixed at the **bottom** (`top:auto; bottom:max(12px, env(safe-area-inset-bottom))`), `.v2-head.is-hidden{transform:none}`, `.v2-drawer` and `.v2-foot` have `100px` bottom padding, `.v2-lb-bar` stacks caption above centered single-line pills, and `pointer:coarse` slides `.v2-head` down on `input`/`textarea` focus.
+  - **Mobile (`<= 780px`):** `.v2-head` navbar is fixed at the **top** (`top:max(12px,env(safe-area-inset-top))`), `.v2-drawer` opens below it (`top:calc(70px + env(safe-area-inset-top))`), `.v2-lb-bar` stacks caption above centered single-line pills.
   - **Untouched / Ignored Local Items:**
     - `Portfolio V3/` is untracked experimental work — **ignore it completely**.
     - Uncommitted `Pattern-Website/index.html`, `Pattern-Website/artwork/cursor.svg`, and `Portfolio V2/assets/cursor.svg` may exist in the working tree from an earlier local experiment — **do not stage or push them** unless explicitly asked.
@@ -93,13 +93,13 @@
 
 | Block / Feature | Files & Selectors | Key Rules & Gotchas |
 |---|---|---|
-| **Navbar & Mobile Drawer** | `Portfolio V2/css/style.css` (`.v2-head`, `.v2-pill-nav`, `.v2-drawer`, mobile overrides `~lines 858–905`), `Portfolio V2/js/main.js`, HTML `<header>` + `.v2-drawer` across all pages | Mobile `<= 780px` currently places `.v2-head` at bottom with `100px` bottom padding on `.v2-drawer` & `.v2-foot` and focus-hide on `pointer:coarse`. If moving mobile nav back to **top**, revert `.v2-head` `top/bottom`, `.v2-foot` padding, `.v2-drawer` padding, and focus-hide cleanly. |
+| **Navbar & Mobile Drawer** | `Portfolio V2/css/style.css` (`.v2-head`, `.v2-pill-nav`, `.v2-drawer`, mobile overrides `~lines 892–901`), `Portfolio V2/js/main.js`, HTML `<header>` + `.v2-drawer` across all pages | Mobile `<= 780px` places `.v2-head` at top (`top:max(12px,env(safe-area-inset-top))`) with `.v2-drawer` starting at `calc(70px + env(safe-area-inset-top))`. |
 | **Day/Night Theme Toggle** | `Portfolio V2/js/main.js` (`~lines 80–150`, `.v2-pill-theme`, `.v2-theme-ico` SVG), `Portfolio V2/css/style.css` (`~lines 790–860`, `.v2-sun`, `.v2-moon`, `v2-theme-page-reveal`) | 8-ray Sun + Moon with 2 stars; feathered 760ms `document.startViewTransition` from click coordinates; respects `prefers-reduced-motion`. |
 | **Pattern Intro & Hero Pill** | `Portfolio V2/index.html` (`#pattern-root`, `#trim`, `#exp1HeroPill`, `patternBase`), `Portfolio V2/rep/exp1/index.html` | Keep `#trim` without `viewBox` (`2px` hairline). Keep `index.html` ~36 KB. Preserve `patternBase` branching for `localhost` / `gh-pages` / `ahaduddin.com`. |
 | **Brand Logo Slider** | `Portfolio V2/index.html` (`.v2-brands-track`), `Portfolio V2/assets/logos/*.svg|png`, `Portfolio V2/css/style.css` (`.v2-brand-logo`) | 30 logos + 12 `aria-hidden="true"` duplicates. CSS applies `brightness(0) invert(1)` / `brightness(0)` — all logos **must** have transparent backgrounds (no white/colored boxes). |
 | **Recent Amazon 3×3 Grid** | `Portfolio V2/index.html` (`.v2-proj-grid`), `Portfolio V2/rep/exp1/index.html`, `Portfolio V2/css/style.css` (`.v2-proj-grid`, `.v2-proj`) | 9 cards (`ThriveOn`, `Goodyear`, `EltaMD`, `The North Face`, `Great Lakes Wellness`, `ROH by NAK Hair`, `Superfeet`, `GAT Sport`, `Ethora`). `.v2-proj` **must** keep `contain-intrinsic-size: auto 360px` (never fixed `420px` width). |
 | **Client Testimonials** | `Portfolio V2/index.html` (inline `<style>` + `<script>` for `.client-feedback`), `Portfolio V2/css/style.css` (`.client-feedback*`) | Cards cloned in JS for seamless loop; light mode uses white cards + charcoal borders with edge mask disabled. |
-| **Expertise (Live vs. REP)** | Live: `Portfolio V2/index.html` (`.v2-acc-sec`). REP: `Portfolio V2/rep/expertise/index.html`, `css/expertise.css?v=3`, `js/expertise.js?v=2` | Oval Expertise lives in `rep/expertise/` until user asks to promote it. Mobile oval lifts `.v2-expertise-scroll` above bottom navbar (`bottom: calc(74px + env(safe-area-inset-bottom))`). |
+| **Expertise (Live vs. REP)** | Live: `Portfolio V2/index.html` (`.v2-acc-sec`). REP: `Portfolio V2/rep/expertise/index.html`, `css/expertise.css?v=4`, `js/expertise.js?v=2` | Oval Expertise lives in `rep/expertise/` until user asks to promote it. Mobile oval places `.v2-expertise-scroll` at `bottom:max(12px,env(safe-area-inset-bottom))`. |
 | **Work Page, Overlays & `All AI Images`** | `Portfolio V2/work/index.html`, `js/pw.js?v=36`, `js/pw-data.js?v=19`, `work/ai-all-images/index.html`, `work/<slug>/index.html` | `tab-all` (45 cards) excludes AI tabs; `tab-05` has only `All AI Images`. Pure brand names on cards/headers; project type in `.v2-eyebrow`. |
 | **Lightbox (`.v2-lb`)** | `Portfolio V2/css/style.css` (`.v2-lb*`), `Portfolio V2/js/main.js` (`collectLb()`, capture `Escape`), `Portfolio V2/js/pw.js` (`data-zoomable`) | `z-index: 5000`. Capture-phase `Escape` closes `.v2-lb` before `.pw-ov` or global back. Mobile stacks caption above centered single-line pill buttons. |
 | **Footer & Legal/Contact** | `Portfolio V2/css/style.css` (`.v2-foot*`), `<footer>` in HTML pages, `Portfolio V2/contact/index.html`, `Portfolio V2/about/index.html` | Footer links animate centered `//` slashes on hover (except large email). Contact tested down to `320×568`. |
