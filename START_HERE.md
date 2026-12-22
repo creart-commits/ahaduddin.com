@@ -9,8 +9,8 @@
 
 - **Last Updated:** 2026-12-22
 - **Live Branch Heads (`https://github.com/creart-commits/ahaduddin.com.git`):**
-  - `main`: `99dc463` (plus this update) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
-  - `gh-pages`: `bf79c42` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
+  - `main`: `f82bf82` (plus this doc sync) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
+  - `gh-pages`: `93141c0` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
   - `pattern-v1`: `b40701f` — Cloudflare Pages (`https://pattern.ahaduddin.com/`, serves `Pattern-Website/` at root)
 - **Current Asset Cache Versions (51 HTML files = 50 non-REP pages + `rep/expertise/index.html`):**
   - `style.css?v=132`
