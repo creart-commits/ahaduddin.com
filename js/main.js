@@ -83,7 +83,27 @@
     var toggle = document.createElement('button');
     toggle.type = 'button'; toggle.className = 'v2-pill-theme'; toggle.setAttribute('data-theme-toggle', '');
     toggle.setAttribute('aria-label', 'Toggle light and dark mode'); toggle.title = 'Toggle light and dark mode';
-    toggle.innerHTML = '<span data-theme-sun aria-hidden="true">☼</span><span data-theme-moon aria-hidden="true" hidden>☾</span>';
+    toggle.innerHTML =
+      '<svg class="v2-theme-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        '<g class="v2-sun" data-theme-sun>' +
+          '<circle class="v2-sun-core" cx="12" cy="12" r="4.2"/>' +
+          '<g class="v2-sun-rays">' +
+            '<line x1="12" y1="2.2" x2="12" y2="4.6"/>' +
+            '<line x1="12" y1="19.4" x2="12" y2="21.8"/>' +
+            '<line x1="4.9" y1="4.9" x2="6.6" y2="6.6"/>' +
+            '<line x1="17.4" y1="17.4" x2="19.1" y2="19.1"/>' +
+            '<line x1="2.2" y1="12" x2="4.6" y2="12"/>' +
+            '<line x1="19.4" y1="12" x2="21.8" y2="12"/>' +
+            '<line x1="4.9" y1="19.1" x2="6.6" y2="17.4"/>' +
+            '<line x1="17.4" y1="6.6" x2="19.1" y2="4.9"/>' +
+          '</g>' +
+        '</g>' +
+        '<g class="v2-moon" data-theme-moon>' +
+          '<path class="v2-moon-body" d="M20.2 14.2A8.2 8.2 0 0 1 9.8 3.8a8.4 8.4 0 1 0 10.4 10.4Z"/>' +
+          '<path class="v2-moon-star v2-moon-star--1" d="M17.5 3.5v3M16 5h3"/>' +
+          '<circle class="v2-moon-star v2-moon-star--2" cx="20.5" cy="8.5" r=".7" fill="currentColor" stroke="none"/>' +
+        '</g>' +
+      '</svg>';
     navTheme.insertBefore(toggle, navTheme.firstChild);
     var mobile = document.querySelector('.v2-pill-mob');
     if (mobile) { var mobileToggle = toggle.cloneNode(true); mobile.insertBefore(mobileToggle, mobile.firstChild); }
@@ -95,8 +115,6 @@
   function syncTheme() {
     var light = doc.dataset.theme === 'light';
     themeBtns.forEach(function (b) { b.setAttribute('aria-pressed', light ? 'true' : 'false'); });
-    themeSuns.forEach(function (s) { s.hidden = light; });
-    themeMoons.forEach(function (m) { m.hidden = !light; });
   }
   syncTheme();
   var activeThemeTransition = null;
