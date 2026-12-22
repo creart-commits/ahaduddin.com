@@ -11,20 +11,20 @@
 
 - **Last Updated:** 2026-12-22
 - **Live Branch Heads (`https://github.com/creart-commits/ahaduddin.com.git`):**
-  - `main`: `f82bf82` (plus this doc sync) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
-  - `gh-pages`: `93141c0` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
+  - `main`: `73a4e28` (plus this doc sync) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
+  - `gh-pages`: `660456e` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
   - `pattern-v1`: `b40701f` — Cloudflare Pages (`https://pattern.ahaduddin.com/`, serves `Pattern-Website/` at root)
 - **Current Asset Cache Versions (51 HTML files = 50 non-REP pages + `rep/expertise/index.html`):**
-  - `style.css?v=132`
-  - `main.js?v=83`
-  - `pw.js?v=36`
+  - `style.css?v=133`
+  - `main.js?v=84`
+  - `pw.js?v=37`
   - `pw-data.js?v=19`
   - `expertise.css?v=4` & `expertise.js?v=2` (used only in `rep/expertise/index.html`)
 - **Active Feature State:**
   - **Homepage (`Portfolio V2/index.html`):** `2.15s` Pattern intro → `580ms` morph into `#exp1HeroPill` (`Explore Two Years at Pattern here`) next to `Explore Work` → triggers first hero wiggle (`window.__triggerHeroWave`) → 30-brand logo marquee → **3×3** Recent Amazon Projects grid (9 cards) → looping client testimonials → Selected Work rows → 4-item `.v2-acc-sec` accordion → Footer.
   - **Oval Expertise Block:** Hidden from main homepage; lives at `Portfolio V2/rep/expertise/index.html` (**REP → Currently working on → Expertise Block**).
   - **Day/Night Theme Toggle:** Layered SVG Sun (core + 8 staggered rays) & Moon (crescent + 2 twinkling stars) in `.v2-pill-theme`, triggering a feathered 760ms `document.startViewTransition` (`[data-theme="light"]` warm curd-white canvas + charcoal/orange-gradient accents).
-  - **Mobile (`<= 780px`):** `.v2-head` navbar is fixed at the **top** (`top:max(12px,env(safe-area-inset-top))`), `.v2-drawer` opens below it (`top:calc(70px + env(safe-area-inset-top))`), `.v2-lb-bar` stacks caption above centered single-line pills.
+  - **Mobile (`<= 780px`):** `.v2-head` navbar is fixed at the **top** (`top:max(12px,env(safe-area-inset-top))`), `.v2-drawer` opens below it (`top:calc(70px + env(safe-area-inset-top))`), `.v2-lb-bar` stacks caption above centered single-line pills. On mobile (`<= 800px` / `<= 820px`), project details in `.pw-ov__info` and `.v2-case-sticky` collapse by default behind an inline `"See all project details"` toggle with a fluid `0fr → 1fr` CSS Grid transition.
   - **Untouched / Ignored Local Items:**
     - `Portfolio V3/` is untracked experimental work — **ignore it completely**.
     - Uncommitted `Pattern-Website/index.html`, `Pattern-Website/artwork/cursor.svg`, and `Portfolio V2/assets/cursor.svg` may exist in the working tree from an earlier local experiment — **do not stage or push them** unless explicitly asked.
@@ -102,7 +102,7 @@
 | **Recent Amazon 3×3 Grid** | `Portfolio V2/index.html` (`.v2-proj-grid`), `Portfolio V2/rep/exp1/index.html`, `Portfolio V2/css/style.css` (`.v2-proj-grid`, `.v2-proj`) | 9 cards (`ThriveOn`, `Goodyear`, `EltaMD`, `The North Face`, `Great Lakes Wellness`, `ROH by NAK Hair`, `Superfeet`, `GAT Sport`, `Ethora`). `.v2-proj` **must** keep `contain-intrinsic-size: auto 360px` (never fixed `420px` width). |
 | **Client Testimonials** | `Portfolio V2/index.html` (inline `<style>` + `<script>` for `.client-feedback`), `Portfolio V2/css/style.css` (`.client-feedback*`) | Cards cloned in JS for seamless loop; light mode uses white cards + charcoal borders with edge mask disabled. |
 | **Expertise (Live vs. REP)** | Live: `Portfolio V2/index.html` (`.v2-acc-sec`). REP: `Portfolio V2/rep/expertise/index.html`, `css/expertise.css?v=4`, `js/expertise.js?v=2` | Oval Expertise lives in `rep/expertise/` until user asks to promote it. Mobile oval places `.v2-expertise-scroll` at `bottom:max(12px,env(safe-area-inset-bottom))`. |
-| **Work Page, Overlays & `All AI Images`** | `Portfolio V2/work/index.html`, `js/pw.js?v=36`, `js/pw-data.js?v=19`, `work/ai-all-images/index.html`, `work/<slug>/index.html` | `tab-all` (45 cards) excludes AI tabs; `tab-05` has only `All AI Images`. Pure brand names on cards/headers; project type in `.v2-eyebrow`. |
+| **Work Page, Overlays & `All AI Images`** | `Portfolio V2/work/index.html`, `js/pw.js?v=37`, `js/pw-data.js?v=19`, `work/ai-all-images/index.html`, `work/<slug>/index.html` | `tab-all` (45 cards) excludes AI tabs; `tab-05` has only `All AI Images`. Pure brand names on cards/headers; project type in `.v2-eyebrow`. Mobile collapses details behind inline `"See all project details"` (`0fr → 1fr`). |
 | **Lightbox (`.v2-lb`)** | `Portfolio V2/css/style.css` (`.v2-lb*`), `Portfolio V2/js/main.js` (`collectLb()`, capture `Escape`), `Portfolio V2/js/pw.js` (`data-zoomable`) | `z-index: 5000`. Capture-phase `Escape` closes `.v2-lb` before `.pw-ov` or global back. Mobile stacks caption above centered single-line pill buttons. |
 | **Footer & Legal/Contact** | `Portfolio V2/css/style.css` (`.v2-foot*`), `<footer>` in HTML pages, `Portfolio V2/contact/index.html`, `Portfolio V2/about/index.html` | Footer links animate centered `//` slashes on hover (except large email). Contact tested down to `320×568`. |
 
@@ -160,3 +160,4 @@ git add START_HERE.md HANDOFF.md && git commit -m "Log deployment in START_HERE.
 | 2026-12-22 | `THEME` | Animated Sun & Moon SVG day/night toggle (`style.css?v=131`, `main.js?v=83`) | `bceff6e` | `bf79c42` | `b40701f` | Localhost `1440×900` & `390×844` |
 | 2026-12-22 | `EXPERTISE` | Moved Expertise oval to `rep/expertise/`, restored Home accordion, published light theme, testimonials & mobile bottom nav | `2967078` | `6890882` | `b40701f` | Localhost `8088` + links + Pattern routing |
 | 2026-12-22 | `NAV` | Moved mobile (`<= 780px`) navbar back to top (`style.css?v=132`, `expertise.css?v=4`) | `f82bf82` | `93141c0` | `b40701f` | Localhost `1440×900` & `390×844` (Dark & Light) |
+| 2026-12-22 | `WORK` | Added fluid `0fr → 1fr` mobile `"See all project details"` dropdown to `.pw-ov__info` & `.v2-case-sticky` (`style.css?v=133`, `main.js?v=84`, `pw.js?v=37`) | `73a4e28` | `660456e` | `b40701f` | Localhost `390×844` & `1440×900` (`/work/` & `/work/r1/`) |

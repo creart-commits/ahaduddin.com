@@ -525,3 +525,7 @@
 - Corrected live social/link previews to use the homepage hero portrait instead of the Goodyear project image. Main `38f011c`; gh-pages `37b673a`.
 - Removed the About-page “Brands Worked With” section. Main `4c935e6`; gh-pages `c2fb1cf`.
 - 2026-12-22 — Moved mobile navbar (`.v2-head`) back to the top (`top:max(12px,env(safe-area-inset-top))`), positioned `.v2-drawer` below it (`top:calc(70px + env(safe-area-inset-top))`), removed bottom-bar footer padding and coarse-pointer focus-hide, and bumped `style.css?v=132` across all 51 HTML files + `expertise.css?v=4` in `rep/expertise/index.html`.
+
+### 2026-12-22 — [WORK] Mobile collapsible project details dropdown
+- Added an inline `"See all project details"` dropdown toggle inside `.pw-ov__info` ([pw.js](Portfolio%20V2/js/pw.js)) and `.v2-case-sticky` ([main.js](Portfolio%20V2/js/main.js)) so project details are collapsed by default on mobile (`<= 800px` / `<= 820px`) and expand/collapse with a fluid `grid-template-rows: 0fr → 1fr` + opacity transition ([style.css](Portfolio%20V2/css/style.css)).
+- Bumped `style.css?v=133`, `main.js?v=84`, and `pw.js?v=37`; verified on localhost (`390×844` & `1440×900`) and pushed to `main` (`73a4e28`) and `gh-pages` (`660456e`).
