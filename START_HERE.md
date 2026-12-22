@@ -1,7 +1,8 @@
 # START HERE — Master AI Context, Architecture & Deployment Guide
 
-> **For every new chat:** Read this file completely before touching any code.  
-> **MANDATORY RULE:** After **every deployment**, you **MUST** update **Section 1 (Latest Deployment Status)** and append a row to **Section 7 (Deployment Log)** in this master `START_HERE.md` (and log in `HANDOFF.md`), then commit `START_HERE.md` + `HANDOFF.md` to `main`.  
+> **For every new chat / AI tool:** Read this file completely before touching any code.  
+> **MANDATORY RULE 1 (Identify Your Chat/Block):** Every chat **must** identify itself by its block name (e.g., `NAV`, `HERO`, `THEME`, `WORK`, `LIGHTBOX`, `EXPERTISE`, `FOOTER`, `PATTERN`, `MASTER`) on every log entry in **Section 7** of `START_HERE.md` and in `HANDOFF.md` (format: `### YYYY-MM-DD — [CHAT_NAME] Title`).  
+> **MANDATORY RULE 2 (Log After Every Deployment):** After **every deployment**, update **Section 1 (Latest Deployment Status)** and append a row to **Section 7 (Deployment Log)** in this master `START_HERE.md` (and log in `HANDOFF.md`), then commit `START_HERE.md` + `HANDOFF.md` to `main`.  
 > **Goal:** Every single-block chat should understand the **entire project** — not just which file to edit, but **why** the portfolio, microsite, hosting, REP staging, cursors, overlays, and assets are architected the way they are.
 
 ---
@@ -153,9 +154,9 @@ git add START_HERE.md HANDOFF.md && git commit -m "Log deployment in START_HERE.
 
 ## 7. Deployment Log (Append After Every Deployment)
 
-| Date | Block / Summary | `main` SHA | `gh-pages` SHA | `pattern-v1` SHA | Verified |
-|---|---|---|---|---|---|
-| 2026-12-22 | Created & expanded `START_HERE.md` master context | `4f9f5f0` | `bf79c42` | `b40701f` | Repo & remote verified |
-| 2026-12-22 | Animated Sun & Moon SVG day/night toggle (`style.css?v=131`, `main.js?v=83`) | `bceff6e` | `bf79c42` | `b40701f` | Localhost `1440×900` & `390×844` |
-| 2026-12-22 | Moved Expertise oval to `rep/expertise/`, restored Home accordion, published light theme, testimonials & mobile bottom nav | `2967078` | `6890882` | `b40701f` | Localhost `8088` + links + Pattern routing |
-| 2026-12-22 | Moved mobile (`<= 780px`) navbar back to top (`style.css?v=132`, `expertise.css?v=4`) | `f82bf82` | `93141c0` | `b40701f` | Localhost `1440×900` & `390×844` (Dark & Light) |
+| Date | Chat / Block | Summary | `main` SHA | `gh-pages` SHA | `pattern-v1` SHA | Verified |
+|---|---|---|---|---|---|---|
+| 2026-12-22 | `MASTER` | Created & expanded `START_HERE.md` master context | `4f9f5f0` | `bf79c42` | `b40701f` | Repo & remote verified |
+| 2026-12-22 | `THEME` | Animated Sun & Moon SVG day/night toggle (`style.css?v=131`, `main.js?v=83`) | `bceff6e` | `bf79c42` | `b40701f` | Localhost `1440×900` & `390×844` |
+| 2026-12-22 | `EXPERTISE` | Moved Expertise oval to `rep/expertise/`, restored Home accordion, published light theme, testimonials & mobile bottom nav | `2967078` | `6890882` | `b40701f` | Localhost `8088` + links + Pattern routing |
+| 2026-12-22 | `NAV` | Moved mobile (`<= 780px`) navbar back to top (`style.css?v=132`, `expertise.css?v=4`) | `f82bf82` | `93141c0` | `b40701f` | Localhost `1440×900` & `390×844` (Dark & Light) |
