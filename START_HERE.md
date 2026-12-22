@@ -1,7 +1,7 @@
-# START HERE — Master AI Context & Deployment Guide
+# START HERE — Master AI Context, Architecture & Deployment Guide
 
 > **For every new chat:** Read this file completely before touching any code.  
-> **Workflow:** You are working on **one specific block/feature** requested by the user. Understand the full system below so you never break another block, verify on `localhost`, update **Section 1** here + append to `HANDOFF.md`, and deploy safely using **Section 7**.
+> **Goal:** Every single-block chat should understand the **entire project** — not just which file to edit, but **why** the portfolio, microsite, hosting, REP staging, cursors, overlays, and assets are architected the way they are.
 
 ---
 
@@ -9,7 +9,7 @@
 
 - **Last Updated:** 2026-12-22
 - **Live Branch Heads (`https://github.com/creart-commits/ahaduddin.com.git`):**
-  - `main`: `bceff6e` (plus `START_HERE.md` commit) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
+  - `main`: `99dc463` (plus this update) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
   - `gh-pages`: `bf79c42` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
   - `pattern-v1`: `b40701f` — Cloudflare Pages (`https://pattern.ahaduddin.com/`, serves `Pattern-Website/` at root)
 - **Current Asset Cache Versions (51 HTML files = 50 non-REP pages + `rep/expertise/index.html`):**
@@ -29,90 +29,87 @@
 
 ---
 
-## 2. Workspace, Servers & Design System
+## 2. Why the Project Is Set Up the Way It Is (Full Context)
+
+### A. Two-Site Concept (`Portfolio V2/` + `Pattern-Website/`)
+- **`Portfolio V2/`** is Ahad Uddin's main portfolio (`ahaduddin.com`, Senior Designer & Art Director, Lamka / Pune — covering Brand Identity, Web Design, AI & Figma Production Tools, and 70+ Amazon/e-commerce brands).
+- **`Pattern-Website/`** is a dedicated 2-Year Review microsite (`pattern.ahaduddin.com`) showcasing Ahad's work at Pattern with a dot-matrix canvas, a `2px` `#trim` border hairline, and 26 Pattern deliverables.
+- **How they connect seamlessly:**
+  - When a user lands on the main homepage (`Portfolio V2/index.html`), it plays a `2.15s` `"2 years at Pattern."` intro (`#pattern-root`), then morphs that surface into the `#exp1HeroPill` (`Explore Two Years at Pattern here`) right beside `Explore Work`, and triggers the first hero text wiggle.
+  - **Why `Portfolio V2/index.html` must stay ~36 KB:** Earlier attempts stacked the entire `Pattern-Website/` DOM/PDF into `index.html`, which made loading slow. Now `Portfolio V2/index.html` only holds the lightweight `#pattern-root` shell; clicking `#exp1HeroPill` expands a matching transition surface and navigates cleanly to `Pattern-Website/`.
+  - **Clean-URL Round-Trip (no `?skipIntro=1` in live links):** When the user closes Pattern (`Esc` key or clicking `Esc to Main Site` / `×`), `Pattern-Website` navigates back to the main portfolio. The main portfolio detects `document.referrer` (from `pattern.ahaduddin.com`, `/ahaduddin.com/pattern/`, or `localhost:8089`) using `referrerpolicy="unsafe-url"` + `sessionStorage` and **skips the intro** automatically, landing straight on the hero with the pill docked.
+
+### B. Why Hosting Has Three Branches (`main`, `gh-pages`, `pattern-v1`)
+1. **Cloudflare Pages — Production (`ahaduddin.com` & `pattern.ahaduddin.com`):**
+   - `main` branch → Cloudflare Pages serves `Portfolio V2/` at `https://ahaduddin.com/`.
+   - `pattern-v1` branch → Cloudflare Pages serves `Pattern-Website/` at `https://pattern.ahaduddin.com/`.
+   - On Cloudflare, `Portfolio V2/index.html` links `#exp1HeroPill` to `https://pattern.ahaduddin.com/`, and `Pattern-Website/index.html` links back to `https://ahaduddin.com/`.
+2. **GitHub Pages — Self-Contained Mirror (`https://creart-commits.github.io/ahaduddin.com/`):**
+   - `gh-pages` branch mirrors `Portfolio V2/` at its **branch root** (not inside a `Portfolio V2/` subfolder) and lives under the `/ahaduddin.com/` subpath.
+   - Because GitHub Pages doesn't serve a separate `pattern.ahaduddin.com` subdomain, `gh-pages` keeps a **self-contained copy of `Pattern-Website/` inside `/pattern/`** (`pattern/index.html` + `pattern/artwork/`).
+   - On `gh-pages`:
+     - Root `index.html` detects `github.io/ahaduddin.com` and routes `#exp1HeroPill` to `/ahaduddin.com/pattern/`.
+     - `pattern/index.html` routes `Esc` / `Esc to Main Site` / `×` back to **`/ahaduddin.com/`** (keeping the user on GitHub Pages, **never** jumping out to Cloudflare's `https://ahaduddin.com/`).
+   - **Critical rule:** Whenever syncing `Portfolio V2/` to `gh-pages`, you **must** exclude `pattern/` and `CNAME` from `rsync --delete` and patch `gh-pages`'s `index.html` Pattern link (see Section 6).
+
+### C. Why `REP` (`Portfolio V2/rep/`) Exists
+- `Portfolio V2/rep/index.html` is Ahad's password-gated staging/archive area (a client-side convenience gate — **note:** never commit/expose the password in `HANDOFF.md` or automated connector tools).
+- Sub-routes inside `rep/`:
+  - `rep/v2/` — **Pattern V1** archive.
+  - `rep/exp1/` — **Experiment 1** (the original staging build of the Pattern-intro-to-pill homepage before promotion to root; keep `rep/exp1/index.html` in sync with `Portfolio V2/index.html` changes).
+  - `rep/exp2/` — **Experiment 2 · Scroll Rail** (scroll-rail prototype).
+  - `rep/expertise/` — **Expertise Block** (the 5-node scroll-driven oval Expertise section, parked here out of the live homepage until Ahad wants it promoted).
+
+### D. Why Pointers, Overlays, Grids & Assets Are Built This Way
+- **Glass Cursor (`assets/glass-pointer.svg`):** Desktop uses an inverting glass pointer (`main.js`), a 4-point idle star after inactivity, and a playful `"I am here"` pill after 4 rapid direction reversals.
+- **Work Overlay Viewer (`pw.js` + `pw-data.js`) vs. Standalone Pages:**
+  - Every project has a static SEO/direct URL at `Portfolio V2/work/<slug>/index.html`, **and** when clicked from `Portfolio V2/work/index.html`, `pw.js` intercepts `a.v2-proj[href*="../work/"]` to open a fast circular-wipe overlay (`?open=<slug>`) with a sticky left metadata sidebar (`Format`, `Platform`, `Role`, `Tools`, `About`) and right-hand visuals.
+  - **Exception:** `All AI Images` (`ai-all-images/`) is intentionally bypassed in `pw.js` so clicking it opens `/work/ai-all-images/` directly as a standalone full-width 42-image gallery with **no sidebar**.
+- **Deliverable Layout Conventions:**
+  - **A+ & Storefronts** (`Wilton A+`, `Superfeet Storefront`, `Solsprings`, `ThriveOn`, etc.) render as one tall seamless stitched image (`Wilton-Aplus-Full.webp` `1900×4700`, `Superfeet-Storefront-Full.webp` `1900×7504`) with `0px` gaps.
+  - **Image Stacks (`IS Panels`)** render the overview image on top, followed by single panels in a **2×2 grid** (`is-2col` in `pw.js`, `.v2-mod-grid--2col` on standalone pages).
+  - **Brand Stories (`Brand Story Cards`)** render Overview + Background at top, followed by cards in a **3×3 grid** (`bs-3col` in `pw.js`, `.v2-mod-grid--3col` on standalone pages).
+- **Raw Assets vs. Web Assets (`PortfolioData/` vs. `Portfolio V2/assets/`):**
+  - `/Users/ahaduddin/Documents/Ahad/PortfolioData/` holds original lossless Figma/AI exports (never committed).
+  - `Portfolio V2/assets/` holds web-optimized WebP/JPEG derivatives (e.g., 800px-wide WebP card thumbnails, `1900px` case-study sheets, transparent SVG/PNG brand logos).
+
+---
+
+## 3. Workspace, Servers & Design System
 
 - **Root Workspace:** `/Users/ahaduddin/Documents/Ahad/Pine/Portfolio`
-- **Source Originals:** `/Users/ahaduddin/Documents/Ahad/PortfolioData/` (outside git; WebP/lossless exports live here before web optimization into `Portfolio V2/assets/`).
 - **Local Preview Servers:**
-  - `Portfolio V2`: `python3 -m http.server 8088 --directory "Portfolio V2"` → `http://localhost:8088/` (`?skipIntro=1` skips the homepage Pattern intro)
+  - `Portfolio V2`: `python3 -m http.server 8088 --directory "Portfolio V2"` → `http://localhost:8088/` (`?skipIntro=1` skips homepage intro)
   - `Pattern-Website`: `python3 -m http.server 8089 --directory "Pattern-Website"` → `http://localhost:8089/`
-- **Typography & Tokens (`Portfolio V2/css/style.css`):**
-  - Body/UI font: **Grandis** (loaded in `style.css`), hero/script display accents use **Inter** / **Smooch** (`.v2-pill-name`) / **Caveat**.
-  - Dark theme defaults (`html[data-theme="dark"]`): dark canvas, `#f4ff54` lime primary (`--primary`), `#ffffff` / muted grays.
-  - Light theme (`html[data-theme="light"]`): warm curd-white canvas, charcoal/orange-gradient accents (`--accent-gradient: linear-gradient(135deg,#e88340 0%,#f1a248 100%)`, `--accent-text` dark orange for legible small labels/slashes).
-  - Early inline `<script>` in every HTML `<head>` reads `?theme=` or `localStorage.getItem('v2-theme')` and sets `data-theme` before paint so there is zero flash.
-- **Global Behaviors (`Portfolio V2/js/main.js`):**
-  - Lenis smooth scroll + GSAP ScrollTrigger.
-  - Homepage intro locks scroll (`wheel`, `touchmove`, nav keys) until hero reveal (8s fallback); `?skipIntro=1` stays unlocked.
-  - Glass inverting cursor (`assets/glass-pointer.svg`), 4-point idle star, and `"I am here"` pill on rapid reversals.
-  - Global `Escape` key handler navigates back (`history.back()` / `../`) on subpages — **after** checking if `.v2-lb` lightbox or `.pw-ov` overlay is open.
+- **Typography & Theme Tokens (`Portfolio V2/css/style.css`):**
+  - UI/body font: **Grandis**; navbar signature `.v2-pill-name`: **Smooch**; display/accents: **Inter** / **Caveat**.
+  - Dark theme (`html[data-theme="dark"]`): dark canvas, `#f4ff54` lime `--primary`.
+  - Light theme (`html[data-theme="light"]`): warm curd-white canvas, charcoal & orange-gradient accents (`--accent-gradient: linear-gradient(135deg,#e88340 0%,#f1a248 100%)`, `--accent-text` dark orange for small labels/slashes).
+  - Early `<script>` in every HTML `<head>` reads `?theme=` or `localStorage.getItem('v2-theme')` before paint to prevent theme flash.
 
 ---
 
-## 3. Block-by-Block Technical Map
+## 4. Block-by-Block Technical Map (For Single-Block Chats)
 
-### A. Navbar & Mobile Drawer
-- **HTML (shared across every page):** `<header class="v2-head" data-head>` containing `.v2-pill-nav` (`.v2-pill-left`, `.v2-pill-name`, `.v2-pill-right`, `.v2-pill-mob` with `.v2-pill-burger`) + `<div class="v2-drawer" data-drawer hidden>`.
-- **CSS (`Portfolio V2/css/style.css`):**
-  - Desktop pill glassmorphic styles (`~lines 40–130`).
-  - Mobile bottom-bar rules (`~lines 858–905`): `@media (max-width:780px)` moves `.v2-head` to `bottom: max(12px, env(safe-area-inset-bottom))`, prevents `.v2-head.is-hidden` from translating away, pads `.v2-drawer` and `.v2-foot` (`100px`), and `@media (max-width:780px) and (pointer:coarse)` hides `.v2-head` on input/textarea focus.
-  - **Note:** If moving the mobile navbar back to the **top**, also remove or update the bottom `100px` `.v2-foot` padding, `.v2-drawer` bottom padding, `.v2-head.is-hidden{transform:none}` (if scroll-hide is desired), and the `pointer:coarse` focus-hide rule.
-- **JS (`Portfolio V2/js/main.js`):** Burger toggle, drawer open/close, scroll-direction `.is-hidden` class on `.v2-head`.
-
-### B. Day/Night Theme Toggle & View Transition
-- **JS (`Portfolio V2/js/main.js`, `~lines 80–150`):** Dynamically injects `.v2-pill-theme` button into `.v2-pill-right` (desktop) and `.v2-pill-mob` (mobile) with `<svg class="v2-theme-ico">` (`.v2-sun` + `.v2-moon`), saves `localStorage['v2-theme']`, and triggers `document.startViewTransition` originating from click coordinates (`--theme-x`, `--theme-y`, `--theme-radius`).
-- **CSS (`Portfolio V2/css/style.css`, `~lines 790–860`):** `.v2-sun` (8 staggered `stroke-dashoffset` rays + core pop), `.v2-moon` (crescent rise + 2 staggered stars), `.v2-pill-theme:hover` micro-rotations, and `v2-theme-page-reveal` keyframes (`760ms`).
-
-### C. Homepage Pattern Intro, Hero Pill & Cross-Site Round-Trip
-- **Files:** `Portfolio V2/index.html` (`#pattern-root`, `#trim`, `#exp1HeroPill`, `patternBase` script), `Portfolio V2/rep/exp1/index.html` (kept in sync with homepage).
-- **Rules:**
-  - `#trim` SVG **must** keep `<rect x="1" y="1" width="99.85%" height="99.8%" rx="22" pathLength="1000"/>` with **no `viewBox`** so `stroke-width: 2` stays a crisp `2px` hairline.
-  - `Portfolio V2/index.html` must stay lightweight (`~36 KB`); never inline `Pattern-Website`'s PDF or `PW_DATA`.
-  - **Cross-site routing:**
-    - On `main` (Cloudflare `ahaduddin.com`): `#exp1HeroPill` links to `https://pattern.ahaduddin.com/` (or `http://localhost:8089/` on localhost).
-    - On `gh-pages` (GitHub Pages): `#exp1HeroPill` **must** link to `/ahaduddin.com/pattern/` (handled by Section 7 deploy script).
-    - Never use visible `?skipIntro=1` or `?return=...` in links; return detection uses `referrerpolicy="unsafe-url"` + `document.referrer` + `sessionStorage`.
-
-### D. Brand Logo Slider
-- **Files:** `Portfolio V2/index.html` (`.v2-brands-strip` / `.v2-brands-track`), `Portfolio V2/assets/logos/*.svg|png`, `Portfolio V2/css/style.css` (`~lines 734–780`).
-- **Rules:** 30 brand logos + 12 `aria-hidden="true"` marquee duplicates. `.v2-brand-logo` applies `filter: brightness(0) invert(1)` (dark) and `brightness(0)` (light). Every SVG/PNG logo **must** have a transparent background (no opaque background `<rect>` or pill fill).
-
-### E. Homepage Recent Amazon Projects (3×3 Grid) & Testimonials
-- **3×3 Grid (`Portfolio V2/index.html`, `.v2-proj-grid`):** Currently 9 cards in exact order:
-  1. `ThriveOn` (`work/?open=thriveon-storefront`) · 2. `Goodyear` (`work/?open=goodyear`) · 3. `EltaMD` (`work/?open=eltamd`)
-  4. `The North Face` (`work/?open=the-north-face`) · 5. `Great Lakes Wellness` (`work/?open=great-lakes-wellness`, uses `GLW-IS-08.webp` panel 09) · 6. `ROH by NAK Hair` (`work/?open=roh-nak-hair`)
-  7. `Superfeet` (`work/?open=superfeet`, uses `Superfeet-Storefront-Thumbnail.webp`) · 8. `GAT Sport` (`work/?open=gat-sport`) · 9. `Ethora` (`work/?open=ethora`)
-- **Card CSS (`Portfolio V2/css/style.css`):** `.v2-proj-grid` switches 3-col → 2-col at `max-width: 860px` and 1-col at `max-width: 640px`. `.v2-proj` uses `min-width: 0; max-width: 100%; contain-intrinsic-size: auto 360px` (never fixed `420px` width).
-- **Testimonials (`.client-feedback`):** Inline `<style>` + `<script>` in `Portfolio V2/index.html`; cards duplicated in JS for seamless horizontal loop; light mode uses white cards + charcoal border (no edge mask).
-
-### F. Expertise Section (Live Accordion vs. REP Oval)
-- **Live Homepage:** `.v2-acc-sec` 4-item accordion in `Portfolio V2/index.html`.
-- **REP Experiment:** `Portfolio V2/rep/expertise/index.html` (`css/expertise.css?v=3`, `js/expertise.js?v=2`), linked from `Portfolio V2/rep/index.html` under **Currently working on → Expertise Block**.
-
-### G. Work Page, Project Overlays, `All AI Images` & Lightbox
-- **Tabs (`Portfolio V2/work/index.html`):**
-  - `tab-all` (**All**, 45 cards): Includes all `Amazon & E-Com`, `Branding & Web Design`, and `Pre AI` projects, **excluding** `AI & Automations` (`tab-02`) and `AI Generation` (`tab-05`). Priority order at top: `ThriveOn` → `Solsprings` → `Goodyear` → `EltaMD` → `Great Lakes Wellness` → `ROH by NAK Hair` → `The North Face` → `Foxtale` → `GAT Sport` → `Aravi Organics` → `addMatrix` → `Eat Anytime` → `Zyliss` → `PetSafe` → rest.
-  - `tab-05` (**AI Generation**): Contains **only 1 card**: `All AI Images` (`../work/ai-all-images/`).
-- **Naming rule:** Card titles, `<title>`, `<h1>`, and `#ldrWord` show **pure brand names** (no `Storefront`, `A+`, `Brand Story`, `Image Stack`, `AI` suffixes). Exact project type appears inside `.v2-eyebrow` (`Amazon Storefront`, `Amazon A+ Content`, `Amazon Brand Story`, `Amazon Image Stack`).
-- **Overlay Viewer (`Portfolio V2/js/pw.js` & `pw-data.js`):**
-  - Intercepts `a.v2-proj[href*="../work/"]` **except** `ai-all-images` (which navigates directly to `/work/ai-all-images/` with no sidebar, centered header, and 42-image responsive grid).
-  - Supports `layout` modes: `is-2col` (`IS Panels`, 2×2), `bs-3col` (`Brand Story Cards`, 3×3), `seamless` (0px vertical stack), `masonry`.
-  - `Wilton A+` (`Wilton-Aplus-Full.webp`, `1900×4700`) and `Superfeet Storefront` (`Superfeet-Storefront-Full.webp`, `1900×7504`) are stitched single tall WebPs.
-- **Lightbox (`.v2-lb`):**
-  - `pw.js` sets `data-zoomable` on all overlay images so clicking any image anywhere opens `.v2-lb` (`z-index: 5000`, `clamp(28px, 4.5vw, 56px)` padding on desktop; stacked header + centered pills on `<= 780px`).
-  - `main.js` handles `Escape` in capture phase (`{ capture: true }`) so `Esc` closes only `.v2-lb` first before `.pw-ov` or global `Esc`-back.
-
-### H. Pattern Microsite (`Pattern-Website/`)
-- **Files:** `Pattern-Website/index.html`, `Pattern-Website/artwork/`.
-- **Features:** `#backToMain` (`Esc to Main Site`, `13px Arial`, `#009BFF`, collapses to `40×40` `×` on scroll), `.browsing` navbar (`#identity` hidden, `#review` on right), `Scroll to explore ↓`, `history.scrollRestoration = 'manual'`, 26 portfolio cards with 2-col/3-col deliverable grids.
-- **Routing difference:** `pattern-v1` branch returns to `https://ahaduddin.com/`; `gh-pages` branch's `/pattern/index.html` returns to `/ahaduddin.com/`.
+| Block / Feature | Files & Selectors | Key Rules & Gotchas |
+|---|---|---|
+| **Navbar & Mobile Drawer** | `Portfolio V2/css/style.css` (`.v2-head`, `.v2-pill-nav`, `.v2-drawer`, mobile overrides `~lines 858–905`), `Portfolio V2/js/main.js`, HTML `<header>` + `.v2-drawer` across all pages | Mobile `<= 780px` currently places `.v2-head` at bottom with `100px` bottom padding on `.v2-drawer` & `.v2-foot` and focus-hide on `pointer:coarse`. If moving mobile nav back to **top**, revert `.v2-head` `top/bottom`, `.v2-foot` padding, `.v2-drawer` padding, and focus-hide cleanly. |
+| **Day/Night Theme Toggle** | `Portfolio V2/js/main.js` (`~lines 80–150`, `.v2-pill-theme`, `.v2-theme-ico` SVG), `Portfolio V2/css/style.css` (`~lines 790–860`, `.v2-sun`, `.v2-moon`, `v2-theme-page-reveal`) | 8-ray Sun + Moon with 2 stars; feathered 760ms `document.startViewTransition` from click coordinates; respects `prefers-reduced-motion`. |
+| **Pattern Intro & Hero Pill** | `Portfolio V2/index.html` (`#pattern-root`, `#trim`, `#exp1HeroPill`, `patternBase`), `Portfolio V2/rep/exp1/index.html` | Keep `#trim` without `viewBox` (`2px` hairline). Keep `index.html` ~36 KB. Preserve `patternBase` branching for `localhost` / `gh-pages` / `ahaduddin.com`. |
+| **Brand Logo Slider** | `Portfolio V2/index.html` (`.v2-brands-track`), `Portfolio V2/assets/logos/*.svg|png`, `Portfolio V2/css/style.css` (`.v2-brand-logo`) | 30 logos + 12 `aria-hidden="true"` duplicates. CSS applies `brightness(0) invert(1)` / `brightness(0)` — all logos **must** have transparent backgrounds (no white/colored boxes). |
+| **Recent Amazon 3×3 Grid** | `Portfolio V2/index.html` (`.v2-proj-grid`), `Portfolio V2/rep/exp1/index.html`, `Portfolio V2/css/style.css` (`.v2-proj-grid`, `.v2-proj`) | 9 cards (`ThriveOn`, `Goodyear`, `EltaMD`, `The North Face`, `Great Lakes Wellness`, `ROH by NAK Hair`, `Superfeet`, `GAT Sport`, `Ethora`). `.v2-proj` **must** keep `contain-intrinsic-size: auto 360px` (never fixed `420px` width). |
+| **Client Testimonials** | `Portfolio V2/index.html` (inline `<style>` + `<script>` for `.client-feedback`), `Portfolio V2/css/style.css` (`.client-feedback*`) | Cards cloned in JS for seamless loop; light mode uses white cards + charcoal borders with edge mask disabled. |
+| **Expertise (Live vs. REP)** | Live: `Portfolio V2/index.html` (`.v2-acc-sec`). REP: `Portfolio V2/rep/expertise/index.html`, `css/expertise.css?v=3`, `js/expertise.js?v=2` | Oval Expertise lives in `rep/expertise/` until user asks to promote it. Mobile oval lifts `.v2-expertise-scroll` above bottom navbar (`bottom: calc(74px + env(safe-area-inset-bottom))`). |
+| **Work Page, Overlays & `All AI Images`** | `Portfolio V2/work/index.html`, `js/pw.js?v=36`, `js/pw-data.js?v=19`, `work/ai-all-images/index.html`, `work/<slug>/index.html` | `tab-all` (45 cards) excludes AI tabs; `tab-05` has only `All AI Images`. Pure brand names on cards/headers; project type in `.v2-eyebrow`. |
+| **Lightbox (`.v2-lb`)** | `Portfolio V2/css/style.css` (`.v2-lb*`), `Portfolio V2/js/main.js` (`collectLb()`, capture `Escape`), `Portfolio V2/js/pw.js` (`data-zoomable`) | `z-index: 5000`. Capture-phase `Escape` closes `.v2-lb` before `.pw-ov` or global back. Mobile stacks caption above centered single-line pill buttons. |
+| **Footer & Legal/Contact** | `Portfolio V2/css/style.css` (`.v2-foot*`), `<footer>` in HTML pages, `Portfolio V2/contact/index.html`, `Portfolio V2/about/index.html` | Footer links animate centered `//` slashes on hover (except large email). Contact tested down to `320×568`. |
 
 ---
 
-## 4. Mandatory Rules Before Finishing Any Edit
+## 5. Mandatory Rules Before Finishing Any Edit
 
 1. **Syntax check:** Run `node --check` on any edited `.js` file.
-2. **Cache-bust:** If `Portfolio V2/css/style.css` or `Portfolio V2/js/main.js` (or `pw.js`, `pw-data.js`, `expertise.css`, `expertise.js`) changed, bump `?v=NNN` across all 51 HTML files (`Portfolio V2/` non-REP + `rep/expertise/index.html`).
+2. **Cache-bust:** If `Portfolio V2/css/style.css`, `main.js`, `pw.js`, `pw-data.js`, `expertise.css`, or `expertise.js` changed, bump `?v=NNN` across all 51 HTML files (`Portfolio V2/` non-REP + `rep/expertise/index.html`).
 3. **Verify on localhost (`http://localhost:8088/`):**
    - Test desktop (`1440×900`) and mobile (`390×844` / `320×568`) in **both** Dark and Light themes.
    - Verify `document.documentElement.scrollWidth <= window.innerWidth`, `0` failed network requests, and `0` broken visible images.
@@ -122,7 +119,7 @@
 
 ---
 
-## 5. Exact Deployment Commands (`main` + `gh-pages`)
+## 6. Exact Deployment Commands (`main` + `gh-pages`)
 
 Never overwrite `gh-pages`'s `CNAME` or `/pattern/` directory, and always patch `gh-pages` root `index.html` to route Pattern to `/ahaduddin.com/pattern/`.
 
