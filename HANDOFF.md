@@ -57,6 +57,14 @@
 
 ## 4. Handoff Log
 
+### 2026-12-22 — Animated Sun & Moon Theme Toggle Micro-Animations
+- Replaced the plain-text `☼`/`☾` toggle in `Portfolio V2/js/main.js` (`?v=83`) with a layered inline `<svg class="v2-theme-ico">` containing `.v2-sun` (core circle + 8 radial rays) and `.v2-moon` (crescent + 2 twinkling stars).
+- Added springy CSS micro-animations in `Portfolio V2/css/style.css` (`?v=131`): staggered ray draw-out (`stroke-dashoffset` + rotation) and core pop for the Sun; rising crescent swing + staggered star pop-in for the Moon; subtle hover rotation on `.v2-pill-theme:hover`; `prefers-reduced-motion: reduce` support.
+- Bumped `style.css?v=131` and `main.js?v=83` across 51 HTML files (`Portfolio V2/` non-REP pages + `rep/expertise/index.html`).
+- Verified on `http://localhost:8088/?skipIntro=1` on both desktop (`1440×900`) and mobile (`390×844` bottom navbar) toggling dark ↔ light ↔ dark.
+- Published to `main` (Cloudflare) and `gh-pages` (GitHub Pages, preserving `/pattern/`).
+- Open TODOs: None. Ignore `Portfolio V3/`.
+
 ### 2026-12-22 — Moved Expertise Block to REP & Published Light/Mobile/Testimonial Release
 - Restored the 4-item `.v2-acc-sec` accordion on `Portfolio V2/index.html` and moved the oval Expertise section to `Portfolio V2/rep/expertise/index.html` (`REP → Currently working on → Expertise Block` in `Portfolio V2/rep/index.html`).
 - Published the light-mode palette, feathered View Transition theme toggle, updated client testimonials, mobile bottom navbar (`<= 780px`), keyboard-overlap hide rule (`pointer:coarse`), and mobile audit fixes (`style.css?v=130`, `main.js?v=82`) to both `main` (Cloudflare) and `gh-pages` (GitHub Pages).
