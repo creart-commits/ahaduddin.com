@@ -57,6 +57,11 @@
 
 ## 4. Handoff Log
 
+### 2026-12-22 — AI block placement and footer hover
+- Moved the “Tools built around how your team actually works” card from Home, About and Experiment 1 to the start of the Work page’s AI & Automations tab, aligned with the project grid.
+- Footer links reveal centered slashes from left to right and move slightly on hover; the large email link remains unslashed. Stylesheet cache version updated to 116 across active pages.
+- Reviewed by user on `http://localhost:4182/`; main and gh-pages deployment requested. Pattern site unchanged. Check branch history and live propagation for final deployment state.
+
 ### 2026-12-22 — Inverting main-site cursor
 - Replaced the main-site glass pointer and idle star with solid white shapes using `mix-blend-mode:difference` to invert against page content. The wiggle label and existing cursor interactions remain.
 - Updated the homepage stylesheet query to `v=112` in main and gh-pages. Local preview: `http://localhost:4182/`; visual browser testing was unavailable. Other pages may have independent stylesheet version references and may need a hard refresh.
