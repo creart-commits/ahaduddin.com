@@ -57,6 +57,73 @@
 
 ## 4. Handoff Log
 
+### 2026-12-22 — Moved Expertise Block to REP & Published Light/Mobile/Testimonial Release
+- Restored the 4-item `.v2-acc-sec` accordion on `Portfolio V2/index.html` and moved the oval Expertise section to `Portfolio V2/rep/expertise/index.html` (`REP → Currently working on → Expertise Block` in `Portfolio V2/rep/index.html`).
+- Published the light-mode palette, feathered View Transition theme toggle, updated client testimonials, mobile bottom navbar (`<= 780px`), keyboard-overlap hide rule (`pointer:coarse`), and mobile audit fixes (`style.css?v=130`, `main.js?v=82`) to both `main` (Cloudflare) and `gh-pages` (GitHub Pages).
+- Preserved branch-specific Pattern routing: `main` (`Portfolio V2/index.html`) + `pattern-v1` (`Pattern-Website/index.html`) stay on `https://pattern.ahaduddin.com/` ↔ `https://ahaduddin.com/`; `gh-pages` preserves its self-contained `/pattern/` directory (`pattern/index.html` returning to `/ahaduddin.com/`) and `/ahaduddin.com/pattern/` link.
+- Verified on `http://localhost:8088/`: `.v2-acc-sec` visible on `/`, all 35 internal links on `/` HTTP 200, and `/rep/expertise/` interactive (`01 / 05` → `02 / 05`).
+- Open TODOs: None. Ignore `Portfolio V3/`.
+
+### 2026-12-22 — Mobile bottom navigation & sitewide mobile audit (local only)
+- Bottom mobile navigation (`@media (max-width:780px)` in `Portfolio V2/css/style.css`) positions `.v2-head` at `bottom: max(12px, env(safe-area-inset-bottom))`, keeps it visible on scroll, adds `100px` bottom clearance to `.v2-drawer` and `.v2-foot`, and slides `.v2-head` down on `pointer:coarse` when an `input`/`textarea` is focused.
+- Fixed three mobile layout defects found during the `390×844` / `320×568` audit:
+  - Changed `.v2-proj` `contain-intrinsic-size` from `420px 360px` to `auto 360px` (with `min-width: 0; max-width: 100%`) so project cards no longer overflow/clip `50px` off the right edge on Home (`354px`), Work (`350px`), and pre-scroll case-study pages.
+  - Raised `.v2-expertise-scroll` (`bottom: calc(74px + env(safe-area-inset-bottom))` in `Portfolio V2/css/expertise.css`) on mobile so `"Scroll to explore ↓"` clears `.v2-head` during pinned scroll.
+  - Stacked `.v2-lb-bar` on mobile (`<= 780px`) with a single-line truncated caption above centered single-line pill buttons.
+- Bumped shared cache versions to `style.css?v=130` (50 non-REP pages) and `expertise.css?v=3` (`Portfolio V2/index.html`).
+- Verified on `http://localhost:8088/` at `390×844` and `320×568`: Home (`/?skipIntro=1`), bottom nav & drawer, Expertise oval, Testimonials, Work (`/work/`, `?open=zyliss-image-stack`, `?open=solsprings-aplus`, `.v2-lb`), About, Contact (`320×568`), `404.html`, `work/ai-all-images/`, and 16 representative case-study pages (all `scrollWidth <= innerWidth`, `0` broken visible images). Note: `?skipIntro=1` only suppresses the intro on `/` (subpages still run their reveal).
+- Preview: `http://localhost:8088/`. Local only — no GitHub push or deployment. Ignore `Portfolio V3/`.
+
+### 2026-12-22 — Local mobile and light testimonial refinement
+- Theme reveal adjusted to 760ms; touch press feedback reduced to a natural scale. Light testimonials use white cards, charcoal borders and dark text; masking removed on light mode and mobile, mobile cards expand to fit content, and carousel motion pauses briefly after touch. CSS v127.
+- Verified light testimonials at 390×844 in the in-app browser: white card, dark text, border, no mask, no page overflow; exercised theme toggle at mobile and desktop viewport sizes. Physical touch and complete sitewide mobile audit remain untested.
+- Preview: http://localhost:4182/ . No GitHub push or deployment.
+
+### 2026-12-22 — Smoother local theme reveal and press feedback
+- Widened the soft edge and adjusted timing on the full-page theme reveal; increased control press feedback. CSS v126 / JS v82.
+- Preview: http://localhost:4182/ . No GitHub push or deployment.
+
+### 2026-12-22 — Full-page theme reveal (local only)
+- Replaced the navbar-only toggle effect with one soft-edged View Transition originating at the pointer, expanding through the nav and viewport; keyboard starts at toggle center, reduced-motion and unsupported browsers switch instantly. CSS v125 / JS v81.
+- Preview: http://localhost:4182/ . No GitHub push or deployment.
+
+### 2026-12-22 — Toggle reveal refinement (local only)
+- Reveal starts at the pointer click (or toggle center for keyboard), uses a feathered 85px edge, and runs in 380ms. Shared JS cache v80.
+- Preview: http://localhost:4182/ . No GitHub push or deployment.
+
+### 2026-12-22 — Local theme toggle reveal
+- Navbar theme changes reveal from the clicked toggle; reduced-motion users get an instant switch. Saved theme is applied in the early page script to prevent flashes. Updated shared assets to CSS v123 / JS v78.
+- Preview: http://localhost:4182/ . No GitHub push or deployment.
+
+### 2026-12-22 — Testimonial names and warm light canvas (local only)
+- Set testimonial names to white on their dark cards; adjusted light theme backgrounds to warm curd white. Stylesheet cache v122.
+- Preview: http://localhost:4182/ . No GitHub push or deployment.
+
+### 2026-12-22 — Charcoal light-mode accent (local only)
+- Replaced the light-mode orange gradient with charcoal accent surfaces and readable white text; small accent text and slashes use charcoal. Dark mode remains lime. Stylesheet cache v121.
+- Preview: http://localhost:4182/ . No GitHub push or deployment.
+
+### 2026-12-22 — Light accent gradient (local only)
+- Sampled the two supplied reference colors (#e88340 and #f1a248) into a gradient on light-mode accent surfaces, with dark text for legibility; retained the deeper orange for small accent text and slashes. Dark mode unchanged. Stylesheet cache bumped to v120.
+- Preview: http://localhost:4182/ . No GitHub push or deployment.
+
+### 2026-12-22 — Light-mode orange accent (local only)
+- Changed light theme accent and controls to deep orange with white button text, and made project-title slashes use the contrasting orange text color. Dark theme lime remains unchanged. Bumped stylesheet cache to v119.
+- Preview: http://localhost:4182/ . No GitHub push or deployment.
+
+### 2026-12-22 — Local theme and interaction pass
+- Added icon entrance motion on theme changes and subtle active feedback on controls, with reduced-motion support. Increased contrast for small expertise labels in light mode. Bumped shared stylesheet and script cache versions on 50 non-REP pages so theme controls and preference persist across navigation.
+- Checked Home expertise scroll and toggle at 1440×900 and 520×844, About, Contact, Work, and one case-study route in the in-app browser. Visual review of every case-study page and every section is not yet complete; physical touch and full contrast audit remain outstanding. JS syntax and git diff checks passed.
+- Local preview: http://localhost:4182/ . No push or deployment; ask the user before any GitHub push.
+
+### 2026-12-22 — My Expertise oval section (local only)
+- User constraints: edit only this expertise section/block, preserve all existing site branding and surrounding sections, provide a localhost link after every edit, and NEVER push to GitHub without asking the user first.
+- Replaced only the homepage expertise accordion with five SVG icon controls on a scroll-driven oval, centered expertise copy and existing work-category links. Added scoped `css/expertise.css` and `js/expertise.js`; reused Grandis, theme variables, GSAP/ScrollTrigger and existing Lenis. Click and keyboard selection supported; reduced-motion disables pinning and path animation.
+- Preview: http://localhost:4182/ (above footer). Actual source: `/Users/ahaduddin/Documents/Ahad/Pine/Portfolio/Portfolio V2`; this chat's `/Users/ahaduddin/Documents/ChatGPT/Portfolio 2` contains a rejected standalone draft and is not the site source.
+- Verification: existing main.js and new expertise.js syntax checks passed; homepage comparison confirms no changes outside the block and its two asset references. Browser screenshots inspected at 1440x900 and 520x844 in dark/light themes; no horizontal overflow observed, existing navigation retained, scroll movement and click selection checked. Headless Chrome unavailable; used in-app browser instead.
+- Legacy `_tools/build.py` passed in an isolated local `_scratch/expertise-build-qol1d13b` copy because it generates stale full-site pages and would overwrite current hand-authored homepage work. New block is authored in live index.html, not the legacy generator.
+- Pushed commits: none. No deployment. Open TODO: user visual review; physical touch and reduced-motion device testing not performed.
+
 ### 2026-12-22 — AI block placement and footer hover
 - Moved the “Tools built around how your team actually works” card from Home, About and Experiment 1 to the start of the Work page’s AI & Automations tab, aligned with the project grid.
 - Footer links reveal centered slashes from left to right and move slightly on hover; the large email link remains unslashed. Stylesheet cache version updated to 116 across active pages.

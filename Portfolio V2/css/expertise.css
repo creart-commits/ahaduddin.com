@@ -1,0 +1,36 @@
+/* My Expertise: inherits Portfolio V2 branding; no global overrides. */
+.v2-expertise{position:relative;padding:clamp(100px,15vh,180px) 0 clamp(100px,15vh,180px);overflow:visible}
+.v2-expertise-stage{position:relative;height:min(780px,calc(100vh - 160px));min-height:590px;max-width:1440px;isolation:isolate;overflow:hidden}
+.v2-expertise-ellipse{position:absolute;inset:105px 10%;border:1px solid var(--border);border-radius:50%;opacity:.65;pointer-events:none}
+.v2-expertise-orbit{position:absolute;inset:0;pointer-events:none}
+.v2-expertise-node{position:absolute;left:50%;top:50%;width:160px;margin:-50px 0 0 -80px;display:flex;align-items:center;flex-direction:column;gap:14px;pointer-events:auto;z-index:2;will-change:transform}
+.v2-expertise-disc{display:grid;place-items:center;width:92px;height:92px;border-radius:50%;border:1px solid var(--border-2);background:var(--bg-2);color:var(--text);transition:background .35s,color .35s,border-color .35s,box-shadow .35s}
+.v2-expertise-disc svg{width:36px;height:36px}
+.v2-expertise-label{font-family:var(--body);font-size:12px;line-height:1.35;color:var(--muted);background:var(--bg);padding:3px 7px;border-radius:5px;text-align:center}
+.v2-expertise-node[aria-pressed=true] .v2-expertise-disc{background:var(--primary);color:var(--primary-ink);border-color:var(--primary);box-shadow:0 0 40px color-mix(in srgb,var(--primary) 9%,transparent)}
+.v2-expertise-node[aria-pressed=true] .v2-expertise-label{color:var(--accent-text)}
+.v2-expertise-node:hover .v2-expertise-disc{border-color:var(--primary)}
+.v2-expertise-node:focus-visible{outline:2px solid var(--primary);outline-offset:8px;border-radius:14px}
+.v2-expertise-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(520px,48%);text-align:center}
+.v2-expertise-kicker{font-size:11px;letter-spacing:.18em;color:var(--muted);margin-bottom:20px}
+.v2-expertise-center h2{font-family:var(--display);font-size:clamp(30px,3.2vw,48px);line-height:1.13;font-weight:500;letter-spacing:-.045em;margin:0 0 26px}
+.v2-expertise-center h2 span{color:var(--primary)}
+[data-theme=light] .v2-expertise-center h2 span{color:var(--accent-text)}
+.v2-expertise-detail{min-height:184px}
+.v2-expertise-count{font-size:10px;letter-spacing:.1em;color:var(--faint);margin-bottom:8px}
+.v2-expertise-detail h3{font-size:20px;font-weight:500;margin:0 0 10px}
+.v2-expertise-copy{font-size:14px;line-height:1.6;color:var(--muted);max-width:420px;min-height:68px;margin:0 auto}
+.v2-expertise-tags{font-size:10px;color:var(--faint);margin:14px 0 18px}
+.v2-expertise-link{font-size:13px;font-weight:500;color:var(--accent-text)}
+.v2-expertise-link span{display:inline-block;margin-left:12px}
+.v2-expertise-scroll{position:absolute;bottom:0;left:0;width:100%;text-align:center;color:var(--faint);font-size:11px}
+.v2-expertise-scroll span{margin-left:10px;color:var(--accent-text)}
+/* Stable oval before JS and when animation is unavailable. */
+.v2-expertise-node:nth-child(1){transform:translate(0,-285px)}
+.v2-expertise-node:nth-child(2){transform:translate(36vw,-88px)}
+.v2-expertise-node:nth-child(3){transform:translate(23vw,230px)}
+.v2-expertise-node:nth-child(4){transform:translate(-23vw,230px)}
+.v2-expertise-node:nth-child(5){transform:translate(-36vw,-88px)}
+@media(max-width:780px){.v2-expertise{padding:100px 0}.v2-expertise-stage{height:760px}.v2-expertise-ellipse{inset:80px 11%}.v2-expertise-scroll{bottom:calc(74px + env(safe-area-inset-bottom))}.v2-expertise-center{width:61%;max-width:420px}.v2-expertise-center h2{font-size:30px;margin-bottom:22px}.v2-expertise-node{width:104px;margin:-33px 0 0 -52px;gap:9px}.v2-expertise-disc{width:66px;height:66px}.v2-expertise-disc svg{width:27px;height:27px}.v2-expertise-label{font-size:9px;max-width:102px}.v2-expertise-kicker{font-size:9px}.v2-expertise-detail h3{font-size:18px}.v2-expertise-copy{font-size:12px;min-height:90px}.v2-expertise-tags{font-size:9px;line-height:1.7}.v2-expertise-link{font-size:12px}}
+@media(max-width:420px){.v2-expertise-center h2{font-size:25px}.v2-expertise-disc{width:54px;height:54px}.v2-expertise-node{margin-top:-27px}.v2-expertise-label{font-size:8px;max-width:85px}.v2-expertise-center{width:58%}.v2-expertise-detail h3{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.v2-expertise-disc{transition:none}.v2-expertise-scroll{display:none}}
