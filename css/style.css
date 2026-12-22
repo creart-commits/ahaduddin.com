@@ -340,6 +340,7 @@ img,svg{display:block;max-width:100%}
 
 /* ---------- 3D Ribbon Feature Card (Image 4) ---------- */
 .v2-rib-sec{padding:clamp(24px,4vw,52px) 0}
+.v2-tab-panel .v2-rib-sec>.wrap{max-width:none;padding-inline:0}
 .v2-rib-card{max-width:100%;border-radius:20px;background:#151515;border:1px solid var(--border);padding:clamp(32px,5vw,60px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,48px);align-items:center;overflow:hidden}
 @media (max-width:800px){.v2-rib-card{grid-template-columns:1fr}}
 .v2-rib-copy h2{font-size:clamp(1.75rem,3.2vw,2.65rem);font-weight:600;line-height:1.12;letter-spacing:-.03em;margin-bottom:14px}
@@ -549,15 +550,19 @@ img,svg{display:block;max-width:100%}
 .v2-foot{border-top:1px solid var(--border);padding:clamp(44px,6vw,72px) 0 32px}
 .v2-foot-top{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding-bottom:clamp(32px,5vw,56px);border-bottom:1px solid var(--border)}
 .v2-email-holder{position:relative;display:inline-block;overflow:hidden;padding-bottom:8px;border-bottom:1px solid var(--border)}
-.v2-email-link{font-size:clamp(1.6rem,4.2vw,3.4rem);font-weight:600;letter-spacing:-.03em;color:var(--text);display:block}
+.v2-email-link{font-size:clamp(1.6rem,4.2vw,3.4rem);font-weight:600;letter-spacing:-.03em;color:var(--text);display:block;transition:color .22s}
+.v2-email-link:hover,.v2-email-link:focus-visible{color:var(--accent-text)}
 .v2-underline{position:absolute;left:0;right:0;bottom:0;height:2.5px;background:var(--accent-text);will-change:transform}
 .v2-foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px;padding:36px 0}
 @media (max-width:780px){.v2-foot-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.v2-foot-grid{grid-template-columns:1fr}}
 .v2-foot-col h4{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--faint);margin-bottom:12px}
 .v2-foot-col ul{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
-.v2-foot-col a{transition:color .2s}
-.v2-foot-col a:hover{color:var(--accent-text)}
+.v2-foot-col a{position:relative;display:inline-flex;align-items:center;transition:color .22s,transform .22s}
+.v2-foot-col a::before{content:'//';position:absolute;right:calc(100% + .35em);color:var(--accent-text);font-size:.85em;line-height:1;clip-path:inset(0 100% 0 0);transition:clip-path .22s ease}
+.v2-foot-col a:hover,.v2-foot-col a:focus-visible{color:var(--accent-text);transform:translateX(5px)}
+.v2-foot-col a:hover::before,.v2-foot-col a:focus-visible::before{clip-path:inset(0)}
+@media(prefers-reduced-motion:reduce){.v2-foot-col a,.v2-foot-col a::before{transition:none}}
 .v2-foot-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;border-top:1px solid var(--border);font-size:12.5px;color:var(--faint)}
 
 /* ---------- Smooth Trailing Ink Cursor ---------- */
