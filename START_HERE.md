@@ -158,3 +158,4 @@ git add START_HERE.md HANDOFF.md && git commit -m "Log deployment in START_HERE.
 | 2026-12-22 | Created & expanded `START_HERE.md` master context | `4f9f5f0` | `bf79c42` | `b40701f` | Repo & remote verified |
 | 2026-12-22 | Animated Sun & Moon SVG day/night toggle (`style.css?v=131`, `main.js?v=83`) | `bceff6e` | `bf79c42` | `b40701f` | Localhost `1440×900` & `390×844` |
 | 2026-12-22 | Moved Expertise oval to `rep/expertise/`, restored Home accordion, published light theme, testimonials & mobile bottom nav | `2967078` | `6890882` | `b40701f` | Localhost `8088` + links + Pattern routing |
+| 2026-12-22 | Moved mobile (`<= 780px`) navbar back to top (`style.css?v=132`, `expertise.css?v=4`) | `f82bf82` | `93141c0` | `b40701f` | Localhost `1440×900` & `390×844` (Dark & Light) |
