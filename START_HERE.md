@@ -1,6 +1,7 @@
 # START HERE — Master AI Context, Architecture & Deployment Guide
 
 > **For every new chat:** Read this file completely before touching any code.  
+> **MANDATORY RULE:** After **every deployment**, you **MUST** update **Section 1 (Latest Deployment Status)** and append a row to **Section 7 (Deployment Log)** in this master `START_HERE.md` (and log in `HANDOFF.md`), then commit `START_HERE.md` + `HANDOFF.md` to `main`.  
 > **Goal:** Every single-block chat should understand the **entire project** — not just which file to edit, but **why** the portfolio, microsite, hosting, REP staging, cursors, overlays, and assets are architected the way they are.
 
 ---
@@ -114,7 +115,7 @@
    - Test desktop (`1440×900`) and mobile (`390×844` / `320×568`) in **both** Dark and Light themes.
    - Verify `document.documentElement.scrollWidth <= window.innerWidth`, `0` failed network requests, and `0` broken visible images.
 4. **Copy quality:** Direct, human copy — zero AI-slop words ("delve", "elevate", "seamless synergy", etc.).
-5. **Update docs:** Update **Section 1** of `START_HERE.md` and append a dated entry under `## 4. Handoff Log` in `HANDOFF.md`.
+5. **Update master docs after every deployment (MANDATORY):** Always update **Section 1 (Latest Deployment Status)** and append a dated entry to **Section 7 (Deployment Log)** in `START_HERE.md`, plus append to `## 4. Handoff Log` in `HANDOFF.md`, and commit those doc updates to `main` right after pushing.
 6. **Only push when asked** (or when the user says push/publish/deploy live).
 
 ---
@@ -143,4 +144,17 @@ open(p, "w").write(s)
 '
 (cd /tmp/gh-pages-sync && git add -A && git commit -m "Sync Portfolio V2 to gh-pages preserving /pattern/" && git push origin HEAD:gh-pages)
 git worktree remove /tmp/gh-pages-sync --force
+
+# 3. MANDATORY after every deployment: update START_HERE.md (Section 1 + Section 7 Deployment Log) & HANDOFF.md, then push to main
+git add START_HERE.md HANDOFF.md && git commit -m "Log deployment in START_HERE.md and HANDOFF.md" && git push origin main
 ```
+
+---
+
+## 7. Deployment Log (Append After Every Deployment)
+
+| Date | Block / Summary | `main` SHA | `gh-pages` SHA | `pattern-v1` SHA | Verified |
+|---|---|---|---|---|---|
+| 2026-12-22 | Created & expanded `START_HERE.md` master context | `4f9f5f0` | `bf79c42` | `b40701f` | Repo & remote verified |
+| 2026-12-22 | Animated Sun & Moon SVG day/night toggle (`style.css?v=131`, `main.js?v=83`) | `bceff6e` | `bf79c42` | `b40701f` | Localhost `1440×900` & `390×844` |
+| 2026-12-22 | Moved Expertise oval to `rep/expertise/`, restored Home accordion, published light theme, testimonials & mobile bottom nav | `2967078` | `6890882` | `b40701f` | Localhost `8088` + links + Pattern routing |
