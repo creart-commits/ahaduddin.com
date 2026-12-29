@@ -57,6 +57,10 @@
 
 ## 4. Handoff Log
 
+### 2026-12-29 — [MASTER] Smooth Cursor-Anchored Lightbox Zoom & Pan
+- Reworked `.v2-lb` in `Portfolio V2/css/style.css` (`?v=135`) and `Portfolio V2/js/main.js` (`?v=87`) to open at 100% fit (`scale = 1`), zoom smoothly via `requestAnimationFrame` lerp (`1×`–`4×`) anchored to the cursor `(e.clientX, e.clientY)` without layout-size jumps, and support click-and-drag panning (`grab` / `grabbing`) plus `Close (Esc)` / `Escape` / backdrop click.
+- Verified on `http://localhost:8088/work/ai-all-images/` and pushed live to `main` (`4943e8c`) and `gh-pages` (`4cd92ef`, preserving `/pattern/`).
+
 ### 2026-12-29 — [MASTER] Subtle Button Press, Consistent Section Headers & All AI Images Reveal
 - Reduced active button/link press scale from `0.92` to `0.975` (`0.95` on expertise discs) in `Portfolio V2/css/style.css` (`?v=134`).
 - Unified `.v2-about-h`, `.v2-sec-t`, `.v2-pwork-t` ("Selected work."), and `.client-feedback h2` ("Kind words from clients") to `clamp(1.9rem, 3.6vw, 3.05rem)`, `font-weight: 500`, `line-height: 1.08`, `letter-spacing: -.03em` (hero header block untouched).
