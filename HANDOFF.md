@@ -57,6 +57,12 @@
 
 ## 4. Handoff Log
 
+### 2026-12-29 — [MASTER] Subtle Button Press, Consistent Section Headers & All AI Images Reveal
+- Reduced active button/link press scale from `0.92` to `0.975` (`0.95` on expertise discs) in `Portfolio V2/css/style.css` (`?v=134`).
+- Unified `.v2-about-h`, `.v2-sec-t`, `.v2-pwork-t` ("Selected work."), and `.client-feedback h2` ("Kind words from clients") to `clamp(1.9rem, 3.6vw, 3.05rem)`, `font-weight: 500`, `line-height: 1.08`, `letter-spacing: -.03em` (hero header block untouched).
+- Added left-to-right `clip-path` reveal (`has-card-reveal` + `revealVisibleMasonry()` in `Portfolio V2/js/main.js?v=85` and `Portfolio V2/work/ai-all-images/index.html`) to all 42 `All AI Images` items.
+- Verified on `http://localhost:8088/` (`/` and `/work/ai-all-images/`, 42/42 images revealed, 0 failed requests) and pushed live to `main` (`e820f71`) and `gh-pages` (`f38bf39`, preserving `/pattern/`).
+
 ### 2026-12-22 — Animated Sun & Moon Theme Toggle Micro-Animations
 - Replaced the plain-text `☼`/`☾` toggle in `Portfolio V2/js/main.js` (`?v=83`) with a layered inline `<svg class="v2-theme-ico">` containing `.v2-sun` (core circle + 8 radial rays) and `.v2-moon` (crescent + 2 twinkling stars).
 - Added springy CSS micro-animations in `Portfolio V2/css/style.css` (`?v=131`): staggered ray draw-out (`stroke-dashoffset` + rotation) and core pop for the Sun; rising crescent swing + staggered star pop-in for the Moon; subtle hover rotation on `.v2-pill-theme:hover`; `prefers-reduced-motion: reduce` support.
