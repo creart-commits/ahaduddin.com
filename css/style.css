@@ -681,9 +681,10 @@ img,svg{display:block;max-width:100%}
 .v2-lb-btns{display:flex;gap:8px}
 .v2-lb-btn{padding:7px 14px;border-radius:100px;border:1px solid #3a3a3a;color:#fdf9f9;font-size:12.5px;background:#1b1b1b}
 .v2-lb-btn:hover{border-color:#f4ff54;color:#f4ff54}
-.v2-lb-stage{flex:1;min-height:0;display:grid;place-items:center;overflow:auto;padding:12px}
-.v2-lb-stage img{max-width:100%;max-height:100%;border-radius:12px;object-fit:contain;transition:transform .25s var(--ease);cursor:zoom-in;box-shadow:0 20px 60px rgba(0,0,0,.55)}
-.v2-lb-stage.is-zoomed img{max-width:none;max-height:none;transform:scale(1.35);transform-origin:top center;cursor:zoom-out}
+.v2-lb-stage{flex:1;min-height:0;display:grid;place-items:center;overflow:hidden;padding:12px;touch-action:none}
+.v2-lb-stage img{max-width:100%;max-height:100%;border-radius:12px;object-fit:contain;transform-origin:center center;will-change:transform;cursor:zoom-in;box-shadow:0 20px 60px rgba(0,0,0,.55);user-select:none;-webkit-user-drag:none}
+.v2-lb-stage.is-zoomed img{cursor:grab}
+.v2-lb-stage.is-zoomed.is-panning img{cursor:grabbing}
 
 /* ---- Portfolio V2 Split-Screen Case Study Viewer ---- */
 .pw-ov{position:fixed;inset:0;z-index:1000;padding:0;background:var(--bg);will-change:opacity;transition:opacity .32s cubic-bezier(.22,1,.36,1)}

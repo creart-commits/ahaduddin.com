@@ -300,6 +300,55 @@
   var lb = $('[data-lightbox]'), lbImg = $('[data-lb-img]'), lbCap = $('[data-lb-cap]'), lbStage = $('[data-lb-stage]');
   if (lb && lbImg) {
     var lbItems = [], lbIdx = 0;
+    var lbScale = 1, lbTx = 0, lbTy = 0;
+    var lbTScale = 1, lbTTx = 0, lbTTy = 0, lbRaf = 0;
+    var lbPanning = false, lbMoved = false, lbStartX = 0, lbStartY = 0, lbBaseTx = 0, lbBaseTy = 0;
+    var clampPan = function (tx, ty, s) {
+      if (s <= 1.005) return [0, 0];
+      var r = lbStage.getBoundingClientRect();
+      var w = lbImg.offsetWidth * s, h = lbImg.offsetHeight * s;
+      var maxX = Math.max(0, (w - r.width) / 2 + 40);
+      var maxY = Math.max(0, (h - r.height) / 2 + 40);
+      return [Math.max(-maxX, Math.min(maxX, tx)), Math.max(-maxY, Math.min(maxY, ty))];
+    };
+    var renderLbTransform = function () {
+      lbRaf = 0;
+      lbScale += (lbTScale - lbScale) * 0.22;
+      lbTx += (lbTTx - lbTx) * 0.22;
+      lbTy += (lbTTy - lbTy) * 0.22;
+      var done = Math.abs(lbTScale - lbScale) < 0.001 && Math.abs(lbTTx - lbTx) < 0.2 && Math.abs(lbTTy - lbTy) < 0.2;
+      if (done) { lbScale = lbTScale; lbTx = lbTTx; lbTy = lbTTy; }
+      lbStage.classList.toggle('is-zoomed', lbTScale > 1.01);
+      lbImg.style.transform = lbScale > 1.002 ? 'translate3d(' + lbTx.toFixed(2) + 'px,' + lbTy.toFixed(2) + 'px,0) scale(' + lbScale.toFixed(4) + ')' : '';
+      if (!done) lbRaf = requestAnimationFrame(renderLbTransform);
+    };
+    var setLbZoom = function (s, cx, cy, immediate) {
+      var prev = lbTScale;
+      var next = Math.min(4, Math.max(1, s));
+      if (next <= 1.01) {
+        lbTScale = 1; lbTTx = 0; lbTTy = 0;
+      } else {
+        if (typeof cx === 'number' && typeof cy === 'number') {
+          var r = lbStage.getBoundingClientRect();
+          var ox = cx - (r.left + r.width / 2);
+          var oy = cy - (r.top + r.height / 2);
+          var ratio = next / prev;
+          lbTTx = ox - (ox - lbTTx) * ratio;
+          lbTTy = oy - (oy - lbTTy) * ratio;
+        }
+        lbTScale = next;
+        var clamped = clampPan(lbTTx, lbTTy, lbTScale);
+        lbTTx = clamped[0]; lbTTy = clamped[1];
+      }
+      if (immediate) {
+        if (lbRaf) { cancelAnimationFrame(lbRaf); lbRaf = 0; }
+        lbScale = lbTScale; lbTx = lbTTx; lbTy = lbTTy;
+        lbStage.classList.toggle('is-zoomed', lbTScale > 1.01);
+        lbImg.style.transform = lbScale > 1.002 ? 'translate3d(' + lbTx.toFixed(2) + 'px,' + lbTy.toFixed(2) + 'px,0) scale(' + lbScale.toFixed(4) + ')' : '';
+      } else if (!lbRaf) {
+        lbRaf = requestAnimationFrame(renderLbTransform);
+      }
+    };
     var collectLb = function () {
       lbItems = $$('[data-zoomable]').filter(function (el) { return el.offsetParent !== null; });
     };
@@ -317,11 +366,12 @@
       lbImg.oncontextmenu = isProt ? function () { return false; } : null;
       lbImg.draggable = !isProt;
       if (lbCap) lbCap.textContent = cap + ' (' + (lbIdx + 1) + ' / ' + lbItems.length + ')';
-      lbStage.classList.remove('is-zoomed');
+      setLbZoom(1, null, null, true);
       lb.hidden = false;
       if (lenis) lenis.stop();
     };
     var closeLb = function () {
+      setLbZoom(1, null, null, true);
       lb.hidden = true;
       if (lenis) lenis.start();
     };
@@ -346,8 +396,44 @@
     $('[data-lb-close]', lb) && $('[data-lb-close]', lb).addEventListener('click', closeLb);
     $('[data-lb-prev]', lb) && $('[data-lb-prev]', lb).addEventListener('click', function () { showLb(lbIdx - 1); });
     $('[data-lb-next]', lb) && $('[data-lb-next]', lb).addEventListener('click', function () { showLb(lbIdx + 1); });
-    $('[data-lb-zoom]', lb) && $('[data-lb-zoom]', lb).addEventListener('click', function () { lbStage.classList.toggle('is-zoomed'); });
-    lbImg.addEventListener('click', function () { lbStage.classList.toggle('is-zoomed'); });
+    $('[data-lb-zoom]', lb) && $('[data-lb-zoom]', lb).addEventListener('click', function () { setLbZoom(lbTScale > 1.01 ? 1 : 1.75); });
+    lbImg.addEventListener('pointerdown', function (e) {
+      if (lbTScale <= 1.01 || e.button !== 0) return;
+      lbPanning = true; lbMoved = false;
+      lbStartX = e.clientX; lbStartY = e.clientY;
+      lbBaseTx = lbTTx; lbBaseTy = lbTTy;
+      lbStage.classList.add('is-panning');
+      lbImg.setPointerCapture && lbImg.setPointerCapture(e.pointerId);
+    });
+    lbImg.addEventListener('pointermove', function (e) {
+      if (!lbPanning) return;
+      var dx = e.clientX - lbStartX, dy = e.clientY - lbStartY;
+      if (Math.abs(dx) > 4 || Math.abs(dy) > 4) lbMoved = true;
+      var clamped = clampPan(lbBaseTx + dx, lbBaseTy + dy, lbTScale);
+      lbTTx = clamped[0]; lbTTy = clamped[1];
+      if (!lbRaf) lbRaf = requestAnimationFrame(renderLbTransform);
+    });
+    var endPan = function () {
+      if (!lbPanning) return;
+      lbPanning = false;
+      lbStage.classList.remove('is-panning');
+    };
+    lbImg.addEventListener('pointerup', endPan);
+    lbImg.addEventListener('pointercancel', endPan);
+    lbImg.addEventListener('click', function (e) {
+      if (lbMoved) { lbMoved = false; return; }
+      setLbZoom(lbTScale > 1.01 ? 1 : 1.75, e.clientX, e.clientY);
+    });
+    lbStage.addEventListener('wheel', function (e) {
+      if (lb.hidden) return;
+      e.preventDefault();
+      var mag = Math.min(0.16, Math.max(0.035, Math.abs(e.deltaY) * 0.001));
+      var factor = e.deltaY < 0 ? (1 + mag) : (1 - mag);
+      setLbZoom(lbTScale * factor, e.clientX, e.clientY);
+    }, { passive: false });
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb || e.target === lbStage) closeLb();
+    });
     document.addEventListener('keydown', function (e) {
       if (lb.hidden) return;
       if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); closeLb(); }
