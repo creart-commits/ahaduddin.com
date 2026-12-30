@@ -9,14 +9,14 @@
 
 ## 1. Latest Deployment Status (Keep Updated Every Session)
 
-- **Last Updated:** 2026-12-29
+- **Last Updated:** 2026-12-30
 - **Live Branch Heads (`https://github.com/creart-commits/ahaduddin.com.git`):**
-  - `main`: `4943e8c` (plus this doc sync) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
-  - `gh-pages`: `4cd92ef` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
+  - `main`: `3631655` (plus this doc sync) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
+  - `gh-pages`: `20a8813` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
   - `pattern-v1`: `b40701f` — Cloudflare Pages (`https://pattern.ahaduddin.com/`, serves `Pattern-Website/` at root)
 - **Current Asset Cache Versions (51 HTML files = 50 non-REP pages + `rep/expertise/index.html`):**
-  - `style.css?v=135`
-  - `main.js?v=87`
+  - `style.css?v=136`
+  - `main.js?v=88`
   - `pw.js?v=37`
   - `pw-data.js?v=19`
   - `expertise.css?v=4` & `expertise.js?v=2` (used only in `rep/expertise/index.html`)
@@ -163,3 +163,4 @@ git add START_HERE.md HANDOFF.md && git commit -m "Log deployment in START_HERE.
 | 2026-12-22 | `WORK` | Added fluid `0fr → 1fr` mobile `"See all project details"` dropdown to `.pw-ov__info` & `.v2-case-sticky` (`style.css?v=133`, `main.js?v=84`, `pw.js?v=37`) | `73a4e28` | `660456e` | `b40701f` | Localhost `390×844` & `1440×900` (`/work/` & `/work/r1/`) |
 | 2026-12-29 | `MASTER` | Reduced button press scale (`0.975`), unified section headers (`Selected work.`, `Kind words from clients`, `.v2-sec-t`, `.v2-about-h`), and added left-to-right reveal to `All AI Images` (`style.css?v=134`, `main.js?v=85`) | `e820f71` | `f38bf39` | `b40701f` | Localhost `1440×900` (`/` & `/work/ai-all-images/`) |
 | 2026-12-29 | `MASTER` | Reworked `.v2-lb` lightbox: opens at 100% fit, smooth GPU `translate3d + scale` cursor-anchored wheel zoom (`1×`–`4×`), click-and-drag pan, `Close (Esc)` & `Escape` (`style.css?v=135`, `main.js?v=87`) | `4943e8c` | `4cd92ef` | `b40701f` | Localhost `1440×900` (`/work/ai-all-images/` & `/work/`) |
+| 2026-12-30 | `NAV` | Smooth scroll-merging `.v2-pill-nav` via `--nav-p` (`0 → 1` over `0–160px`, transparent at top → frosted glass + `0.97` scale on scroll, `style.css?v=136`, `main.js?v=88`) | `3631655` | `20a8813` | `b40701f` | Localhost `1440×900` & `390×844` (Dark & Light) |

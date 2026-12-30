@@ -539,3 +539,7 @@
 ### 2026-12-22 — [WORK] Mobile collapsible project details dropdown
 - Added an inline `"See all project details"` dropdown toggle inside `.pw-ov__info` ([pw.js](Portfolio%20V2/js/pw.js)) and `.v2-case-sticky` ([main.js](Portfolio%20V2/js/main.js)) so project details are collapsed by default on mobile (`<= 800px` / `<= 820px`) and expand/collapse with a fluid `grid-template-rows: 0fr → 1fr` + opacity transition ([style.css](Portfolio%20V2/css/style.css)).
 - Bumped `style.css?v=133`, `main.js?v=84`, and `pw.js?v=37`; verified on localhost (`390×844` & `1440×900`) and pushed to `main` (`73a4e28`) and `gh-pages` (`660456e`).
+
+### 2026-12-30 — [NAV] Smooth scroll-merging navbar
+- Added continuous `--nav-p` (`0 → 1` over `0–160px` scroll) to `.v2-pill-nav` in [style.css](Portfolio%20V2/css/style.css) and [main.js](Portfolio%20V2/js/main.js) so the outer navbar shell starts transparent at the top of the page and smoothly morphs into the frosted-glass pill (`scale(0.97)`, `translate3d(0, 4px, 0)`, `border-radius: 100px`) on scroll across both Dark and Light themes.
+- Bumped `style.css?v=136` and `main.js?v=88` across all 51 HTML files; verified on localhost (`1440×900` & `390×844`) and pushed to `main` (`3631655`) and `gh-pages` (`20a8813`).
