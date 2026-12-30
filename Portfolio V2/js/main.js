@@ -158,13 +158,18 @@
     gsap.ticker.lagSmoothing(0);
   }
 
-  var head = $('[data-head]'), lastY = 0;
+  var head = $('[data-head]'), pillNav = $('.v2-pill-nav'), lastY = 0;
   function onScroll(y) {
+    if (pillNav) {
+      var navP = Math.min(1, Math.max(0, y / 160));
+      pillNav.style.setProperty('--nav-p', navP.toFixed(4));
+    }
     if (!head) return;
     if (y > 420 && y > lastY + 14) head.classList.add('is-hidden');
     else if (y < lastY - 10 || y < 280) head.classList.remove('is-hidden');
     lastY = y;
   }
+  onScroll(window.scrollY || 0);
   if (lenis) lenis.on('scroll', function (l) { onScroll(l.scroll); });
   else window.addEventListener('scroll', function () { onScroll(window.scrollY); }, { passive: true });
 
