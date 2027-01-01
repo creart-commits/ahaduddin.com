@@ -57,6 +57,14 @@
 
 ## 4. Handoff Log
 
+### 2027-01-01 — [WORK] Artic Cloud Design Studio Showcase, Case Study & Architecture Page
+- **Homepage (`Portfolio V2/index.html`, `Portfolio V2/rep/exp1/index.html`):** Added `.v2-artic` above Recent Amazon Projects with `My Latest Project → Artic` (`Caveat`), single `See project` pill, and a looping white `.v2-artic-white` stage featuring stroke-by-stroke `Artic.` (`pathLength="100"`) and 5 enlarged, stroke-animated feature illustrations from Artic's features page.
+- **Case Study (`Portfolio V2/work/artic/index.html`):** Added Caveat `Artic.` preloader, single-element pill-to-card morph (`What’s Artic? >` → 2-column card with `"An Online Editor Built for Ecommerce"`, `Open Artic`, and `Read Architecture →`), and native Shadow DOM embed of Artic's launch site (`site.css`, `site.js`, `assets/work/artic/site/`, with `#access` removed).
+- **Architecture Page (`Portfolio V2/work/artic/architecture/index.html`):** Created dedicated page with `← Back to Project` and `Open Artic App`, alternating `//` text blocks and full-width (`v2-gshot--wide`) visuals (4 SVGs redesigned per `BRAND_GUIDE.md` + 4 WebP screenshots). Added Artic first in `work/index.html` `#tab-02`. Bumped `style.css?v=152` across 53 HTML files.
+- **Verification:** `node --check` passed (`site.js`, `main.js`); verified on `http://localhost:8088/` (`/`, `/work/artic/`, `/work/artic/architecture/`) at `1440×900` (Dark & Light), `390×844`, and `320×568` (`0` failed requests, `0` broken images, `0` horizontal overflow).
+- **Pushed live:** `main` (`6bf90c8`), `gh-pages` (`4857671`, preserving `/pattern/`). `pattern-v1` unchanged (`b40701f`).
+- **Open TODOs:** None. Ignore `Portfolio V3/`.
+
 ### 2027-01-01 — [HERO] Explore Work Arrow Exit-and-Return Hover Micro-Animation
 - Added `@keyframes modBtnArrowLoop` (`0.48s var(--ease)`) in `Portfolio V2/css/style.css` (`?v=137`) on `.mod-btn:hover .mod-btn-ico svg` and `.mod-btn:focus-visible .mod-btn-ico svg` (with `prefers-reduced-motion: reduce` fallback), and bumped `style.css?v=137` across 51 HTML files.
 - Verified on `http://localhost:8088/` at `1440×900` (`style.css?v=137` HTTP `200`, `0` failed requests, live diagonal hover motion confirmed on `.mod-btn-ico svg`).

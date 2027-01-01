@@ -11,11 +11,11 @@
 
 - **Last Updated:** 2027-01-01
 - **Live Branch Heads (`https://github.com/creart-commits/ahaduddin.com.git`):**
-  - `main`: `6ff6f3c` (plus this doc sync) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
-  - `gh-pages`: `4803bcc` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
+  - `main`: `6bf90c8` (plus this doc sync) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
+  - `gh-pages`: `4857671` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
   - `pattern-v1`: `b40701f` — Cloudflare Pages (`https://pattern.ahaduddin.com/`, serves `Pattern-Website/` at root)
-- **Current Asset Cache Versions (51 HTML files = 50 non-REP pages + `rep/expertise/index.html`):**
-  - `style.css?v=137`
+- **Current Asset Cache Versions (53 HTML files = 52 non-REP pages + `rep/expertise/index.html`):**
+  - `style.css?v=152`
   - `main.js?v=88`
   - `pw.js?v=37`
   - `pw-data.js?v=19`
@@ -166,3 +166,4 @@ git add START_HERE.md HANDOFF.md && git commit -m "Log deployment in START_HERE.
 | 2026-12-30 | `NAV` | Smooth scroll-merging `.v2-pill-nav` via `--nav-p` (`0 → 1` over `0–160px`, transparent at top → frosted glass + `0.97` scale on scroll, `style.css?v=136`, `main.js?v=88`) | `3631655` | `20a8813` | `b40701f` | Localhost `1440×900` & `390×844` (Dark & Light) |
 | 2027-01-01 | `WORK` | Removed `.v2-proj-d` subtext from all 191 project cards across 45 active HTML files (`index.html`, `rep/exp1/index.html`, `work/index.html`, and 42 case-study pages) | `3a1ea07` | `17667e5` | `b40701f` | Localhost `1440×900` (`/` & `/work/`) |
 | 2027-01-01 | `HERO` | Added `.mod-btn` ("Explore Work") arrow exit-and-return hover micro-animation (`@keyframes modBtnArrowLoop`, `style.css?v=137`) | `6ff6f3c` | `4803bcc` | `b40701f` | Localhost `1440×900` (`/`) |
+| 2027-01-01 | `WORK` | Added **Artic** homepage section (stroke-by-stroke `Artic.` + 5 animated feature SVGs, `See project` pill), `/work/artic/` (pill-to-card morph + native Shadow DOM site without `#access`), and `/work/artic/architecture/` (4 redesigned Brand Guide SVGs + alternating full-width screenshots, `style.css?v=152`) | `6bf90c8` | `4857671` | `b40701f` | Localhost `1440×900` (Dark/Light), `390×844` & `320×568` |
