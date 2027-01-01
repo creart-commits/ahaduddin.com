@@ -57,6 +57,12 @@
 
 ## 4. Handoff Log
 
+### 2027-01-01 — [HERO] Explore Work Arrow Exit-and-Return Hover Micro-Animation
+- Added `@keyframes modBtnArrowLoop` (`0.48s var(--ease)`) in `Portfolio V2/css/style.css` (`?v=137`) on `.mod-btn:hover .mod-btn-ico svg` and `.mod-btn:focus-visible .mod-btn-ico svg` (with `prefers-reduced-motion: reduce` fallback), and bumped `style.css?v=137` across 51 HTML files.
+- Verified on `http://localhost:8088/` at `1440×900` (`style.css?v=137` HTTP `200`, `0` failed requests, live diagonal hover motion confirmed on `.mod-btn-ico svg`).
+- Pushed live to `main` (`6ff6f3c`) and `gh-pages` (`4803bcc`, preserving `/pattern/`). `pattern-v1` unchanged (`b40701f`).
+- Open TODOs: None. Ignore `Portfolio V3/`.
+
 ### 2027-01-01 — [WORK] Remove Project Card Subtext
 - Removed all 191 `<p class="v2-proj-d">` subtext elements from project cards across 45 active HTML files in `Portfolio V2/` (`index.html`, `rep/exp1/index.html`, `work/index.html`, and 42 `work/<slug>/index.html` pages) so cards display only their `// Title` (`.v2-proj-t`).
 - Verified on `http://localhost:8088/` and `http://localhost:8088/work/` at `1440×900` (`0` `.v2-proj-d` elements, `0` horizontal overflow, `0` failed requests).
