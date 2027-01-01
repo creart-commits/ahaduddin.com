@@ -57,6 +57,12 @@
 
 ## 4. Handoff Log
 
+### 2027-01-01 — [WORK] Mobile Artic Card Alignment & Bottom Full-Width CTA
+- Centered `My Latest Project → Artic` on mobile (`<= 680px`), added `44px` bottom padding on `.v2-artic-loop-slide` so text clears `.v2-artic-loop-dots`, and moved `.v2-artic-actions .mod-btn` ("See project") to the bottom of `.v2-artic-card` at `100%` width (`style.css?v=153` across 53 HTML files).
+- Verified on `http://localhost:8088/` at `390×844` and `1440×900` (`0` failed requests, `0` horizontal overflow).
+- Pushed live to `main` (`25ae91d`) and `gh-pages` (`9c14b3a`, preserving `/pattern/`). `pattern-v1` unchanged (`b40701f`).
+- Open TODOs: None. Ignore `Portfolio V3/`.
+
 ### 2027-01-01 — [WORK] Artic Cloud Design Studio Showcase, Case Study & Architecture Page
 - **Homepage (`Portfolio V2/index.html`, `Portfolio V2/rep/exp1/index.html`):** Added `.v2-artic` above Recent Amazon Projects with `My Latest Project → Artic` (`Caveat`), single `See project` pill, and a looping white `.v2-artic-white` stage featuring stroke-by-stroke `Artic.` (`pathLength="100"`) and 5 enlarged, stroke-animated feature illustrations from Artic's features page.
 - **Case Study (`Portfolio V2/work/artic/index.html`):** Added Caveat `Artic.` preloader, single-element pill-to-card morph (`What’s Artic? >` → 2-column card with `"An Online Editor Built for Ecommerce"`, `Open Artic`, and `Read Architecture →`), and native Shadow DOM embed of Artic's launch site (`site.css`, `site.js`, `assets/work/artic/site/`, with `#access` removed).
