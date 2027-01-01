@@ -9,10 +9,10 @@
 
 ## 1. Latest Deployment Status (Keep Updated Every Session)
 
-- **Last Updated:** 2026-12-30
+- **Last Updated:** 2027-01-01
 - **Live Branch Heads (`https://github.com/creart-commits/ahaduddin.com.git`):**
-  - `main`: `3631655` (plus this doc sync) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
-  - `gh-pages`: `20a8813` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
+  - `main`: `3a1ea07` (plus this doc sync) — Cloudflare Pages (`https://ahaduddin.com/`, serves `Portfolio V2/`)
+  - `gh-pages`: `17667e5` — GitHub Pages (`https://creart-commits.github.io/ahaduddin.com/`, mirrors `Portfolio V2/` at root + self-contained `/pattern/`)
   - `pattern-v1`: `b40701f` — Cloudflare Pages (`https://pattern.ahaduddin.com/`, serves `Pattern-Website/` at root)
 - **Current Asset Cache Versions (51 HTML files = 50 non-REP pages + `rep/expertise/index.html`):**
   - `style.css?v=136`
@@ -164,3 +164,4 @@ git add START_HERE.md HANDOFF.md && git commit -m "Log deployment in START_HERE.
 | 2026-12-29 | `MASTER` | Reduced button press scale (`0.975`), unified section headers (`Selected work.`, `Kind words from clients`, `.v2-sec-t`, `.v2-about-h`), and added left-to-right reveal to `All AI Images` (`style.css?v=134`, `main.js?v=85`) | `e820f71` | `f38bf39` | `b40701f` | Localhost `1440×900` (`/` & `/work/ai-all-images/`) |
 | 2026-12-29 | `MASTER` | Reworked `.v2-lb` lightbox: opens at 100% fit, smooth GPU `translate3d + scale` cursor-anchored wheel zoom (`1×`–`4×`), click-and-drag pan, `Close (Esc)` & `Escape` (`style.css?v=135`, `main.js?v=87`) | `4943e8c` | `4cd92ef` | `b40701f` | Localhost `1440×900` (`/work/ai-all-images/` & `/work/`) |
 | 2026-12-30 | `NAV` | Smooth scroll-merging `.v2-pill-nav` via `--nav-p` (`0 → 1` over `0–160px`, transparent at top → frosted glass + `0.97` scale on scroll, `style.css?v=136`, `main.js?v=88`) | `3631655` | `20a8813` | `b40701f` | Localhost `1440×900` & `390×844` (Dark & Light) |
+| 2027-01-01 | `WORK` | Removed `.v2-proj-d` subtext from all 191 project cards across 45 active HTML files (`index.html`, `rep/exp1/index.html`, `work/index.html`, and 42 case-study pages) | `3a1ea07` | `17667e5` | `b40701f` | Localhost `1440×900` (`/` & `/work/`) |
