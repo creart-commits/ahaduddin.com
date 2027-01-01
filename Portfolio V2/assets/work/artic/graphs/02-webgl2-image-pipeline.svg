@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" fill="none">
+  <defs>
+    <style>
+      text { font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#4C8DFF"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#7D7A76"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" rx="20" fill="#111111"/>
+  <rect x="0.5" y="0.5" width="1199" height="674" rx="19.5" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="56" y="64" fill="#9E9A96" font-size="12" font-weight="500" letter-spacing="1.4" class="mono">02 / IMAGE &amp; GPU PIPELINE</text>
+  <text x="56" y="98" fill="#FCF8F7" font-size="28" font-weight="600" letter-spacing="-0.6">Progressive Loading &amp; 256 MB VRAM Budget</text>
+
+  <!-- Step 1 -->
+  <rect x="56" y="156" width="246" height="320" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="80" y="194" fill="#9E9A96" font-size="12" class="mono">STEP 01</text>
+  <text x="80" y="226" fill="#FCF8F7" font-size="18" font-weight="600">Intake &amp; Hash</text>
+  <rect x="80" y="252" width="198" height="196" rx="12" fill="#222222"/>
+  <text x="96" y="284" fill="#FCF8F7" font-size="13">Max 4096px edge</text>
+  <text x="96" y="312" fill="#9E9A96" font-size="12.5">SHA-256 content hash</text>
+  <text x="96" y="340" fill="#9E9A96" font-size="12.5">Instant 128px WebP</text>
+  <text x="96" y="368" fill="#9E9A96" font-size="12.5">Signed upload to CDN</text>
+  <text x="96" y="422" fill="#34B37E" font-size="12" class="mono">0 Base64 in JSON</text>
+
+  <line x1="302" y1="316" x2="334" y2="316" stroke="#4C8DFF" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 2 -->
+  <rect x="340" y="156" width="246" height="320" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="364" y="194" fill="#9E9A96" font-size="12" class="mono">STEP 02</text>
+  <text x="364" y="226" fill="#FCF8F7" font-size="18" font-weight="600">Tier-1 Preview</text>
+  <rect x="364" y="252" width="198" height="196" rx="12" fill="#222222"/>
+  <text x="380" y="284" fill="#FCF8F7" font-size="13">128px LQIP on load</text>
+  <text x="380" y="312" fill="#9E9A96" font-size="12.5">Zero blank frames</text>
+  <text x="380" y="340" fill="#9E9A96" font-size="12.5">IndexedDB local cache</text>
+  <text x="380" y="368" fill="#9E9A96" font-size="12.5">Off-thread decode</text>
+  <text x="380" y="422" fill="#4C8DFF" font-size="12" class="mono">&lt; 16ms frame time</text>
+
+  <line x1="586" y1="316" x2="618" y2="316" stroke="#4C8DFF" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 3 -->
+  <rect x="624" y="156" width="246" height="320" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="648" y="194" fill="#9E9A96" font-size="12" class="mono">STEP 03</text>
+  <text x="648" y="226" fill="#FCF8F7" font-size="18" font-weight="600">Viewport Upgrade</text>
+  <rect x="648" y="252" width="198" height="196" rx="12" fill="#222222"/>
+  <text x="664" y="284" fill="#FCF8F7" font-size="13">rbush visibility check</text>
+  <text x="664" y="312" fill="#9E9A96" font-size="12.5">Swaps when &gt; 150px</text>
+  <text x="664" y="340" fill="#9E9A96" font-size="12.5">256 MB VRAM LRU cap</text>
+  <text x="664" y="368" fill="#9E9A96" font-size="12.5">Evicts off-screen GPU</text>
+  <text x="664" y="422" fill="#F2A03D" font-size="12" class="mono">gl.deleteTexture()</text>
+
+  <line x1="870" y1="316" x2="902" y2="316" stroke="#4C8DFF" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 4 -->
+  <rect x="908" y="156" width="236" height="320" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="932" y="194" fill="#9E9A96" font-size="12" class="mono">STEP 04</text>
+  <text x="932" y="226" fill="#FCF8F7" font-size="18" font-weight="600">WebGL2 Render</text>
+  <rect x="932" y="252" width="188" height="196" rx="12" fill="#222222"/>
+  <text x="948" y="284" fill="#FCF8F7" font-size="13">Skia CanvasKit GPU</text>
+  <text x="948" y="312" fill="#9E9A96" font-size="12.5">Retina cropped text</text>
+  <text x="948" y="340" fill="#9E9A96" font-size="12.5">400%-1200% crisp zoom</text>
+  <text x="948" y="368" fill="#9E9A96" font-size="12.5">Per-frame .delete()</text>
+  <text x="948" y="422" fill="#34B37E" font-size="12" class="mono">60fps locked</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="56" y="516" width="1088" height="96" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="84" y="556" fill="#FCF8F7" font-size="15" font-weight="600">Result: 1,000+ high-res product images stay responsive in one browser tab</text>
+  <text x="84" y="582" fill="#9E9A96" font-size="13">Only visible frames hold full GPU textures. Off-screen layers fall back cleanly to 128px previews until needed.</text>
+</svg>

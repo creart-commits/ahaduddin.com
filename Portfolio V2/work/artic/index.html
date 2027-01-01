@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en" class="no-js" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Artic — Cloud Design Studio · Ahad Uddin · Portfolio V2</title>
+  <meta name="description" content="Cloud-based, GPU-accelerated collaborative design studio and Amazon Image Stack workflow running at 60fps on CanvasKit WebGL2, Cloudflare Workers, D1, and Remote MCP.">
+  <meta name="color-scheme" content="dark light">
+  <script>(function(h){h.classList.replace('no-js','js');try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='light'||q==='dark')?q:(localStorage.getItem('v2-theme')||'dark');if(t==='light'||t==='dark')h.dataset.theme=t;var o=sessionStorage.getItem('v2-nav-origin');if(o){sessionStorage.removeItem('v2-nav-origin');try{var p=JSON.parse(o);if(p&&typeof p.x==='number'){h.style.setProperty('--wipe-x',p.x+'px');h.style.setProperty('--wipe-y',p.y+'px');h.style.setProperty('--wipe-r',(p.r||2000)+'px');h.classList.add('ldr-circle')}}catch(_){}}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){h.classList.add('ldr-on');setTimeout(function(){h.classList.remove('ldr-on','ldr-circle')},2800)}}catch(e){}})(document.documentElement);</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400..900&family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@500;600&family=Smooch&display=swap">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/style.css?v=152">
+</head>
+<body>
+  <div class="ldr" id="pl" aria-hidden="true">
+    <div class="ldr-in">
+      <svg class="ldr-word-svg" viewBox="0 0 640 120" width="420" height="79">
+        <defs>
+          <text id="ldrWord" x="320" y="80" text-anchor="middle" font-family="'Caveat', cursive" font-size="88" font-weight="700" letter-spacing="-0.01em">Artic<tspan fill="var(--primary)">.</tspan></text>
+          <path id="ldrSweep" pathLength="1000" d="M -80 60 C 60 32, 120 88, 245 58 C 360 30, 410 88, 535 58 C 600 38, 650 78, 720 56"/>
+          <mask id="ldrWM0" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="120"><use href="#ldrSweep" class="ldr-word-pen"/></mask>
+          <mask id="ldrWM1" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="120"><use href="#ldrSweep" class="ldr-word-pass p1"/></mask>
+          <mask id="ldrWM2" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="120"><use href="#ldrSweep" class="ldr-word-pass p2"/></mask>
+          <mask id="ldrWM3" maskUnits="userSpaceOnUse" x="-160" y="0" width="960" height="120"><use href="#ldrSweep" class="ldr-word-pass p3"/></mask>
+        </defs>
+        <use href="#ldrWord" fill="#F5F4F2" mask="url(#ldrWM0)"/>
+        <use href="#ldrWord" fill="#f4ff54" mask="url(#ldrWM1)"/>
+        <use href="#ldrWord" fill="#3D63FF" mask="url(#ldrWM2)"/>
+        <use href="#ldrWord" fill="#f4ff54" mask="url(#ldrWM3)"/>
+      </svg>
+    </div>
+  </div>
+  <div class="v2-grain" aria-hidden="true"></div>
+  <header class="v2-head" data-head>
+    <div class="v2-pill-nav">
+      <div class="v2-pill-group v2-pill-left">
+        <a href="../../contact/">Contact</a>
+      </div>
+      <a class="v2-pill-name" href="../../">ahad.</a>
+      <nav class="v2-pill-group v2-pill-right" aria-label="Primary">
+        <a href="../../work/" aria-current="page">Work</a>
+        <a href="../../about/">About</a>
+        <a href="../../contact/">Contact</a>
+      </nav>
+      <div class="v2-pill-mob">
+        <button class="v2-burger v2-pill-burger" type="button" data-burger aria-label="Toggle menu" aria-expanded="false">
+          <span class="v2-burger-box" aria-hidden="true">
+            <span class="v2-mline _t"></span>
+            <span class="v2-mline _m"></span>
+            <span class="v2-mline _b"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="v2-drawer" data-drawer hidden>
+    <a href="../../work/">Work</a>
+    <a href="../../about/">About</a>
+    <a href="../../contact/">Contact</a>
+  </div>
+
+  <main>
+    <section class="v2-phero" style="padding-bottom:18px">
+      <div class="wrap">
+        <h1 class="v2-h1" data-load style="font-family:'Caveat',cursive;font-weight:700;font-size:clamp(3.6rem,7vw,5.5rem);line-height:.95;letter-spacing:-.01em">Artic</h1>
+      </div>
+    </section>
+
+    <section style="padding-bottom:clamp(40px,6vw,72px)">
+      <div class="wrap">
+        <div class="v2-morph-stage">
+          <div class="v2-morph-box" id="artic-morph-box">
+            <button class="v2-morph-trigger" type="button" data-whats-artic aria-expanded="false" aria-controls="artic-morph-body">What&rsquo;s Artic? <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5"/></svg></button>
+            <div class="v2-morph-body" id="artic-morph-body" aria-hidden="true">
+              <div class="v2-morph-inner">
+                <div class="v2-morph-pad">
+                  <div class="v2-morph-cols">
+                    <div class="v2-morph-col">
+                      <div>
+                        <h2 style="font-size:clamp(1.3rem,2.1vw,1.65rem);font-weight:500;letter-spacing:-.025em;margin:0 0 10px">An Online Editor Built for Ecommerce</h2>
+                        <p style="font-size:14.5px;line-height:1.62;color:var(--muted);margin:0">Most design tools treat ecommerce like an afterthought. Artic is a browser studio made specifically for Amazon image stacks, A+ modules, and product visuals&mdash;with ready-made marketplace sizes, 9-panel stack sequencing, live mobile shelf previews, and built-in brand kits so teams ship faster without fighting messy files.</p>
+                      </div>
+                      <a class="mod-btn mod-btn--sm v2-morph-col-btn" href="https://articapp.ahaduddin.com" target="_blank" rel="noopener">Open Artic <span class="mod-btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg></span></a>
+                    </div>
+                    <div class="v2-morph-col">
+                      <div style="display:flex;justify-content:flex-end">
+                        <button class="v2-card-hide-btn" type="button" data-card-hide aria-label="Collapse project card">Hide &uarr;</button>
+                      </div>
+                      <div class="v2-morph-meta">
+                        <div><span class="v2-morph-meta-k">What it is</span>Browser design studio for Amazon &amp; ecommerce</div>
+                        <div><span class="v2-morph-meta-k">Built for</span>9-panel stacks, A+ pages, brand kits &amp; shelf previews</div>
+                        <div><span class="v2-morph-meta-k">Role</span>Product design, engineering &amp; creative direction</div>
+                      </div>
+                      <a class="mod-btn-sec v2-morph-col-btn" href="architecture/" style="padding:6px 16px">Read Architecture &rarr;</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="v2-artic-embed">
+            <div class="v2-artic-embed-bar">
+              <span>artic.ahaduddin.com</span>
+              <a href="https://artic.ahaduddin.com" target="_blank" rel="noopener">Open full site &#8599;</a>
+            </div>
+            <div id="artic-site-host"></div>
+            <template id="artic-site-tpl">
+              <link rel="stylesheet" href="site.css">
+              <div class="artic-site-body">
+
+    <!-- 1. Split Hero -->
+    <section class="split-hero">
+      <div class="split-left">
+        <div class="doodle-stage" aria-label="Top-down illustration of a designer drawing frame grids in an open sketchbook on a desk">
+          <svg class="doodle-svg doodle-draw" data-draw-immediate viewBox="0 0 380 400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="42" y="46" width="296" height="232" rx="14" fill="#F3EFE6" />
+            <circle cx="84" cy="92" r="20" fill="#F3EFE6" />
+            <circle cx="84" cy="92" r="13" fill="#F3FE56" />
+            <path d="M103 87 C113 85 114 99 103 97" />
+
+            <g class="doodle-float">
+              <path d="M114 94 C146 90 176 92 190 98 C204 92 234 90 266 94 L268 214 C234 210 204 212 190 218 C176 212 146 210 112 214 Z" fill="#F3EFE6" />
+              <line x1="190" y1="98" x2="190" y2="218" />
+              <rect x="128" y="114" width="22" height="22" rx="2" fill="#F3EFE6" />
+              <rect x="155" y="114" width="22" height="22" rx="2" fill="#F3EFE6" />
+              <rect x="128" y="142" width="22" height="22" rx="2" fill="#F3EFE6" />
+              <rect x="155" y="142" width="22" height="22" rx="2" fill="#F3EFE6" />
+              <line x1="128" y1="178" x2="174" y2="178" />
+              <line x1="128" y1="188" x2="164" y2="188" />
+              <rect x="204" y="114" width="46" height="40" rx="3" fill="#F3FE56" />
+              <rect x="204" y="164" width="20" height="20" rx="2" fill="#F3EFE6" />
+              <rect x="230" y="164" width="20" height="20" rx="2" fill="#F3EFE6" />
+              <path d="M210 144 C220 128 234 128 242 138" />
+            </g>
+
+            <path class="doodle-twinkle" d="M298 86 L301 94 L309 97 L301 100 L298 108 L295 100 L287 97 L295 94 Z" fill="#F3FE56" />
+            <path class="doodle-twinkle-delay" d="M84 186 L87 193 L94 196 L87 199 L84 206 L81 199 L74 196 L81 193 Z" fill="#F3EFE6" />
+
+            <path d="M134 316 C116 286 110 248 122 216" />
+            <path d="M154 312 C138 286 134 252 140 218" />
+            <circle cx="130" cy="212" r="9" fill="#F3EFE6" />
+
+            <path d="M246 316 C266 286 270 242 254 208" />
+            <path d="M226 312 C244 286 246 248 236 212" />
+            <circle cx="244" cy="204" r="9" fill="#F3EFE6" />
+
+            <path d="M244 196 L224 174 L230 168 L250 190 Z" fill="#F3FE56" />
+            <path d="M224 174 L218 164 L230 168" fill="currentColor" />
+
+            <path d="M118 352 C124 312 256 312 262 352" fill="#F3EFE6" />
+            <circle cx="190" cy="316" r="28" fill="#F3EFE6" />
+            <path d="M174 302 C184 294 198 294 208 304" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="split-right">
+        <span class="ai-pill">Early Access</span>
+        <h1 class="script-display">Artic</h1>
+        <h2 class="hero-headline">Amazon and ecommerce design, made simple and fun.</h2>
+        <p class="hero-subcopy">
+          A browser editor built for product stacks and marketplace rules.
+        </p>
+        <div class="hero-actions">
+          <a href="https://artic.ahaduddin.com/#access" target="_blank" rel="noopener" class="btn-ink btn-ink-lg">Join waitlist</a>
+          <a href="https://artic.ahaduddin.com/#access" target="_blank" rel="noopener" class="btn-outline">Have a code?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Demo Screen -->
+    <section class="band-cream">
+      <div class="band-inner">
+        <div class="band-head">
+          <div>
+            <h2 class="script-heading">Yes, it is a real editor.</h2>
+          </div>
+          <p class="sub-copy">Infinite canvas, real layers, and brand kits right in your browser.</p>
+        </div>
+
+        <div class="browser-window reveal" aria-label="Artic workspace preview">
+          <div class="browser-chrome">
+            <div class="browser-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="browser-url">articapp.ahaduddin.com</span>
+            <span class="browser-url">50%</span>
+          </div>
+
+          <div class="browser-stage">
+            <video class="editor-video" data-lazy-video data-src="../../assets/work/artic/site/editor-preview.mp4" poster="../../assets/work/artic/site/screenshots/01-editor-overview-poster.jpg" preload="none" muted loop playsinline aria-label="Artic editor preview video"></video>
+          </div>
+        </div>
+
+        <p class="preview-caption">Works on desktop Chrome, Safari, and Arc.</p>
+      </div>
+    </section>
+
+    <!-- 2b. 3-Slide Visual-First Feature Carousel: Layout -> Order -> Brand -->
+    <section class="band-cream" id="panel-presets">
+      <div class="band-inner">
+        <div class="carousel-shell" data-feature-carousel tabindex="0" aria-roledescription="carousel" aria-label="Artic workflow highlights">
+          <div class="carousel-controls-bar">
+            <div class="carousel-tabs" role="tablist" aria-label="Feature slides">
+              <button type="button" class="carousel-tab is-active" data-carousel-tab="0" role="tab" aria-selected="true">01 Panel Swap</button>
+              <button type="button" class="carousel-tab" data-carousel-tab="1" role="tab" aria-selected="false">02 Sequencing</button>
+              <button type="button" class="carousel-tab" data-carousel-tab="2" role="tab" aria-selected="false">03 Brand Kits</button>
+            </div>
+
+            <div class="carousel-nav-group">
+              <div class="carousel-dots" aria-hidden="true">
+                <span class="carousel-dot is-active" data-carousel-dot="0"></span>
+                <span class="carousel-dot" data-carousel-dot="1"></span>
+                <span class="carousel-dot" data-carousel-dot="2"></span>
+              </div>
+              <button type="button" class="carousel-arrow" data-carousel-prev aria-label="Previous slide">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
+              </button>
+              <button type="button" class="carousel-arrow" data-carousel-next aria-label="Next slide">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel-stage">
+            <!-- Slide 01: Panel Swap (preserved existing video showcase) -->
+            <div class="carousel-slide is-active" data-carousel-slide="0" role="tabpanel">
+              <div class="carousel-slide-head">
+                <h2 class="script-heading">Swap layouts. Keep your copy.</h2>
+                <p class="sub-copy">Pick a panel. Cycle wireframes. Tweak by hand.</p>
+              </div>
+
+              <div class="browser-window" aria-label="Artic panel presets swap preview">
+                <div class="browser-chrome">
+                  <div class="browser-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="browser-url">articapp.ahaduddin.com · 02_Benefits</span>
+                  <span class="browser-url">Layout</span>
+                </div>
+
+                <div class="browser-stage browser-stage--presets">
+                  <video class="editor-video" data-lazy-video data-src="../../assets/work/artic/site/presets-preview.mp4" poster="../../assets/work/artic/site/screenshots/03-panel-02-benefits-poster.jpg" preload="none" muted loop playsinline aria-label="Artic panel presets layout swap preview video"></video>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 02: Panel Sequencing (real app HD video, lazy-loaded on slide switch) -->
+            <div class="carousel-slide" data-carousel-slide="1" role="tabpanel">
+              <div class="carousel-slide-head">
+                <h2 class="script-heading">Reorder the stack in one drag.</h2>
+                <p class="sub-copy">Drag a panel up or down. Order updates live.</p>
+              </div>
+
+              <div class="browser-window" aria-label="Artic panel sequencing preview">
+                <div class="browser-chrome">
+                  <div class="browser-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="browser-url">articapp.ahaduddin.com · Panels</span>
+                  <span class="browser-url">Sequencing</span>
+                </div>
+
+                <div class="browser-stage browser-stage--presets">
+                  <video class="editor-video" data-src="../../assets/work/artic/site/sequencing-preview.mp4" poster="../../assets/work/artic/site/screenshots/01-editor-overview-poster.jpg" preload="none" muted loop playsinline aria-label="Artic panel sequencing preview video"></video>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 03: Brand Kit Reskin (real app HD video, lazy-loaded on slide switch) -->
+            <div class="carousel-slide" data-carousel-slide="2" role="tabpanel">
+              <div class="carousel-slide-head">
+                <h2 class="script-heading">Reskin every panel at once.</h2>
+                <p class="sub-copy">Switch brand kits. Fonts, colors, and icons flip together.</p>
+              </div>
+
+              <div class="browser-window" aria-label="Artic brand kits reskin preview">
+                <div class="browser-chrome">
+                  <div class="browser-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="browser-url">articapp.ahaduddin.com · Brand Kits</span>
+                  <span class="browser-url">Reskin</span>
+                </div>
+
+                <div class="browser-stage browser-stage--presets">
+                  <video class="editor-video" data-src="../../assets/work/artic/site/brandkits-preview.mp4" poster="../../assets/work/artic/site/screenshots/01-editor-overview-poster.jpg" preload="none" muted loop playsinline aria-label="Artic brand kits reskin preview video"></video>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Why + How -->
+    <section class="band-cream">
+      <div class="band-inner">
+        <div class="band-head">
+          <div>
+            <h2 class="script-heading">Built for ecommerce production</h2>
+          </div>
+          <p class="sub-copy">Stop fighting frame sizes, messy versions, and marketplace rules by hand.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="doodle-card reveal">
+            <div class="card-doodle-icon" aria-hidden="true">
+              <svg class="doodle-draw" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="8" y="8" width="32" height="32" rx="4" fill="#1B1B1B" />
+                <line x1="8" y1="18" x2="40" y2="18" />
+                <line x1="18" y1="18" x2="18" y2="40" />
+              </svg>
+            </div>
+            <h3 class="card-title">Platform sizes</h3>
+            <p class="card-body">
+              Ready made dimensions for Amazon listings and A+ modules.
+            </p>
+          </article>
+
+          <article class="doodle-card reveal">
+            <div class="card-doodle-icon" aria-hidden="true">
+              <svg class="doodle-draw" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 14 H38 M10 24 H32 M10 34 H26" />
+                <polyline points="30 32 34 36 42 26" />
+              </svg>
+            </div>
+            <h3 class="card-title">Copy constraints</h3>
+            <p class="card-body">
+              Keep headlines clear and compliant while you design.
+            </p>
+          </article>
+
+          <article class="doodle-card doodle-card--orange reveal">
+            <div class="card-doodle-icon" aria-hidden="true">
+              <svg class="doodle-draw" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="12" width="10" height="24" rx="2" fill="#1B1B1B" />
+                <rect x="19" y="12" width="10" height="24" rx="2" fill="#F3FE56" stroke="#111111" />
+                <rect x="32" y="12" width="10" height="24" rx="2" fill="#1B1B1B" />
+              </svg>
+            </div>
+            <h3 class="card-title">Stack sequencing</h3>
+            <p class="card-body">
+              Lay out all 9 frames side by side to nail the flow.
+            </p>
+          </article>
+
+          <article class="doodle-card reveal">
+            <div class="card-doodle-icon" aria-hidden="true">
+              <svg class="doodle-draw" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="14" cy="14" r="4" fill="#F3FE56" stroke="#111111" />
+                <circle cx="14" cy="34" r="4" fill="#1B1B1B" />
+                <circle cx="34" cy="24" r="4" fill="#1B1B1B" />
+                <path d="M14 18 V30 M18 14 C26 14 26 24 30 24" />
+              </svg>
+            </div>
+            <h3 class="card-title">Version control</h3>
+            <p class="card-body">
+              Track rounds cleanly without files named Final_v7_REAL.
+            </p>
+          </article>
+
+          <article class="doodle-card reveal">
+            <div class="card-doodle-icon" aria-hidden="true">
+              <svg class="doodle-draw" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="7" y="12" width="14" height="24" rx="3" fill="#1B1B1B" />
+                <rect x="27" y="12" width="14" height="24" rx="3" fill="#F3FE56" stroke="#111111" />
+                <path d="M21 24 H27" />
+              </svg>
+            </div>
+            <h3 class="card-title">Creative testing</h3>
+            <p class="card-body">
+              Compare layout and headline variants side by side.
+            </p>
+          </article>
+
+          <article class="doodle-card doodle-card--orange reveal">
+            <div class="card-doodle-icon" aria-hidden="true">
+              <svg class="doodle-draw" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="14" y="8" width="20" height="32" rx="4" fill="#1B1B1B" />
+                <line x1="21" y1="34" x2="27" y2="34" />
+                <rect x="18" y="14" width="12" height="10" rx="2" fill="#F3FE56" stroke="#111111" />
+              </svg>
+            </div>
+            <h3 class="card-title">On the shelf preview</h3>
+            <p class="card-body">
+              Check search and mobile thumbnails before you export.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Comparison -->
+    <section class="band-cream">
+      <div class="band-inner">
+        <div class="band-head">
+          <div>
+            <h2 class="script-heading">Yes, Figma can do — but...</h2>
+          </div>
+          <p class="sub-copy">Figma is built for big UI/UX teams. Artic is built for ecommerce.</p>
+        </div>
+
+        <div class="compare-chart reveal" role="table" aria-label="Figma vs Artic comparison">
+          <div class="compare-chart-head" role="row">
+            <div class="compare-th" role="columnheader">Workflow</div>
+            <div class="compare-th" role="columnheader">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z" />
+              </svg>
+              <span>Figma</span>
+            </div>
+            <div class="compare-th compare-th--artic" role="columnheader">
+              <span class="script-card-logo" style="font-size: 28px;">Artic</span>
+            </div>
+          </div>
+
+          <div class="compare-chart-row" role="row">
+            <div class="compare-td compare-td-feature" role="rowheader">Price</div>
+            <div class="compare-td compare-td-figma" role="cell"><span class="compare-mobile-tag">Figma</span><span>Paid team seats &amp; plugins</span></div>
+            <div class="compare-td compare-td--artic" role="cell"><span class="compare-mobile-tag">Artic</span><span>Free</span></div>
+          </div>
+
+          <div class="compare-chart-row" role="row">
+            <div class="compare-td compare-td-feature" role="rowheader">Panel presets</div>
+            <div class="compare-td compare-td-figma" role="cell"><span class="compare-mobile-tag">Figma</span><span>Manual rebuild or separate templates</span></div>
+            <div class="compare-td compare-td--artic" role="cell"><span class="compare-mobile-tag">Artic</span><span>Swap structure, keep copy</span></div>
+          </div>
+
+          <div class="compare-chart-row" role="row">
+            <div class="compare-td compare-td-feature" role="rowheader">Stack sequencing</div>
+            <div class="compare-td compare-td-figma" role="cell"><span class="compare-mobile-tag">Figma</span><span>Drag frames &amp; rename by hand</span></div>
+            <div class="compare-td compare-td--artic" role="cell"><span class="compare-mobile-tag">Artic</span><span>01_Main locked, auto-renumber</span></div>
+          </div>
+
+          <div class="compare-chart-row" role="row">
+            <div class="compare-td compare-td-feature" role="rowheader">Brand kit reskin</div>
+            <div class="compare-td compare-td-figma" role="cell"><span class="compare-mobile-tag">Figma</span><span>Swap styles layer by layer</span></div>
+            <div class="compare-td compare-td--artic" role="cell"><span class="compare-mobile-tag">Artic</span><span>One-click across 02–09</span></div>
+          </div>
+
+          <div class="compare-chart-row" role="row">
+            <div class="compare-td compare-td-feature" role="rowheader">Amazon rules</div>
+            <div class="compare-td compare-td-figma" role="cell"><span class="compare-mobile-tag">Figma</span><span>Plugins &amp; manual checks</span></div>
+            <div class="compare-td compare-td--artic" role="cell"><span class="compare-mobile-tag">Artic</span><span>Built-in guardrails &amp; white lock</span></div>
+          </div>
+
+          <div class="compare-chart-row" role="row">
+            <div class="compare-td compare-td-feature" role="rowheader">Batch exports</div>
+            <div class="compare-td compare-td-figma" role="cell"><span class="compare-mobile-tag">Figma</span><span>Manual slice &amp; rename</span></div>
+            <div class="compare-td compare-td--artic" role="cell"><span class="compare-mobile-tag">Artic</span><span>Named PNG, SVG, PDF &amp; ZIP</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+              </div>
+            </template>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="v2-featured" style="border-top:1px solid var(--border)">
+      <div class="wrap">
+        <div class="v2-sec-head">
+          <h2 class="v2-sec-t">Other Projects</h2>
+        </div>
+        <div class="v2-proj-grid"><a class="v2-proj" href="../../work/amazon-variation-builder/"><div class="v2-proj-img"><img src="../../assets/work/amazon-variation-builder/03-assistant.png" alt="Amazon Variation Builder" loading="lazy" decoding="async"><span class="v2-proj-over" aria-hidden="true">View Case Study &#8599;</span></div><div class="v2-proj-meta"><h3 class="v2-proj-t">Amazon Variation Builder</h3></div></a><a class="v2-proj" href="../../work/r1/"><div class="v2-proj-img"><img src="../../assets/shots/r1-dashboard.jpg" alt="R1" loading="lazy" decoding="async"><span class="v2-proj-over" aria-hidden="true">View Case Study &#8599;</span></div><div class="v2-proj-meta"><h3 class="v2-proj-t">R1</h3></div></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="v2-foot">
+    <div class="wrap">
+      <div class="v2-foot-top">
+        <div class="v2-email-holder" data-underline-link>
+          <a class="v2-email-link" href="mailto:hello@ahaduddin.com">hello@ahaduddin.com</a>
+          <div class="v2-underline" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="v2-foot-grid">
+        <div class="v2-foot-col">
+          <h4>Ahad Uddin</h4>
+          <p style="color:var(--muted);font-size:14px;max-width:34ch;">Senior Designer &amp; Art Director from Lamka, Manipur, based in Pune. Brand systems, Amazon creative, and concept-led design.</p>
+        </div>
+        <div class="v2-foot-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="../../">Home</a></li>
+            <li><a href="../../work/">Work</a></li>
+            <li><a href="../../about/">About</a></li>
+            <li><a href="../../contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div class="v2-foot-col">
+          <h4>Selected</h4>
+          <ul>
+            <li><a href="../../work/#tab-01">Amazon &amp; E-Com</a></li>
+            <li><a href="../../work/#tab-02">AI &amp; Automations</a></li>
+            <li><a href="../../work/#tab-03">Branding &amp; Web Design</a></li>
+            <li><a href="../../work/#tab-04">Pre AI</a></li>
+          </ul>
+        </div>
+        <div class="v2-foot-col">
+          <h4>Contact &amp; CV</h4>
+          <ul>
+            <li><a href="mailto:hello@ahaduddin.com">hello@ahaduddin.com</a></li>
+            <li><a href="tel:+917005178196">+91 7005178196</a></li>
+            <li><a href="../../Ahad_Uddin_Art_Director_CV.pdf" download>Download CV (PDF) &darr;</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="v2-foot-bot">
+        <span>&copy; 2026 Ahad Uddin &middot; Senior Designer &amp; Art Director</span>
+        <span class="mono">Lamka / Pune &middot; Portfolio V2</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="v2-lb" data-lightbox hidden role="dialog" aria-modal="true" aria-label="Full resolution image viewer">
+    <div class="v2-lb-bar">
+      <span class="v2-lb-cap" data-lb-cap></span>
+      <div class="v2-lb-btns">
+        <button class="v2-lb-btn" type="button" data-lb-prev aria-label="Previous image">&larr; Prev</button>
+        <button class="v2-lb-btn" type="button" data-lb-next aria-label="Next image">Next &rarr;</button>
+        <button class="v2-lb-btn" type="button" data-lb-zoom>Zoom</button>
+        <button class="v2-lb-btn" type="button" data-lb-close>Close (Esc)</button>
+      </div>
+    </div>
+    <div class="v2-lb-stage" data-lb-stage>
+      <img data-lb-img src="" alt="">
+    </div>
+  </div>
+
+  <canvas class="v2-cursor-canvas" aria-hidden="true" data-cursor-canvas></canvas>
+  <div class="v2-cursor" aria-hidden="true" data-cursor-el><div class="v2-cursor-dot" data-cursor-dot></div></div>
+  <script>
+    (function(){
+      var box=document.getElementById('artic-morph-box'),body=document.getElementById('artic-morph-body'),whatsBtn=document.querySelector('[data-whats-artic]'),hideBtn=document.querySelector('[data-card-hide]');
+      function setCardOpen(open){
+        if(!box)return;
+        box.classList.toggle('is-open',!!open);
+        if(body)body.setAttribute('aria-hidden',open?'false':'true');
+        if(whatsBtn)whatsBtn.setAttribute('aria-expanded',open?'true':'false');
+      }
+      if(whatsBtn)whatsBtn.addEventListener('click',function(){setCardOpen(true)});
+      if(hideBtn)hideBtn.addEventListener('click',function(){setCardOpen(false)});
+    })();
+  </script>
+  <script src="site.js"></script>
+  <script>
+    (function(){
+      var host=document.getElementById("artic-site-host"),tpl=document.getElementById("artic-site-tpl");
+      if(host&&tpl&&host.attachShadow){
+        var sr=host.attachShadow({mode:"open"});
+        sr.appendChild(tpl.content.cloneNode(true));
+        if(window.__initArticSite)window.__initArticSite(sr);
+      }
+    })();
+  </script>
+  <script src="../../js/vendor/gsap.min.js"></script>
+  <script src="../../js/vendor/ScrollTrigger.min.js"></script>
+  <script src="../../js/vendor/lenis.min.js"></script>
+  <script src="../../js/main.js?v=88"></script>
+</body>
+</html>
