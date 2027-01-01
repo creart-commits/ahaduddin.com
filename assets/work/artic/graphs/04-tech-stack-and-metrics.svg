@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" fill="none">
+  <defs>
+    <style>
+      text { font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#4C8DFF"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#7D7A76"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" rx="20" fill="#111111"/>
+  <rect x="0.5" y="0.5" width="1199" height="674" rx="19.5" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="56" y="64" fill="#9E9A96" font-size="12" font-weight="500" letter-spacing="1.4" class="mono">04 / BENCHMARKS &amp; STACK</text>
+  <text x="56" y="98" fill="#FCF8F7" font-size="28" font-weight="600" letter-spacing="-0.6">Verified Performance &amp; Core Stack</text>
+
+  <!-- 4 Metric Cards -->
+  <rect x="56" y="138" width="254" height="144" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="82" y="200" fill="#F3FE56" font-size="44" font-weight="600" letter-spacing="-1">60 fps</text>
+  <text x="82" y="232" fill="#FCF8F7" font-size="14" font-weight="500">WebGL2 Render Loop</text>
+  <text x="82" y="254" fill="#9E9A96" font-size="12">CanvasKit Skia WASM</text>
+
+  <rect x="334" y="138" width="254" height="144" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="360" y="200" fill="#FCF8F7" font-size="44" font-weight="600" letter-spacing="-1">900+</text>
+  <text x="360" y="232" fill="#FCF8F7" font-size="14" font-weight="500">Frames Per File</text>
+  <text x="360" y="254" fill="#9E9A96" font-size="12">R-Tree viewport culling</text>
+
+  <rect x="612" y="138" width="254" height="144" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="638" y="200" fill="#FCF8F7" font-size="44" font-weight="600" letter-spacing="-1">32 MB</text>
+  <text x="638" y="232" fill="#FCF8F7" font-size="14" font-weight="500">Chunked D1 Pages</text>
+  <text x="638" y="254" fill="#9E9A96" font-size="12">400 KB gzipped rows</text>
+
+  <rect x="890" y="138" width="254" height="144" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="916" y="200" fill="#34B37E" font-size="44" font-weight="600" letter-spacing="-1">0</text>
+  <text x="916" y="232" fill="#FCF8F7" font-size="14" font-weight="500">WASM Memory Leaks</text>
+  <text x="916" y="254" fill="#9E9A96" font-size="12">256 MB VRAM LRU cap</text>
+
+  <!-- Stack Grid -->
+  <rect x="56" y="310" width="532" height="308" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="84" y="350" fill="#FCF8F7" font-size="17" font-weight="600">Frontend &amp; Graphics Engine</text>
+  <line x1="84" y1="370" x2="560" y2="370" stroke="#FCF8F7" stroke-opacity="0.1"/>
+  <text x="84" y="404" fill="#9E9A96" font-size="13">App Shell</text>
+  <text x="240" y="404" fill="#FCF8F7" font-size="13.5" font-weight="500">Next.js 16 · React 19 · TypeScript · Zustand</text>
+  <line x1="84" y1="424" x2="560" y2="424" stroke="#FCF8F7" stroke-opacity="0.08"/>
+  <text x="84" y="458" fill="#9E9A96" font-size="13">Rendering</text>
+  <text x="240" y="458" fill="#FCF8F7" font-size="13.5" font-weight="500">CanvasKit WASM 0.42 (WebGL2) · rbush</text>
+  <line x1="84" y1="478" x2="560" y2="478" stroke="#FCF8F7" stroke-opacity="0.08"/>
+  <text x="84" y="512" fill="#9E9A96" font-size="13">Layout &amp; Paste</text>
+  <text x="240" y="512" fill="#FCF8F7" font-size="13.5" font-weight="500">Yoga WASM · fzstd Figma fig-kiwi decoder</text>
+  <line x1="84" y1="532" x2="560" y2="532" stroke="#FCF8F7" stroke-opacity="0.08"/>
+  <text x="84" y="566" fill="#9E9A96" font-size="13">Ecom Mode</text>
+  <text x="240" y="566" fill="#FCF8F7" font-size="13.5" font-weight="500">9×2000px stacks · 80 role presets · Bulk ZIP</text>
+
+  <rect x="612" y="310" width="532" height="308" rx="16" fill="#1B1B1B" stroke="#FCF8F7" stroke-opacity="0.12"/>
+  <text x="640" y="350" fill="#FCF8F7" font-size="17" font-weight="600">Edge Infrastructure &amp; AI</text>
+  <line x1="640" y1="370" x2="1116" y2="370" stroke="#FCF8F7" stroke-opacity="0.1"/>
+  <text x="640" y="404" fill="#9E9A96" font-size="13">Runtime</text>
+  <text x="796" y="404" fill="#FCF8F7" font-size="13.5" font-weight="500">Cloudflare Workers · OpenNext · Wrangler</text>
+  <line x1="640" y1="424" x2="1116" y2="424" stroke="#FCF8F7" stroke-opacity="0.08"/>
+  <text x="640" y="458" fill="#9E9A96" font-size="13">Database</text>
+  <text x="796" y="458" fill="#FCF8F7" font-size="13.5" font-weight="500">Cloudflare D1 (17 SQLite migrations)</text>
+  <line x1="640" y1="478" x2="1116" y2="478" stroke="#FCF8F7" stroke-opacity="0.08"/>
+  <text x="640" y="512" fill="#9E9A96" font-size="13">Media CDN</text>
+  <text x="796" y="512" fill="#FCF8F7" font-size="13.5" font-weight="500">Cloudinary direct signed uploads · LQIP</text>
+  <line x1="640" y1="532" x2="1116" y2="532" stroke="#FCF8F7" stroke-opacity="0.08"/>
+  <text x="640" y="566" fill="#9E9A96" font-size="13">AI Protocol</text>
+  <text x="796" y="566" fill="#FCF8F7" font-size="13.5" font-weight="500">Remote Streamable HTTP MCP (7 tools)</text>
+</svg>
