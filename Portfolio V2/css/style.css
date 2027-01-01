@@ -65,7 +65,9 @@ img,svg{display:block;max-width:100%}
 .mod-btn-ico{width:30px;height:30px;border-radius:64px;background:var(--primary-ink);color:var(--primary);display:grid;place-items:center;overflow:hidden;flex-shrink:0}
 .mod-btn--sm .mod-btn-ico{width:24px;height:24px}
 .mod-btn-ico svg{width:13px;height:13px;transition:transform .3s var(--ease)}
-.mod-btn:hover .mod-btn-ico svg{transform:translate(2px,-2px)}
+@keyframes modBtnArrowLoop{0%{transform:translate3d(0,0,0);opacity:1}38%{transform:translate3d(18px,-18px,0);opacity:0}42%{transform:translate3d(-18px,18px,0);opacity:0}100%{transform:translate3d(0,0,0);opacity:1}}
+.mod-btn:hover .mod-btn-ico svg,.mod-btn:focus-visible .mod-btn-ico svg{animation:modBtnArrowLoop .48s var(--ease)}
+@media (prefers-reduced-motion:reduce){.mod-btn:hover .mod-btn-ico svg,.mod-btn:focus-visible .mod-btn-ico svg{animation:none;transform:translate(2px,-2px)}}
 .mod-btn-sec{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:9px 20px;border-radius:100px;background:var(--bg);color:var(--text);font-size:15px;font-weight:500;box-shadow:inset 0 0 0 1px var(--border);transition:background-color .35s,transform .28s var(--ease)}
 .mod-btn-sec:hover{background:var(--bg-3);transform:translateY(-2px)}
 
